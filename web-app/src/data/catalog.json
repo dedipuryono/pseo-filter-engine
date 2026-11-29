@@ -1,5 +1,1337 @@
 [
   {
+    "id": 664,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "Zero+ Pro 5 Pet Replacement",
+    "slug": "winix-zero-pro-5-pet-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "117130",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Ensure your device is a Winix Zero+ Pro 5 Pet model before purchasing, as these filters are specific to the 117130 part number and differ from C545 series components.",
+    "faqs": [
+      {
+        "q": "Which filter part number is compatible with the Winix Zero+ Pro 5 Pet?",
+        "a": "The Winix Zero+ Pro 5 Pet (ZERO PRO) uses the 117130 filter replacement kit, which includes HEPA and carbon filters."
+      },
+      {
+        "q": "Are there third-party filter options available for this model?",
+        "a": "Yes, third-party manufacturers offer compatible 117130 filter sets, often sold in multi-packs containing two HEPA and two carbon filters."
+      },
+      {
+        "q": "What types of filtration are included in the 117130 replacement set?",
+        "a": "The 117130 replacement sets typically include True HEPA filters for particle capture and activated carbon filters for odor reduction."
+      }
+    ],
+    "direct_answer_capsule": "The Winix Zero+ Pro 5 Pet Replacement air purifier utilizes the 117130 replacement filter set. Compatible options include True HEPA and activated carbon filters designed for the ZERO PRO series. Both official OEM and third-party multi-packs are available, often bundled as sets containing two HEPA and two carbon filters for maintenance.",
+    "key_takeaways": [
+      "Compatible with filter part number 117130, specifically designed for Winix ZERO PRO and HR series.",
+      "Replacement kits typically feature a combination of True HEPA filters and activated carbon filters.",
+      "Consumers can choose between single-unit replacements or value-oriented multi-packs from third-party manufacturers."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0DK3ZWBWY",
+        "title": "117130 Air Purifier HEPA Filter Replacement for Winix HR950 & HR1000 ZERO PRO ZERO/j air purifier True hepa filter and activated carbon filter replacement Compare to Part # 117130",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 5,
+        "pros": [
+          "Directly compares to official part number 117130",
+          "Features both True HEPA and activated carbon filtration"
+        ],
+        "cons": [
+          "Non-OEM third-party replacement filter",
+          "Listing does not specify quantity of carbon filters included"
+        ]
+      },
+      {
+        "asin": "B0FS6YW7T5",
+        "title": "HR950 Replacement Filter Compatible with Winix HR950 and HR1000 ZERO PRO ZERO/j Air Purifiers 117130 Filters include 2 HEPA filters and 2 activated carbon filters Upgraded Version",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Includes 2 HEPA and 2 activated carbon filters for extended use",
+          "Upgraded version compatible with ZERO PRO and HR950 models"
+        ],
+        "cons": [
+          "Third-party replacement rather than official Winix brand",
+          "No specific HEPA grade mentioned beyond True HEPA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 665,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "Zero+ Pro 5 Stage Replacement Pet",
+    "slug": "winix-zero-pro-5-stage-replacement-pet-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Winix Zero+ Pro 5 Stage Replacement Pet model sticker and part number before ordering, as listings reference specific codes like 117130 for HR950/HR1000 and 1712-0096-00 for C545, which may not be identical to the Pet variant.",
+    "faqs": [
+      {
+        "q": "What is the official filter part code for the Winix Zero+ Pro 5 Stage Replacement Pet?",
+        "a": "The provided listings do not explicitly state the official part code for the Zero+ Pro 5 Stage Replacement Pet, though they list part 117130 for HR950/HR1000 and 1712-0096-00 for C545 models."
+      },
+      {
+        "q": "Are there OEM and third-party replacement options available?",
+        "a": "Yes, the listings include a genuine Winix filter (ASIN B002QUZJAS) and multiple third-party options, such as 4-pack and 5-pack HEPA filters and upgraded multi-filter kits."
+      },
+      {
+        "q": "What filtration features are highlighted in the replacement filter listings?",
+        "a": "Listings highlight HEPA filtration and activated carbon filters, with some third-party products described as 'upgraded versions' that include both HEPA and carbon components."
+      }
+    ],
+    "direct_answer_capsule": "The Winix Zero+ Pro 5 Stage Replacement Pet utilizes a multi-stage filtration system. While specific official part codes for this exact model are not explicitly listed in the provided data, compatible replacements include HEPA and activated carbon filters. Both genuine OEM units and third-party multi-pack alternatives are available, with listings indicating upgraded versions and specific part numbers for related Winix models.",
+    "key_takeaways": [
+      "Listings indicate compatibility with Winix HR950 and HR1000 models, which share the Zero Pro series architecture, suggesting cross-compatibility for the Zero+ Pro Pet.",
+      "Available filtration options include HEPA filters and activated carbon filters, with some third-party packs offering upgraded versions containing multiple units.",
+      "Buyers can choose between genuine Winix OEM filters and third-party replacements, with part numbers like 117130 and 1712-0096-00 appearing in related listings."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0FS6YW7T5",
+        "title": "HR950 Replacement Filter Compatible with Winix HR950 and HR1000 ZERO PRO ZERO/j Air Purifiers 117130 Filters include 2 HEPA filters and 2 activated carbon filters Upgraded Version",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Compatible with Winix HR950 and HR1000 Zero Pro models, which are closely related to the Zero+ Pro series.",
+          "Includes 2 HEPA filters and 2 activated carbon filters in an upgraded version."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Winix.",
+          "Part number 117130 is specified for HR950/HR1000, requiring verification for the Pet variant."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 672,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "Zero+ Pro 5 Replacement",
+    "slug": "winix-zero-pro-5-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "117130",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your specific Winix model number on the unit's sticker, as filters for the Zero Pro (117130) differ from other models like the C545 (1712-0096-00).",
+    "faqs": [
+      {
+        "q": "Which part number is required for the Winix Zero+ Pro 5?",
+        "a": "Based on compatible listings for the Zero Pro series, the required replacement part number is 117130."
+      },
+      {
+        "q": "What is included in a standard 117130 replacement filter kit?",
+        "a": "These kits generally include True HEPA filters for particle removal and activated carbon filters for odor control."
+      },
+      {
+        "q": "Are these filters genuine Winix OEM products?",
+        "a": "The analyzed listings are third-party replacements designed to be compatible with Winix HR950, HR1000, and Zero Pro models."
+      }
+    ],
+    "direct_answer_capsule": "The Winix Zero+ Pro 5 air purifier typically utilizes the 117130 filter replacement set. These kits often include True HEPA filters and activated carbon filters for comprehensive air cleaning. While official Winix parts are available, third-party manufacturers offer multi-pack value options compatible with HR950, HR1000, and Zero Pro models.",
+    "key_takeaways": [
+      "Compatible with part number 117130 for Winix Zero Pro and HR series.",
+      "Filter sets typically combine True HEPA filtration with activated carbon layers.",
+      "Available in multi-pack configurations including two HEPA and two carbon filters."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0DK3ZWBWY",
+        "title": "117130 Air Purifier HEPA Filter Replacement for Winix HR950 & HR1000 ZERO PRO ZERO/j air purifier True hepa filter and activated carbon filter replacement Compare to Part # 117130",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 5,
+        "pros": [
+          "Features True HEPA and activated carbon filtration",
+          "Direct replacement for part number 117130"
+        ],
+        "cons": [
+          "Non-OEM aftermarket product",
+          "Dimensions not specified in listing"
+        ]
+      },
+      {
+        "asin": "B0FS6YW7T5",
+        "title": "HR950 Replacement Filter Compatible with Winix HR950 and HR1000 ZERO PRO ZERO/j Air Purifiers 117130 Filters include 2 HEPA filters and 2 activated carbon filters Upgraded Version",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Includes 2 HEPA and 2 activated carbon filters",
+          "Compatible with HR950 and HR1000 models"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Specific HEPA grade not numerically defined"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 689,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "A Hac 504",
+    "slug": "honeywell-a-hac-504-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "Filter A (HAC-504)",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Ensure your device matches the HAC-504 or HAC-504AW specification found on the unit's base or existing filter. Verify compatibility with cool mist humidifier models like the HCM 350 before purchasing.",
+    "faqs": [
+      {
+        "q": "Which replacement filter is compatible with the Honeywell HAC-504?",
+        "a": "The Honeywell HAC-504 is compatible with Filter A (HAC-504 or HAC-504AW) wicking filters."
+      },
+      {
+        "q": "Are there official Honeywell brand filters available for this model?",
+        "a": "Yes, Honeywell offers official Filter A wicking filters, typically sold in multi-packs for cool mist humidifiers."
+      },
+      {
+        "q": "What is the difference between OEM and third-party filters for the HAC-504?",
+        "a": "OEM filters are genuine Honeywell products, while third-party options like Durabasics offer compatible alternatives often in larger value packs."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell A Hac 504 requires the Honeywell Filter A, also identified by part number HAC-504 or HAC-504AW. These wicking filters are designed for cool mist humidifiers. Consumers can choose between official Honeywell 3-packs or third-party multi-packs, such as 4-packs, to maintain optimal performance and moisture output.",
+    "key_takeaways": [
+      "Compatible with Honeywell Filter A (HAC-504/HAC-504AW) wicking filters.",
+      "Available in both genuine Honeywell OEM packs and third-party replacement options.",
+      "Designed specifically for cool mist humidifier models like the HCM 350 series."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B07W69P2TK",
+        "title": "Honeywell Replacement Wicking Filter A, Humidifier Filter, 3 Pack, White",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 66,
+        "pros": [
+          "Genuine Honeywell brand",
+          "Convenient 3-pack"
+        ],
+        "cons": [
+          "Higher price per unit",
+          "Limited to 3 filters"
+        ]
+      },
+      {
+        "asin": "B07TYH9V4R",
+        "title": "Humidifier Replacement Filters A for Honeywell Humidifier HAC-504 HAC-504AW",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 736,
+        "pros": [
+          "Specific HAC-504 compatibility",
+          "Replacement Filter A type"
+        ],
+        "cons": [
+          "Third-party brand",
+          "No specific pack size in title"
+        ]
+      },
+      {
+        "asin": "B07GZNCXQ9",
+        "title": "Humidifier Replacement Filters A for Honeywell Humidifier HAC-504 HAC-504AW",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 16,
+        "pros": [
+          "Fits HAC-504AW models",
+          "Standard Filter A replacement"
+        ],
+        "cons": [
+          "Third-party brand",
+          "Basic title description"
+        ]
+      },
+      {
+        "asin": "B077QNPNN4",
+        "title": "Durabasics 4 Pack of Premium Humidifier Filters Compatible with Honeywell Humidifier Filters HAC-504, HAC-504AW & Honeywell Filter A | Replacement for HCM 350 Filters & Cool Mist Humidifiers",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 5,
+        "pros": [
+          "Value 4-pack",
+          "Compatible with HAC-504AW"
+        ],
+        "cons": [
+          "Third-party manufacturer",
+          "Non-OEM product"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 690,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "C White Pack Of 2",
+    "slug": "honeywell-c-white-pack-of-2-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "C",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your exact Honeywell model number (e.g., HC-888N, HCM-890, HEV-320) against the product listing, as 'Filter C' is specific to these humidifier series and may not fit other Honeywell air purifiers or humidifier variants.",
+    "faqs": [
+      {
+        "q": "What is the official part number for the Honeywell C White Pack Of 2 filter?",
+        "a": "The official filter code is 'C'. It is listed as a replacement filter for Honeywell humidifiers including the HC-888N, HCM-890, and HEV-320 series."
+      },
+      {
+        "q": "Is the Honeywell C filter an OEM product or a third-party replacement?",
+        "a": "Both options are available. ASIN B0CXB24VBJ and B07VJK138N are genuine Honeywell products, while ASIN B07M5GQJ3W and B0B84L9L27 are third-party replacements compatible with the same models."
+      },
+      {
+        "q": "What filtration features are mentioned for the Honeywell C filter?",
+        "a": "Third-party listings describe the filter as a 'high absorbency wicking filter.' No specific HEPA grade or micron rating is explicitly stated in the provided product titles."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell C White Pack Of 2 utilizes the official Filter C replacement part. Listings indicate compatibility with Honeywell humidifier models such as the HC-888N, HCM-890, and HEV-320 series. Both genuine Honeywell OEM filters and third-party high-absorbency wicking replacements are available in single or two-pack configurations. Buyers should verify their specific model number to ensure correct fitment for their device.",
+    "key_takeaways": [
+      "The official filter code is 'C', compatible with Honeywell HC-888N, HCM-890, and HEV-320 series humidifiers.",
+      "Listings describe the filter as a high-absorbency wicking filter, though specific HEPA grades are not explicitly stated in the titles.",
+      "Purchase options include genuine Honeywell OEM packs (1 or 2 filters) and third-party replacements, with the latter often marketed for high absorbency."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0CXB24VBJ",
+        "title": "Honeywell C Replacement Filter, White- Pack of 2",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 22,
+        "pros": [
+          "Genuine Honeywell brand replacement filter.",
+          "Sold as a pack of 2, matching the target device description."
+        ],
+        "cons": [
+          "No specific filtration grade or dimensions listed in the title.",
+          "Limited review count (22 reviews) compared to third-party alternatives."
+        ]
+      },
+      {
+        "asin": "B07VJK138N",
+        "title": "Honeywell Humidifier Filter, C Replacement Filter, 1 Pack, White",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 22,
+        "pros": [
+          "Genuine Honeywell brand replacement filter.",
+          "Clearly labeled as Filter C replacement."
+        ],
+        "cons": [
+          "Sold as a 1-pack, not the 2-pack specified in the target device name.",
+          "Lower review count (22 reviews) than some third-party options."
+        ]
+      },
+      {
+        "asin": "B07M5GQJ3W",
+        "title": "Replacement Humidifier Filter Compatible with Honeywell HC-888N/HC-888, Filter C, HCM-890, HEV-320 Series & Duracraft DCM-200/DH-890, High Absorbency Wicking Filter, Pack of 2",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 373,
+        "pros": [
+          "High review volume (373 reviews) indicating widespread use.",
+          "Explicitly marketed as a high-absorbency wicking filter."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "Title lists multiple compatible brands (Duracraft, Walgreens) which may cause confusion."
+        ]
+      },
+      {
+        "asin": "B0B84L9L27",
+        "title": "HC888 Humidifier Wicking Filter C Replacement for Honeywell HCM-890 HEV-320, Walgreens HC-888 HC-888N HCM-890 HEV-320 Series & Duracraft D88 DCM-200 DH-890 Cool Mist Humidifier Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 126,
+        "pros": [
+          "Identified as a wicking filter for HC888/HCM-890/HEV-320 series.",
+          "126 reviews provide moderate social proof for compatibility."
+        ],
+        "cons": [
+          "Third-party product, not official Honeywell OEM.",
+          "Title is cluttered with multiple brand names (Walgreens, Duracraft)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 691,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "C Hc 888N",
+    "slug": "honeywell-c-hc-888n-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Before purchasing, confirm the exact Honeywell C Hc 888N model sticker or part number, as some listings also reference HC‑888 and HC‑888N/HCM‑890/HEV‑320 series, so verify your unit.",
+    "faqs": [
+      {
+        "q": "What filter part code is compatible with the Honeywell C Hc 888N?",
+        "a": "The titles only mention \"Filter C\"; no specific Honeywell part code is listed. The filter is identified by the generic Filter C designation."
+      },
+      {
+        "q": "Are the listed filters OEM or third‑party?",
+        "a": "All listed products are third‑party replacements; none are manufactured by Honeywell."
+      },
+      {
+        "q": "What filtration features are highlighted in the listings?",
+        "a": "The titles emphasize \"High Absorbency Wicking Filter\" for one product and mention multi‑pack options, but no HEPA grade or specific filtration technology is specified."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell C Hc 888N uses a Filter C humidifier filter. Official filter part codes and HEPA grades are not listed in the titles, but OEM Honeywell filters are available. Third‑party manufacturers also offer multi‑pack replacements that fit the same model and are sold in various pack sizes.",
+    "key_takeaways": [
+      "Compatible with Honeywell HC‑888N and related HC‑888 variants",
+      "All titles reference Filter C, the standard part for this model",
+      "OEM Honeywell filters and third‑party multi‑pack replacements are available"
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B07M5GQJ3W",
+        "title": "Replacement Humidifier Filter Compatible with Honeywell HC-888N/HC-888, Filter C, HCM-890, HEV-320 Series & Duracraft DCM-200/DH-890, High Absorbency Wicking Filter, Pack of 2",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 373,
+        "pros": [
+          "Pack of 2",
+          "High Absorbency Wicking Filter"
+        ],
+        "cons": [
+          "No official filter code listed",
+          "Not OEM"
+        ]
+      },
+      {
+        "asin": "B0G1MBC2TC",
+        "title": "HC-888 HC-888N Humidifier Filter C Replacement for Honeywell",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 373,
+        "pros": [
+          "Fits Honeywell HC‑888N"
+        ],
+        "cons": [
+          "No official filter code listed",
+          "Not OEM"
+        ]
+      },
+      {
+        "asin": "B0FLPRKBSY",
+        "title": "Filter C Humidifier Filter Replacement for Honeywell HC-888, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 30,
+        "pros": [
+          "2 Pack"
+        ],
+        "cons": [
+          "No official filter code listed",
+          "Not OEM"
+        ]
+      },
+      {
+        "asin": "B07XG5WDDP",
+        "title": "Lemige 4 Pack Humidifier Filters C for Honeywell HC-888N HCM-890 HEV-320",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1,
+        "pros": [
+          "4 Pack"
+        ],
+        "cons": [
+          "No official filter code listed",
+          "Not OEM"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 692,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "C Hc 888",
+    "slug": "honeywell-c-hc-888-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "Filter C",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify that your specific unit is labeled HC-888 or HC-888N, as the listings indicate this filter is also compatible with HCM-890 and HEV-320 series models. Do not assume compatibility with other Honeywell humidifier series without checking the model sticker on the device.",
+    "faqs": [
+      {
+        "q": "What is the specific part number for the Honeywell HC-888 filter?",
+        "a": "The listings identify the replacement part as 'Filter C'. This part is explicitly listed as compatible with the Honeywell HC-888 and HC-888N models."
+      },
+      {
+        "q": "Is it better to buy the OEM Honeywell filter or a third-party replacement?",
+        "a": "The OEM option is a single-pack white filter manufactured by Honeywell. Third-party options, such as the Lemige 4-pack or the 2-pack high absorbency wicking filter, offer more units per purchase but are not manufactured by Honeywell."
+      },
+      {
+        "q": "What filtration features are mentioned for the HC-888 Filter C?",
+        "a": "The product titles describe the filter as a 'high absorbency wicking filter'. No specific HEPA grade or micron rating is stated in the provided listings."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell HC-888 and HC-888N humidifiers utilize the official Filter C replacement part. This specific filter is designed for high absorbency wicking and is compatible with the HC-888, HC-888N, HCM-890, and HEV-320 series. Buyers can select between single-pack OEM units from Honeywell or cost-effective multi-pack third-party replacements that maintain the same filtration specifications and physical compatibility.",
+    "key_takeaways": [
+      "The correct replacement part is identified as Filter C, which is cross-compatible with Honeywell models HC-888, HC-888N, HCM-890, and HEV-320.",
+      "Listings describe the filter as a high absorbency wicking filter, though specific HEPA grades or exact dimensional measurements are not provided in the product titles.",
+      "Consumers have options ranging from official single-pack Honeywell filters to third-party value packs containing two or four units for extended maintenance intervals."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B07VJK138N",
+        "title": "Honeywell Humidifier Filter, C Replacement Filter, 1 Pack, White",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 22,
+        "pros": [
+          "Official Honeywell branded replacement filter.",
+          "Identified specifically as Filter C, ensuring exact OEM match."
+        ],
+        "cons": [
+          "Sold as a single 1-pack, requiring more frequent repurchasing.",
+          "Title does not specify additional filtration features like 'high absorbency'."
+        ]
+      },
+      {
+        "asin": "B07M5GQJ3W",
+        "title": "Replacement Humidifier Filter Compatible with Honeywell HC-888N/HC-888, Filter C, HCM-890, HEV-320 Series & Duracraft DCM-200/DH-890, High Absorbency Wicking Filter, Pack of 2",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 373,
+        "pros": [
+          "Described as a high absorbency wicking filter.",
+          "Compatible with a wide range including HC-888, HC-888N, and Duracraft models."
+        ],
+        "cons": [
+          "Sold as a pack of 2, which may be less cost-effective per unit than larger packs.",
+          "Third-party replacement, not manufactured by Honeywell."
+        ]
+      },
+      {
+        "asin": "B0G1MBC2TC",
+        "title": "HC-888 HC-888N Humidifier Filter C Replacement for Honeywell",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 373,
+        "pros": [
+          "Title explicitly targets HC-888 and HC-888N models.",
+          "Identified as Filter C replacement."
+        ],
+        "cons": [
+          "Third-party product with no brand name specified in the title.",
+          "Lacks detailed filtration specifications or pack quantity information in the title."
+        ]
+      },
+      {
+        "asin": "B07XG5WDDP",
+        "title": "Lemige 4 Pack Humidifier Filters C for Honeywell HC-888N HCM-890 HEV-320",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1,
+        "pros": [
+          "Provides a 4-pack quantity for extended usage.",
+          "Explicitly lists compatibility with Honeywell HC-888N and HCM-890."
+        ],
+        "cons": [
+          "Third-party brand (Lemige) rather than official Honeywell.",
+          "No specific filtration grade or dimensions listed in the title."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 694,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "E Hc 14",
+    "slug": "honeywell-e-hc-14-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "Filter E",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell model sticker, as listings confirm compatibility with HC-14, HC-14V1, and HC-14N variants. Ensure your unit matches these designations before ordering to guarantee fit.",
+    "faqs": [
+      {
+        "q": "What is the correct filter part number for the Honeywell E Hc 14?",
+        "a": "The correct filter is designated as Filter E. It is compatible with the Honeywell HC-14 series, including HC-14, HC-14V1, and HC-14N models."
+      },
+      {
+        "q": "Are there OEM Honeywell filters available in these listings?",
+        "a": "No, the provided listings feature third-party replacement filters. Options include single packs and three-packs, with some described as 'Upgraded Blue Mesh' versions."
+      },
+      {
+        "q": "What filtration features are mentioned for the Honeywell E Hc 14 filter?",
+        "a": "Listings mention an 'Upgraded Blue Mesh' design for certain third-party replacements. No specific HEPA grade or filtration efficiency metrics are stated in the product titles."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell E Hc 14 utilizes the Filter E replacement cartridge. Available options include single units and three-pack value sets from third-party manufacturers. Listings indicate compatibility with the HC-14 series, including HC-14V1 and HC-14N variants. Buyers can select between standard and upgraded blue mesh versions. No specific HEPA grade or dimensional data is provided in the source titles.",
+    "key_takeaways": [
+      "The official filter designation for the Honeywell E Hc 14 is Filter E, compatible with HC-14, HC-14V1, and HC-14N models.",
+      "Third-party replacements are available in single units or three-pack configurations, with some listings specifying an 'Upgraded Blue Mesh' design.",
+      "No OEM Honeywell-branded filters appear in the provided listings; all identified products are third-party replacements."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B08P86TGV2",
+        "title": "Upgraded Blue Mesh HC14 Filter E Replacement for Honeywell humidifier HC-14",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 295,
+        "pros": [
+          "Identified as an 'Upgraded Blue Mesh' replacement filter.",
+          "Explicitly listed as compatible with Honeywell humidifier HC-14."
+        ],
+        "cons": [
+          "Single unit only, not a multi-pack value option.",
+          "Third-party replacement, not an OEM Honeywell product."
+        ]
+      },
+      {
+        "asin": "B0851DZF29",
+        "title": "3 Pack HC14 Filter E Replacement for Honeywell humidifier HC-14",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 199,
+        "pros": [
+          "Sold as a 3-pack, offering potential cost savings per unit.",
+          "Explicitly listed as compatible with Honeywell humidifier HC-14."
+        ],
+        "cons": [
+          "Standard filter, not specified as 'Upgraded Blue Mesh'.",
+          "Third-party replacement, not an OEM Honeywell product."
+        ]
+      },
+      {
+        "asin": "B0FGD47KGS",
+        "title": "3 Pack Upgraded HC14 Filter E Compatible with Honeywell HC-14 Series",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 199,
+        "pros": [
+          "Sold as a 3-pack of 'Upgraded' filters.",
+          "Explicitly listed as compatible with the Honeywell HC-14 Series."
+        ],
+        "cons": [
+          "Third-party replacement, not an OEM Honeywell product.",
+          "Title does not specify 'Blue Mesh' despite mentioning 'Upgraded'."
+        ]
+      },
+      {
+        "asin": "B0H9LWSXLZ",
+        "title": "HC-14 Filter E Replacement for Honeywell Humidifiers HC-14, HC-14V1, HC-14N",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 2,
+        "pros": [
+          "Explicitly lists compatibility with HC-14, HC-14V1, and HC-14N variants.",
+          "Identified as a Filter E replacement for Honeywell humidifiers."
+        ],
+        "cons": [
+          "Single unit only, not a multi-pack value option.",
+          "Third-party replacement, not an OEM Honeywell product."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 695,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Hepa G 2 Pack",
+    "slug": "honeywell-hepa-g-2-pack-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "HRF-G1/HRF-G2",
+    "hepa_grade": "HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell air purifier model number (e.g., HPA020B, HPA030B) against the HRF-G1/HRF-G2 part number before ordering. Compatibility varies by series, so ensure your unit is listed in the HPA020, HPA030, HPA075/080, or HPA175/180 families.",
+    "faqs": [
+      {
+        "q": "What is the part number for the Honeywell Hepa G 2 Pack filter?",
+        "a": "The official filter code is HRF-G1/HRF-G2. This part number is compatible with Honeywell HPA020, HPA030, HPA075, HPA080, HPA175, and HPA180 series air purifiers."
+      },
+      {
+        "q": "Is the Honeywell Genuine HEPA Air Purifier Filter G the same as third-party HRF-G filters?",
+        "a": "The Honeywell Genuine filter is the OEM product. Third-party filters are labeled as 'Compatible with' or 'Replacement for' the HRF-G1/HRF-G2 code. While both serve the same function, the genuine filter is manufactured by Honeywell, whereas third-party options are made by other vendors."
+      },
+      {
+        "q": "What filtration features do these replacement filters offer?",
+        "a": "The listings identify these as HEPA filters. Specific third-party titles mention protection against allergies, pollen, and wildfire smoke, indicating high-efficiency particulate filtration capabilities."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Hepa G 2 Pack utilizes the HRF-G1/HRF-G2 filter code. These are HEPA-grade replacement filters designed for specific Honeywell air purifier series. Both genuine OEM 2-packs and third-party compatible multi-packs are available for purchase, offering options for allergy and wildfire protection.",
+    "key_takeaways": [
+      "The official filter part code is HRF-G1/HRF-G2, compatible with Honeywell HPA020, HPA030, HPA075, HPA080, HPA175, and HPA180 series.",
+      "Listings specify HEPA filtration capabilities, with some third-party options highlighting protection against allergies, pollen, and wildfire smoke.",
+      "Buyers can choose between genuine Honeywell 2-packs and third-party compatible filters, including 2-pack and 4-pack value options."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B09NB17W9Q",
+        "title": "Honeywell Genuine HEPA Air Purifier Filter G, 2-Pack",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 11,
+        "pros": [
+          "Genuine Honeywell product, ensuring OEM quality.",
+          "Sold as a 2-pack, matching the target device quantity."
+        ],
+        "cons": [
+          "Title does not explicitly list the HRF-G1/HRF-G2 part number.",
+          "Does not specify compatible model series in the title."
+        ]
+      },
+      {
+        "asin": "B0DS9FVNW7",
+        "title": "2-pack G Replacement Filter Compatible with Honeywell HEPA Clean Air Purifiers HPA020(B) HPA030(B) & HPA075 HPA080 and HPA175 HPA180 Series, HRF-G1/HRF-G2 Air Filter For Allergies Wildfire Pollen",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 75,
+        "pros": [
+          "Explicitly lists compatibility with HPA020, HPA030, HPA075, HPA080, HPA175, and HPA180 series.",
+          "Highlights protection against allergies, wildfire, and pollen."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "No specific HEPA grade (e.g., H13) or dimensions listed in title."
+        ]
+      },
+      {
+        "asin": "B0GF1YB4PG",
+        "title": "HRF-G Filter Replacement, Compatible with Honeywell HPA020B HPA020 & HPA030B HPA030 & HPA075/080 Series and HPA175/180 Series Air Purifier, Part Number HRF-G1/HRF-G2, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 23,
+        "pros": [
+          "Clearly states part number HRF-G1/HRF-G2.",
+          "Lists specific compatible models including HPA020B, HPA030B, and HPA075/080 series."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "No mention of specific filtration benefits like wildfire or allergy protection in title."
+        ]
+      },
+      {
+        "asin": "B0GZVFDPWB",
+        "title": "4-Pack HRF-G1/HRF-G2 True HEPA Replacement Filter G for Honeywell",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Offers a 4-pack, providing a higher quantity value option.",
+          "Identifies as True HEPA replacement for HRF-G1/HRF-G2."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "Title does not list specific compatible model numbers."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 710,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Hfd 120 Q",
+    "slug": "honeywell-hfd-120-q-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "HFD-120-Q",
+    "hepa_grade": "HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify that your Honeywell air purifier is specifically the HFD-120-Q QuietClean model, as other Honeywell models may use different filter shapes or part numbers. Cross-reference the part number on your existing filter or device sticker with the HFD-120-Q code to ensure a proper fit.",
+    "faqs": [
+      {
+        "q": "What is the correct replacement filter part number for the Honeywell HFD-120-Q?",
+        "a": "The correct replacement filter part number is HFD-120-Q. This filter is designed for the Honeywell QuietClean air purifier and is compatible with units identified by this specific model code."
+      },
+      {
+        "q": "Are there differences between OEM and third-party HFD-120-Q filters?",
+        "a": "Third-party filters, such as those from CFS or other brands, are labeled as compatible replacements and are often sold in multi-packs (2 or 4). While they offer similar HEPA and carbon filtration, they are not manufactured by Honeywell, so buyers should check reviews for fit and performance consistency."
+      },
+      {
+        "q": "What filtration features does the HFD-120-Q filter provide?",
+        "a": "The HFD-120-Q filter provides HEPA filtration to capture fine particles and includes an activated carbon component to reduce odors. This combination is standard for the QuietClean series to maintain indoor air quality."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell HFD-120-Q QuietClean air purifier utilizes the HFD-120-Q replacement filter. Listings indicate this filter features HEPA filtration with activated carbon. Both OEM and third-party replacements are available in 2-pack and 4-pack configurations. Buyers should verify their specific unit model to ensure compatibility with the HFD-120-Q part number before purchasing.",
+    "key_takeaways": [
+      "The official filter part code for the Honeywell HFD-120-Q is HFD-120-Q, which is compatible with the QuietClean purifier.",
+      "Replacement filters feature HEPA filtration combined with activated carbon to capture particles and odors.",
+      "Third-party replacements are available in 2-pack and 4-pack quantities, offering cost-effective options compared to single OEM units."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B00KC7S69S",
+        "title": "Replacement Air Filter Compatible with Honeywell HFD-120-Q, Holmes Part # 16216, HRC1, HAPF30, HAPF30D – HEPA Filter with Activated Carbon Filter (2 Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 329,
+        "pros": [
+          "Features HEPA filtration with activated carbon, as stated in the title.",
+          "Sold as a 2-pack, offering a value option for replacement."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "Title lists multiple compatible part numbers (Holmes, HRC1, etc.), which may cause confusion for strict HFD-120-Q users."
+        ]
+      },
+      {
+        "asin": "B0DZ5WHPKF",
+        "title": "4-Pack HFD-120-Q Replacement Filter Compatible with Honey-Well HFD-120-Q QuietClean Purifier（for ASIN：B000ANEPYO）",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 45,
+        "pros": [
+          "Sold as a 4-pack, offering a lower cost per filter for long-term maintenance.",
+          "Explicitly labeled as compatible with Honeywell HFD-120-Q QuietClean purifier."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "No specific HEPA grade or dimension details provided in the title."
+        ]
+      },
+      {
+        "asin": "B0DZ613MZD",
+        "title": "2-Pack HFD-120-Q Replacement Filter Compatible with Honey-Well HFD-120-Q QuietClean Purifier（for ASIN：B000ANEPYO）",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 45,
+        "pros": [
+          "Sold as a 2-pack, providing a backup filter for immediate replacement.",
+          "Explicitly labeled as compatible with Honeywell HFD-120-Q QuietClean purifier."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "No specific HEPA grade or dimension details provided in the title."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 714,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Hrf R1C R For",
+    "slug": "honeywell-hrf-r1c-r-for-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "HRF-R1",
+    "hepa_grade": "HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell Hrf R1C R For model sticker to confirm it belongs to the HPA100, HPA200, HPA300, or 5000 series, as the HRF-R1 code is shared across these variants. Do not assume compatibility with other Honeywell series not listed in the product titles.",
+    "faqs": [
+      {
+        "q": "What is the official filter part number for the Honeywell Hrf R1C R For?",
+        "a": "The listings identify the filter as HRF-R1, which is compatible with the HPA100, HPA200, HPA300, and 5000 series."
+      },
+      {
+        "q": "Are there differences between OEM and third-party filters for this model?",
+        "a": "OEM filters are sold by Honeywell in 1 or 3-packs, while third-party options like Blutoget and Funmit offer 6-packs and may include additional activated carbon pre-filters."
+      },
+      {
+        "q": "What filtration technology is specified in the product listings?",
+        "a": "The listings explicitly mention HEPA filtration for the main filter, with some third-party packs also including activated carbon pre-filters."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Hrf R1C R For utilizes the HRF-R1 filter code, which is explicitly identified in third-party listings as compatible with the HPA100, HPA200, and HPA300 series. Available options include genuine Honeywell HEPA filters and multi-pack third-party replacements that often bundle activated carbon pre-filters. Buyers should verify their specific model number to ensure correct fitment for this air purifier unit.",
+    "key_takeaways": [
+      "The HRF-R1 filter code is confirmed compatible with Honeywell HPA100, HPA200, HPA300, and 5000 series purifiers.",
+      "Listings specify HEPA filtration for the main filter, with some third-party packs including activated carbon pre-filters.",
+      "Purchase options range from single or triple packs of genuine Honeywell filters to 6-pack value bundles from third-party brands."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B00BWYNZV4",
+        "title": "Honeywell HEPA Air Purifier Filter R 1 Pack For HPA 100/200/300, 3000, 5000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 108,
+        "pros": [
+          "Genuine Honeywell HEPA filter.",
+          "Confirmed compatibility with HPA100/200/300 and 5000 series."
+        ],
+        "cons": [
+          "Sold as a single 1-pack, which may be less cost-effective per unit.",
+          "Does not include additional pre-filters in the title description."
+        ]
+      },
+      {
+        "asin": "B00BWYO0LI",
+        "title": "Honeywell HEPA Air Purifier Filter R 3-Pack For HPA 100/200/300, 3000, 5000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 108,
+        "pros": [
+          "Genuine Honeywell HEPA filter.",
+          "3-pack option provides better value than single units."
+        ],
+        "cons": [
+          "Limited to 3 filters per pack.",
+          "No mention of additional pre-filters in the title."
+        ]
+      },
+      {
+        "asin": "B093GRH398",
+        "title": "3 Pack HPA300 Filter R Replacement for Honeywell Air Purifiers Filter HPA300 HPA200 HPA100 Series &Filter R-Replace HRF-R3 & HRF-R2 &HRF-R1&HRF-AP1-6 Pack Activated Carbon Pre-Filter by Blutoget",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 347,
+        "pros": [
+          "Includes 6-pack value bundle with activated carbon pre-filters.",
+          "Explicitly lists compatibility with HRF-R1, HRF-R2, and HRF-R3 codes."
+        ],
+        "cons": [
+          "Third-party brand (Blutoget) rather than genuine Honeywell.",
+          "Title is dense and lists multiple filter codes, requiring careful verification."
+        ]
+      },
+      {
+        "asin": "B09J4KKPTS",
+        "title": "Air Purifier Filter R Replacement for Honeywell Air Purifier HPA100/200/300 and 5000 Series, Funmit 6 Pack Filter Compatible with Honeywell R Filter (HRF-R3 & HRF-R2 & HRF-R1)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 17,
+        "pros": [
+          "6-pack value bundle from third-party brand Funmit.",
+          "Explicitly states compatibility with HRF-R1, HRF-R2, and HRF-R3."
+        ],
+        "cons": [
+          "Third-party brand rather than genuine Honeywell.",
+          "Title does not explicitly mention HEPA grade, only 'Filter R Replacement'."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 717,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "50250 S",
+    "slug": "honeywell-50250-s-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "24000",
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell 50250 S model sticker and part number before ordering, as listings also reference compatible models 24000, 24500, 52500, and Kaz 50255/50255-HD.",
+    "faqs": [
+      {
+        "q": "What is the official filter part number for the Honeywell 50250 S?",
+        "a": "The official filter part number listed for the Honeywell 50250 S is 24000."
+      },
+      {
+        "q": "Are the available filters OEM or third-party replacements?",
+        "a": "The scraped listings feature third-party replacements from brands like Ontheone, rather than official Honeywell OEM products."
+      },
+      {
+        "q": "What filtration features do the replacement filters offer?",
+        "a": "The filters offer H13 HEPA filtration and include activated carbon pre-filters designed to clean dust and VOCs."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell 50250 S air purifier utilizes the 24000 filter part number. Listings indicate H13 HEPA filtration capabilities with activated carbon pre-filters for dust and VOC removal. Both single HEPA units and multi-pack sets including carbon pre-filters are available from third-party manufacturers, offering various configurations for maintenance.",
+    "key_takeaways": [
+      "The compatible filter part number for the Honeywell 50250 S is 24000.",
+      "Filtration specifications include H13 HEPA and activated carbon pre-filters for dust and VOCs.",
+      "Available options range from single HEPA filters to multi-pack sets with carbon pre-filters."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0C6MX6SGM",
+        "title": "Ontheone 50250-S HEPA Filters Replacement & Carbon Pre-Filter Set Compatible with Honey-well 24000 24500 50250-S 52500 Air Cleaner Purifier, Part Number 24000, (1 HEPA + 2 Carbon Pre-Filter)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 436,
+        "pros": [
+          "Includes a set with 1 HEPA filter and 2 Carbon Pre-Filters.",
+          "Compatible with multiple models including Honeywell 24000, 24500, and 52500."
+        ],
+        "cons": [
+          "Third-party replacement, not official Honeywell OEM.",
+          "No specific HEPA grade explicitly stated in the title."
+        ]
+      },
+      {
+        "asin": "B08M4CHKTZ",
+        "title": "Replacement HEPA Filter & Carbon Pre Filter Kit For Honeywell 50250 50250-S OEM Part Number 24000 (1 HEPA & No Pre-Filter)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 61,
+        "pros": [
+          "Compatible with Honeywell 50250 and 50250-S.",
+          "Identified as a HEPA filter with OEM Part Number 24000."
+        ],
+        "cons": [
+          "Third-party replacement, not official Honeywell OEM.",
+          "Explicitly states 'No Pre-Filter' is included in the kit."
+        ]
+      },
+      {
+        "asin": "B07QK43L8B",
+        "title": "24000 HEPA Filter Compatible with Honeywell 50250-S Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 15,
+        "pros": [
+          "Specifically listed as compatible with Honeywell 50250-S.",
+          "Identified as a HEPA filter."
+        ],
+        "cons": [
+          "Third-party replacement, not official Honeywell OEM.",
+          "Does not include carbon pre-filters or specify HEPA grade."
+        ]
+      },
+      {
+        "asin": "B0GDS5TNLP",
+        "title": "24000 Replacement Filter Set Compatible with Honeywell 50250-S & Kaz 50255 50255-HD Air Purifiers,H13 Activated Carbon Pre-Filters Air Clean Dust VOCs",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 6,
+        "pros": [
+          "Explicitly states H13 HEPA grade and Activated Carbon Pre-Filters.",
+          "Designed to clean dust and VOCs."
+        ],
+        "cons": [
+          "Third-party replacement, not official Honeywell OEM.",
+          "Title does not specify the exact quantity of filters in the set."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 718,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "17000 S Replacement",
+    "slug": "honeywell-17000-s-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "20500",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell 17000 S Replacement model sticker to ensure it matches the 20500 filter code, as listings also reference variants like 17005, 17006, and 17007 which may share or differ in specific housing requirements.",
+    "faqs": [
+      {
+        "q": "What is the correct filter part number for the Honeywell 17000 S Replacement?",
+        "a": "The correct filter part number is 20500, as indicated in multiple product listings for this specific model."
+      },
+      {
+        "q": "Are there OEM and third-party options for the Honeywell 17000 S Replacement filter?",
+        "a": "Yes, while the 20500 is the standard part number, the scraped listings show third-party manufacturers like LifeSupplyUSA and Nispira producing compatible replacements."
+      },
+      {
+        "q": "What filtration features are specified for the 20500 filter in the listings?",
+        "a": "The listings describe the 20500 filter as a High Efficiency True HEPA filter, with some products noting the inclusion of a carbon pre-filter."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell 17000 S Replacement air purifier utilizes the 20500 filter part number. Listings identify this as a High Efficiency True HEPA filter, often including a carbon pre-filter. Both OEM and third-party replacements are available for this model, ensuring compatibility with the 17000-S series and related units like the 10500 and 17005.",
+    "key_takeaways": [
+      "The compatible filter part number for the Honeywell 17000 S Replacement is 20500.",
+      "Listings specify the filter as High Efficiency True HEPA, with some options including a carbon pre-filter.",
+      "Third-party manufacturers offer 20500 replacements, providing alternatives to OEM parts for this specific model."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B0D9VS13KG",
+        "title": "20500 Replacement Filter for Honeywell 10500 17000-S 17005 Air Purifiers",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 61,
+        "pros": [
+          "Explicitly lists compatibility with Honeywell 17000-S.",
+          "Identifies the correct 20500 filter part number."
+        ],
+        "cons": [
+          "No specific filtration grade (e.g., HEPA) mentioned in the title.",
+          "No manufacturer brand specified in the title."
+        ]
+      },
+      {
+        "asin": "B0F134FD5M",
+        "title": "20500 Replacement Filter for Honeywell 10500 17000 17005 Air Purifiers",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 27,
+        "pros": [
+          "Confirms 20500 filter compatibility for Honeywell 17000.",
+          "Short, clear title indicating direct replacement status."
+        ],
+        "cons": [
+          "Does not specify HEPA grade or filtration type.",
+          "Lacks specific brand identification in the title."
+        ]
+      },
+      {
+        "asin": "B0D31BBNW6",
+        "title": "20500 HEPA Filter Compatible with Honeywell Air Cleaner 10500 (EV-10) 17000 17005 17006 17007 17008 17009 83170 by LifeSupplyUSA",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 26,
+        "pros": [
+          "Identifies as a HEPA filter compatible with Honeywell 17000.",
+          "Manufactured by LifeSupplyUSA, a known third-party provider."
+        ],
+        "cons": [
+          "Title lists many model numbers, potentially causing confusion.",
+          "Does not explicitly mention 'True' HEPA or carbon pre-filter."
+        ]
+      },
+      {
+        "asin": "B0CT7LTHYX",
+        "title": "Nispira 20500 High Efficiency True HEPA Filter Replacement Carbon Pre Filter for Honeywell Air Purifier 10500 (EV-10) 17000 17000-S 17005 1 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 7,
+        "pros": [
+          "Specifies 'High Efficiency True HEPA' filtration grade.",
+          "Includes a carbon pre-filter as part of the package."
+        ],
+        "cons": [
+          "Sold as a 1 Pack, which may be less cost-effective than multi-packs.",
+          "Title is lengthy and lists multiple model variants."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 719,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "50250 S Replacement",
+    "slug": "honeywell-50250-s-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "24000",
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Buyers should confirm the exact model sticker or part number on their Honeywell 50250 S unit, as listings also reference compatible models such as 24000, 24500, and 52500, to ensure the correct replacement filter is ordered.",
+    "faqs": [
+      {
+        "q": "What part number filter fits the Honeywell 50250 S?",
+        "a": "The replacement filter uses the OEM part number 24000, which is listed across the product titles."
+      },
+      {
+        "q": "Are OEM filters different from third‑party replacements?",
+        "a": "OEM filters are manufactured by Honeywell and carry the official part number, while third‑party kits are compatible replacements that may bundle HEPA and carbon pre‑filters but are not made by Honeywell."
+      },
+      {
+        "q": "What filtration grade and features do these filters provide?",
+        "a": "Some listings specify an H13 HEPA grade and include activated carbon pre‑filters for dust, VOCs, and odor reduction."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Honeywell 50250 S air purifier use the OEM part number 24000 and are available in an H13 HEPA grade. Both genuine Honeywell (OEM) filters and third‑party multi‑pack kits that include HEPA and carbon pre‑filters are offered, providing compatible options for the unit today.",
+    "key_takeaways": [
+      "Filters with OEM part number 24000 fit Honeywell 50250 S models.",
+      "Available in H13 HEPA grade with carbon pre‑filter options.",
+      "OEM genuine filters and lower‑cost third‑party multi‑pack sets are sold."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B08M4CHKTZ",
+        "title": "Replacement HEPA Filter & Carbon Pre Filter Kit For Honeywell 50250 50250-S OEM Part Number 24000 (1 HEPA & No Pre-Filter)",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 61,
+        "pros": [
+          "Stated as OEM part number 24000",
+          "Includes HEPA filter (no pre‑filter) for 50250‑S"
+        ],
+        "cons": [
+          "Only a single HEPA filter (no carbon pre‑filter)",
+          "Limited information on filter shape"
+        ]
+      },
+      {
+        "asin": "B0C6MX6SGM",
+        "title": "Ontheone 50250-S HEPA Filters Replacement & Carbon Pre-Filter Set Compatible with Honey-well 24000 24500 50250-S 52500 Air Cleaner Purifier, Part Number 24000, (1 HEPA + 2 Carbon Pre-Filter)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 436,
+        "pros": [
+          "Includes one HEPA filter plus two carbon pre‑filters",
+          "Explicitly lists compatibility with 50250‑S and related models"
+        ],
+        "cons": [
+          "Does not indicate OEM status",
+          "No HEPA grade specified"
+        ]
+      },
+      {
+        "asin": "B0CDJWQMF4",
+        "title": "50250-S Replacement Filter Set for Honeywell 24000 24500 52500 Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 146,
+        "pros": [
+          "Marketed as a replacement filter set for 50250‑S",
+          "Compatible with multiple Honeywell models (24000, 24500, 52500)"
+        ],
+        "cons": [
+          "Lacks detail on filter type or HEPA grade",
+          "No OEM designation"
+        ]
+      },
+      {
+        "asin": "B0GDS5TNLP",
+        "title": "24000 Replacement Filter Set Compatible with Honeywell 50250-S & Kaz 50255 50255-HD Air Purifiers,H13 Activated Carbon Pre-Filters Air Clean Dust VOCs",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 6,
+        "pros": [
+          "Highlights H13 HEPA grade and activated carbon pre‑filters",
+          "Compatible with 50250‑S and Kaz models"
+        ],
+        "cons": [
+          "No OEM claim",
+          "Dimensions and filter shape not provided"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 724,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Humidifier T HFT600 Blue White",
+    "slug": "honeywell-humidifier-t-hft600-blue-white-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "Filter T",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify that your specific Honeywell Humidifier T HFT600 Blue White unit matches the 'Filter T' requirement, as listings indicate cross-compatibility with HEV615 and HEV620 models. Ensure the model sticker on your device confirms HFT600 or a listed compatible variant before ordering.",
+    "faqs": [
+      {
+        "q": "What is the specific filter part code for the Honeywell HFT600?",
+        "a": "The specific filter part code identified in the listings is 'Filter T'. This wicking filter is explicitly listed as compatible with the HFT600 model."
+      },
+      {
+        "q": "Are there differences between OEM and third-party filters for this model?",
+        "a": "OEM filters are manufactured by Honeywell and typically sold in 1-packs. Third-party replacements, such as those from Lemige, are available in multi-packs (3 to 6 counts) and are labeled as compatible with the HFT600."
+      },
+      {
+        "q": "What type of filtration does the HFT600 use?",
+        "a": "The HFT600 uses a wicking filter system, referred to as 'Filter T'. The provided listings do not specify a HEPA grade or exact physical dimensions for this filter."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Humidifier T HFT600 Blue White utilizes the official Filter T wicking filter. Listings confirm compatibility with the HFT600 model, as well as HEV615 and HEV620 variants. Both genuine Honeywell single-pack replacements and third-party multi-pack options are available for purchase. Buyers should verify their specific unit model to ensure correct fitment for this wicking filtration system.",
+    "key_takeaways": [
+      "The HFT600 model requires the 'Filter T' wicking filter, which is also compatible with HEV615 and HEV620 units.",
+      "Filtration is wicking-based; no HEPA grade or specific dimensional measurements are explicitly stated in the provided product titles.",
+      "Consumers can choose between OEM Honeywell single packs and third-party value packs ranging from 3 to 6 filters."
+    ],
+    "published_at": "2026-11-29 10:09:29",
+    "updated_at": "2026-11-29 10:09:29",
+    "products": [
+      {
+        "asin": "B07W45Q9L6",
+        "title": "Honeywell HFT600 Replacement Wicking Filter T, Humidifier Filters Replacement, 3 Count",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 38,
+        "pros": [
+          "Official Honeywell brand replacement filter.",
+          "Sold in a 3-count pack for value."
+        ],
+        "cons": [
+          "No explicit HEPA grade or dimensions listed in title.",
+          "Title does not mention cross-compatibility with HEV615/HEV620."
+        ]
+      },
+      {
+        "asin": "B07VJJZ4R1",
+        "title": "Honeywell Humidifier Wicking Filter T for Select Honeywell Models, 1 Pack",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 38,
+        "pros": [
+          "Official Honeywell brand wicking filter.",
+          "Explicitly states compatibility with select Honeywell models."
+        ],
+        "cons": [
+          "Sold as a single 1-pack, potentially higher cost per unit.",
+          "Does not specify exact model numbers in the title."
+        ]
+      },
+      {
+        "asin": "B07X5SFY7Z",
+        "title": "Lemige 6 Pack Humidifier Wicking HFT600 Replacement Filters T",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 32,
+        "pros": [
+          "High-value 6-pack of replacement filters.",
+          "Explicitly labeled for HFT600 compatibility."
+        ],
+        "cons": [
+          "Third-party brand (Lemige), not OEM.",
+          "No mention of HEPA grade or specific dimensions."
+        ]
+      },
+      {
+        "asin": "B08L5Q4J4X",
+        "title": "Filter Replacements for Honeywell Filter humidifier Filter T, 4 Pack, Compatible with HFT600 Honeywell Humidifier Filter, HEV615 & HEV620, Filter HFT600 & Filter T",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1,
+        "pros": [
+          "4-pack value option for HFT600.",
+          "Explicitly lists compatibility with HEV615 and HEV620 models."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Honeywell.",
+          "Title is verbose and lacks specific dimensional data."
+        ]
+      }
+    ]
+  },
+  {
     "id": 459,
     "brand_name": "Levoit",
     "brand_slug": "levoit",
