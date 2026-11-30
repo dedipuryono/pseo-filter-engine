@@ -49,3 +49,7 @@ jobs:
           else
             echo "Semua halaman sudah terbit."
           fi
+      - name: Wait for Cloudflare Pages & Ping IndexNow
+        run: |
+          sleep 45
+          python scripts/indexnow_ping.py
