@@ -32,6 +32,15 @@ def publish_next_batch(limit: int = DAILY_LIMIT, sync_remote: bool = True) -> No
     """)
     candidates = [dict(r) for r in cur.fetchall()]
     candidates.sort(key=lambda x: (is_low_competition_variant(x["model_name"]), x["id"]))
+    brand_counters: Dict[str, int] = {}
+    interleaved = []
+    for item in candidates:
+        tier = is_low_competition_variant(item["model_name"])
+        idx = brand_counters.get(item["brand_slug"], 0)
+        brand_counters[item["brand_slug"]] = idx + 1
+        interleaved.append((tier, idx, item["brand_slug"], item))
+    interleaved.sort(key=lambda t: (t[0], t[1], t[2]))
+    candidates = [t[3] for t in interleaved]
 
     batch = candidates[:limit]
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")

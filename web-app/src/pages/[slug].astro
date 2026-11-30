@@ -17,13 +17,19 @@ interface Props {
 }
 
 const { device, allDevices } = Astro.props;
-const amazonTag = import.meta.env.PUBLIC_AMAZON_TAG || 'yourtag-20';
+const amazonTag = import.meta.env.PUBLIC_AMAZON_TAG || 'godedi-20';
 const categoryLabel = device.category === 'air_purifier' ? 'Air Purifier' : 'Vacuum';
 
 // Sibling models dari merek yang sama (Automated Hub & Spoke Internal Linking)
 const relatedDevices = allDevices
   .filter((d) => d.brand_slug === device.brand_slug && d.slug !== device.slug)
   .slice(0, 6);
+
+const sameCodeDevices = device.official_filter_code
+  ? allDevices
+      .filter((d) => d.slug !== device.slug && d.official_filter_code === device.official_filter_code)
+      .slice(0, 6)
+  : [];
 
 const pageTitle = `${device.brand_name} ${device.model_name} Replacement Filter: OEM vs. Best Alternatives`;
 const metaDescription = device.direct_answer_capsule.slice(0, 158);
@@ -195,7 +201,7 @@ const schemaGraph = {
                     rel="nofollow sponsored noopener"
                     class="btn-amazon"
                   >
-                    Check Price on Amazon
+                    Check Availability on Amazon &rarr;
                   </a>
                 </td>
               </tr>
@@ -212,6 +218,26 @@ const schemaGraph = {
       </aside>
     )}
 
+        {/* Filter Maintenance & Replacement Schedule */}
+    <section class="card">
+      <h2 style="font-size: 18px; margin: 0 0 10px;">
+        Maintenance Schedule & Seal Verification ({device.brand_name} {device.model_name})
+      </h2>
+      <ul style="margin: 0; padding-left: 20px; font-size: 14px;">
+        <li style="margin-bottom: 6px;">
+          <strong>Recommended Replacement Interval:</strong> {device.category === "air_purifier"
+            ? "Every 6 to 12 months for True HEPA media (every 3 months for activated carbon pre-filters in high-dust or pet homes)."
+            : "Every 3 to 6 months for washable pre-motor filters and every 12 months for exhaust HEPA filters."}
+        </li>
+        <li style="margin-bottom: 6px;">
+          <strong>Airflow & Seal Check:</strong> Verify the rubber perimeter gasket sits flush against the housing frame so unfiltered air cannot bypass the media.
+        </li>
+        <li>
+          <strong>Filter Reset Indicator:</strong> After installing the {device.official_filter_code || "replacement"} filter, hold the filter reset button for 3-5 seconds until the indicator light clears.
+        </li>
+      </ul>
+    </section>
+
     {/* Synchronized FAQ Section */}
     {device.faqs.length > 0 && (
       <section class="card">
@@ -224,6 +250,25 @@ const schemaGraph = {
             <p>{faq.a}</p>
           </div>
         ))}
+      </section>
+    )}
+
+        {/* Cross-Device Same Filter Code Linking */}
+    {sameCodeDevices.length > 0 && (
+      <section class="card">
+        <h2 style="font-size: 18px; margin: 0 0 12px;">
+          Other Models Compatible With Filter #{device.official_filter_code}
+        </h2>
+        <div class="silo-grid">
+          {sameCodeDevices.map((rel) => (
+            <a href={`/${rel.slug}/`} class="silo-link">
+              {rel.brand_name} {rel.model_name}
+              <span style="display:block; font-size:11.5px; color:var(--muted); font-weight:400;">
+                {rel.brand_name} &bull; Shared Filter #{rel.official_filter_code}
+              </span>
+            </a>
+          ))}
+        </div>
       </section>
     )}
 

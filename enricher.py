@@ -19,9 +19,9 @@ GEMINI_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 
 # Model aktif sesuai Groq Playground Anda (Utama -> Fallback)
 GROQ_MODELS = [
-    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b",
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b"
+    "openai/gpt-oss-120b"
 ]
 
 logging.basicConfig(
@@ -38,6 +38,17 @@ logging.basicConfig(
 # DETEKSI PROVIDER & PEMBERSIH JSON
 # ============================================================================
 def resolve_provider() -> Dict[str, Any]:
+    if os.environ.get("GEMINI_API_KEY", "").startswith(("AIza", "AQ.")):
+        g_key = os.environ["GEMINI_API_KEY"].strip()
+        logging.info("Provider aktif: Google AI Studio (gemini-3-flash-preview) [Prioritas Sesi]")
+        return {
+            "provider": "gemini",
+            "api_key": g_key,
+            "url": f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key={g_key}",
+            "models": ["gemini-3-flash-preview", "gemini-flash-lite-latest", "gemini-flash-latest"],
+            "sleep_sec": 4.2
+        }
+
     if GROQ_KEY.startswith("gsk_"):
         logging.info(f"Provider aktif: Groq API (Utama: {GROQ_MODELS[0]})")
         return {
@@ -58,13 +69,13 @@ def resolve_provider() -> Dict[str, Any]:
             "sleep_sec": 3.5
         }
 
-    if GEMINI_KEY.startswith("AIza"):
-        logging.info("Provider aktif: Google AI Studio (gemini-2.5-flash)")
+    if GEMINI_KEY.startswith(("AIza", "AQ.")):
+        logging.info("Provider aktif: Google AI Studio (gemini-3-flash-preview)")
         return {
             "provider": "gemini",
             "api_key": GEMINI_KEY,
-            "url": f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_KEY}",
-            "models": ["gemini-2.5-flash"],
+            "url": f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key={GEMINI_KEY}",
+            "models": ["gemini-3-flash-preview", "gemini-flash-lite-latest", "gemini-flash-latest"],
             "sleep_sec": 4.2
         }
 
@@ -201,7 +212,7 @@ def call_llm_enrichment(
                         "responseMimeType": "application/json"
                     }
                 }
-                resp = requests.post(cfg["url"], json=payload, timeout=50)
+                resp = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model_name_api}:generateContent?key={cfg['api_key']}", json=payload, timeout=50)
 
             if resp.status_code == 429:
                 wait_sec = 12 * attempt

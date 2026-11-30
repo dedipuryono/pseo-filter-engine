@@ -25,28 +25,47 @@ logging.basicConfig(
 
 # Format: (Nama Merek, Kategori)
 TARGET_BRANDS: List[Tuple[str, str]] = [
-    # Air Purifiers
-    ("Levoit", "air_purifier"),
-    ("Coway", "air_purifier"),
-    ("Winix", "air_purifier"),
-    ("Honeywell", "air_purifier"),
-    ("Blueair", "air_purifier"),
-    ("GermGuardian", "air_purifier"),
+    # Prioritas 1: Air Purifier & Vacuum AS bervolume tinggi yang masih kosong/minim
     ("Medify", "air_purifier"),
-    ("Molekule", "air_purifier"),
-    ("Rabbit Air", "air_purifier"),
     ("Alen", "air_purifier"),
-    # Vacuums
-    ("Dyson", "vacuum"),
-    ("Shark", "vacuum"),
-    ("Bissell", "vacuum"),
+    ("Holmes", "air_purifier"),
+    ("Clorox", "air_purifier"),
+    ("Vornado", "air_purifier"),
+    ("Hathaspace", "air_purifier"),
+    ("Philips", "air_purifier"),
+    ("IQAir", "air_purifier"),
+    ("Rabbit Air", "air_purifier"),
+    ("Austin Air", "air_purifier"),
+    ("TruSens", "air_purifier"),
+    ("Renpho", "air_purifier"),
+    ("Sharp", "air_purifier"),
+    ("Molekule", "air_purifier"),
     ("Hoover", "vacuum"),
     ("Eureka", "vacuum"),
-    ("Miele", "vacuum"),
-    ("iRobot Roomba", "vacuum"),
-    ("Roborock", "vacuum"),
-    ("Tineco", "vacuum"),
+    ("Dirt Devil", "vacuum"),
+    ("Electrolux", "vacuum"),
+    ("LG", "vacuum"),
+    ("Samsung", "vacuum"),
+    ("iRobot", "vacuum"),
+    ("Dreame", "vacuum"),
+    ("Oreck", "vacuum"),
     ("Eufy", "vacuum"),
+    ("Tineco", "vacuum"),
+    ("Ecovacs", "vacuum"),
+    # Prioritas 2: Merek yang sudah punya >= 8 kandidat (otomatis dilewati)
+    ("Shark", "vacuum"),
+    ("Bissell", "vacuum"),
+    ("Miele", "vacuum"),
+    ("Roborock", "vacuum"),
+    ("Roomba", "vacuum"),
+    ("Kenmore", "vacuum"),
+    ("GermGuardian", "air_purifier"),
+    ("Coway", "air_purifier"),
+    ("Blueair", "air_purifier"),
+    ("Dyson", "vacuum"),
+    ("Winix", "air_purifier"),
+    ("Levoit", "air_purifier"),
+    ("Honeywell", "air_purifier"),
 ]
 
 # Kata kunci sampah yang wajib dibuang agar database 100% bersih
@@ -221,7 +240,7 @@ def run_miner():
     session = create_http_session()
 
     # Karakter ekspansi (a-z + 0-9) untuk memanen seluruh seri model
-    suffixes = [""] + list("abcdefghijklmnopqrstuvwxyz0123456789")
+    suffixes = [""] + list("abcdfghiklmnoprstvwxz")
     total_inserted = 0
 
     for brand_name, category in TARGET_BRANDS:
@@ -233,13 +252,41 @@ def run_miner():
         conn.commit()
         cur.execute("SELECT id FROM brands WHERE slug = ?", (brand_slug,))
         brand_id = cur.fetchone()[0]
+        if total_inserted >= 210:
+            logging.info("Target Gelombang 3 (300 kandidat baru) tercapai. Menghentikan panen.")
+            break
+        cur.execute("SELECT COUNT(*) FROM devices WHERE brand_id = ? AND status != 'rejected'", (brand_id,))
+        existing_cnt = cur.fetchone()[0]
+        if existing_cnt >= 8:
+            logging.info(f"Lewati {brand_name} (sudah punya {existing_cnt} model aktif)")
+            continue
 
         logging.info(f"=== Memanen Merek: {brand_name} ({category}) ===")
         brand_count = 0
 
+        import random, time
+        empty_streak = 0
         for char in suffixes:
-            query = f"replacement filter for {brand_name} {char}".strip()
-            suggestions = fetch_google_suggestions(session, query)
+            sub_type = "hepa filter" if category == "air_purifier" else "vacuum filter"
+            if brand_count >= 25 or total_inserted >= 210 or empty_streak >= 8:
+                break
+            queries = dict.fromkeys([
+                f"replacement filter for {brand_name} {char}".strip(),
+                f"{brand_name} {char} {sub_type}".strip(),
+            ])
+            suggestions = []
+            for query in queries:
+                time.sleep(random.uniform(2.2, 3.6))
+                res = fetch_google_suggestions(session, query)
+                if not res:
+                    empty_streak += 1
+                    time.sleep(1.5)
+                    if empty_streak >= 8:
+                        logging.info(f"Lewati sisa huruf {brand_name} (minim sugesti Google)")
+                        break
+                else:
+                    empty_streak = 0
+                suggestions.extend(res)
 
             for sug in suggestions:
                 model = extract_clean_model(sug, brand_name)
