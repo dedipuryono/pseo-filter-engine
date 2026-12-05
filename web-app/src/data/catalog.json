@@ -1,5 +1,1470 @@
 [
   {
+    "id": 164,
+    "brand_name": "Blueair",
+    "brand_slug": "blueair",
+    "model_name": "211+",
+    "slug": "blueair-211-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": {
+      "length_in": 3.3,
+      "width_in": 20.8,
+      "height_in": 12.3
+    },
+    "compatibility_warning": "Before purchasing, confirm your unit’s exact model sticker or part number, as the listings cover both the 211+ and 211+ Auto variants.",
+    "faqs": [
+      {
+        "q": "Which replacement filter part code fits the Blueair 211+?",
+        "a": "None of the listed titles specify an official part code; OEM filters are identified by the 'BLUEAIR Genuine' label."
+      },
+      {
+        "q": "What is the difference between OEM and third‑party replacement filters for the Blueair 211+?",
+        "a": "OEM filters are labeled 'BLUEAIR Genuine' and are manufactured by Blueair, while third‑party filters are third‑party brands offering similar compatibility, such as a 2‑pack H13 True Filter and Activated Carbon."
+      },
+      {
+        "q": "What filtration features are available in the Blueair 211+ replacement filters?",
+        "a": "OEM filters are standard everyday filters; third‑party options include a 2‑stage H13 True Filter and Activated Carbon for enhanced filtration."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Blueair 211+ include OEM Genuine filters and third‑party options. The OEM filters are labeled 'BLUEAIR Genuine' and fit both 211+ and 211+ Auto models. A third‑party pack offers a 2‑stage H13 True Filter plus Activated Carbon. Both OEM and value packs are available.",
+    "key_takeaways": [
+      "All listed filters are compatible with Blueair 211+ and 211+ Auto models.",
+      "OEM filters are labeled 'BLUEAIR Genuine'; third‑party filters include a 2‑stage H13 True Filter and Activated Carbon.",
+      "Both single‑pack OEM options and multi‑pack third‑party replacements are available."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B08KPJBGHL",
+        "title": "BLUEAIR Blue Pure 211+ Series AllergenBlock Filter, Genuine Replacement for Allergies, Pet Dander, Pollen, Dust - Fits 211+ and 211+ Auto, 3.3\" x 20.8\" x 12.3\"",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 344,
+        "pros": [
+          "Genuine Blueair filter",
+          "AllergenBlock with dimensions 3.3\" x 20.8\" x 12.3\""
+        ],
+        "cons": [
+          "No HEPA grade specified",
+          "Single pack"
+        ]
+      },
+      {
+        "asin": "B073SKH39W",
+        "title": "BLUEAIR Genuine 211+ Air Purifier Replacement Filter, Everyday",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 63,
+        "pros": [
+          "OEM Genuine filter",
+          "Everyday use"
+        ],
+        "cons": [
+          "No additional filtration features",
+          "Single pack"
+        ]
+      },
+      {
+        "asin": "B08WWS6XSG",
+        "title": "BLUEAIR Genuine 211+ Auto Air Purifier Replacement Filter, Everyday",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 12,
+        "pros": [
+          "OEM Genuine filter",
+          "Everyday use"
+        ],
+        "cons": [
+          "No additional filtration features",
+          "Single pack"
+        ]
+      },
+      {
+        "asin": "B0F1N171PF",
+        "title": "211+ Replacement Filter Compatible with Blue Pure 211+ and 211+ Auto Air Purifier, 2-Stage Filtration System of H13 True Filter and Activated Carbon Filter, White, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 167,
+        "pros": [
+          "H13 True Filter and Activated Carbon Filter",
+          "2 Pack"
+        ],
+        "cons": [
+          "Not OEM",
+          "No brand name"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 495,
+    "brand_name": "Coway",
+    "brand_slug": "coway",
+    "model_name": "AP-1512HH/AP-1518R",
+    "slug": "coway-ap-1512hh-ap-1518r-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "3304899",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify the exact Coway model sticker or part number on your unit before ordering. Some listings indicate compatibility with AP‑1512HH‑FP or AP‑1519P variants, which may differ from the AP‑1512HH/AP‑1518R.",
+    "faqs": [
+      {
+        "q": "What filter part code fits the Coway AP‑1512HH/AP‑1518R?",
+        "a": "The official filter part code is 3304899, used in both OEM and third‑party replacements."
+      },
+      {
+        "q": "Are OEM Coway filters different from third‑party replacements?",
+        "a": "OEM filters are manufactured by Coway, while third‑party replacements are made by other brands but are compatible and often sold in multi‑pack bundles."
+      },
+      {
+        "q": "What filtration features are available for these filters?",
+        "a": "Options include True HEPA filtration and high‑efficiency carbon pre‑filters, providing HEPA‑grade particle removal and odor reduction."
+      }
+    ],
+    "direct_answer_capsule": "The Coway AP‑1512HH/AP‑1518R uses filter part code 3304899. Replacement filters include a True HEPA model and other high‑efficiency carbon pre‑filters. Both OEM Coway filters and third‑party multi‑pack replacements are available, offering similar performance at different price points. They are compatible with the standard filter housing and can be installed without tools.",
+    "key_takeaways": [
+      "Compatible with Coway AP‑1512HH/AP‑1518R using part code 3304899.",
+      "Includes True HEPA and high‑efficiency carbon pre‑filters.",
+      "OEM Coway filters and third‑party multi‑pack options are available."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0BFHDX2T9",
+        "title": "AP-1512HH Replacement Filter for Coway Airmega AP-1512HH & Airmega 200M Air Purifiers, 2 Pack Main Filters with 6 Carbon Pre-Filters, Fit for Coway Filter Replacement Part # 3304899 AP-1518R",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 440,
+        "pros": [
+          "2 pack main filters",
+          "includes 6 carbon pre‑filters"
+        ],
+        "cons": [
+          "no HEPA grade specified",
+          "no dimensions provided"
+        ]
+      },
+      {
+        "asin": "B08V4RY78D",
+        "title": "AP-1512HH True HEPA Replacement filter, Compatible with Coway Airmega AP-1512HH, AP-1512HH-FP, AP-1518R, AP-1519P, Item NO #3304899 (2 HEPA Filters + 4 Odor Pre-filters)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 382,
+        "pros": [
+          "True HEPA filtration",
+          "includes 4 odor pre‑filters"
+        ],
+        "cons": [
+          "no dimensions",
+          "no part code beyond 3304899"
+        ]
+      },
+      {
+        "asin": "B0CCV9BVZL",
+        "title": "AP-1512HH Replacement Filter Compatible with Coway Airmega AP-1512HH",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 291,
+        "pros": [
+          "compatible with Coway AP‑1512HH",
+          "simple replacement"
+        ],
+        "cons": [
+          "no part code listed",
+          "no filtration details"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 789,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 7 Air 14X24X1",
+    "slug": "honeywell-fpr-7-air-14x24x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 24,
+      "width_in": 14,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify your system's exact dimensions before purchasing, as actual sizes like 13.75\"x23.75\"x0.75\" may vary from the 14x24x1 nominal size. Check your existing filter's frame for specific model numbers or FPR ratings.",
+    "faqs": [
+      {
+        "q": "Which filter code fits the Honeywell Fpr 7 Air 14X24X1?",
+        "a": "This system uses standard 14x24x1 inch filters; while no specific alphanumeric part code is listed in the product titles, MERV 11 Honeywell filters are compatible."
+      },
+      {
+        "q": "What is the difference between OEM and third-party filters for this model?",
+        "a": "Honeywell provides OEM MERV 11 filters, while third-party brands like Filterbuy and Aerostar offer MERV 8 or MERV 11 alternatives in bulk packs."
+      },
+      {
+        "q": "What filtration features are available for 14x24x1 replacements?",
+        "a": "Available filters offer MERV 8 dust and allergy defense or MERV 11 allergen reduction to control pet dander and fine particles."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 7 Air 14X24X1 requires a 14x24x1 inch replacement filter. Options include official Honeywell MERV 11 allergen reducers and third-party alternatives from brands like Filterbuy, Aerostar, and Simply. These filters are available in MERV 8 and MERV 11 grades, often sold in value-oriented four-packs for HVAC maintenance.",
+    "key_takeaways": [
+      "Compatible with 14x24x1 inch nominal size filters for HVAC and furnace systems.",
+      "Available in MERV 8 for dust/allergy defense or MERV 11 for enhanced allergen reduction.",
+      "Options include genuine Honeywell OEM filters and cost-effective third-party multi-packs."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVZMDG6",
+        "title": "Honeywell 14x24x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Genuine Honeywell brand",
+          "MERV 11 allergen reducer 11000"
+        ],
+        "cons": [
+          "Higher filtration resistance",
+          "No specific FPR rating listed in title"
+        ]
+      },
+      {
+        "asin": "B00CJZ7U0M",
+        "title": "Filterbuy 14x24x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "MERV 8 dust and allergy defense",
+          "Convenient 4-pack quantity"
+        ],
+        "cons": [
+          "Third-party manufacturer",
+          "Lower MERV rating than MERV 11 options"
+        ]
+      },
+      {
+        "asin": "B07M6LG863",
+        "title": "Simply 14x24x1 Air Filter, Merv 8, 4 Pack, For Home AC Furnace & HVAC (Actual Size: 13.75\"x23.75\"x0.75\") DUST, Pet, & Allergy Control",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "MERV 8 pet and dust control",
+          "4-pack for furnace and HVAC"
+        ],
+        "cons": [
+          "Actual size is 13.75\"x23.75\"x0.75\"",
+          "Third-party brand"
+        ]
+      },
+      {
+        "asin": "B07F1WSTNF",
+        "title": "Aerostar 14x24x1 Air Filter MERV 11, Home AC HVAC Furnace Filter, 4 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 28,
+        "pros": [
+          "MERV 11 filtration grade",
+          "4-pack for home AC"
+        ],
+        "cons": [
+          "Third-party manufacturer",
+          "No specific actual dimensions listed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 790,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 7 Air 14X25X1",
+    "slug": "honeywell-fpr-7-air-14x25x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": {
+      "length_in": 13.75,
+      "width_in": 24.75,
+      "height_in": 0.75
+    },
+    "compatibility_warning": "Before purchasing, confirm the exact Honeywell Fpr 7 Air model sticker or part number, as some listings reference 14×25×1 filters that may not match all Fpr 7 variants.",
+    "faqs": [
+      {
+        "q": "What filter part code is compatible with the Honeywell Fpr 7 Air 14X25X1?",
+        "a": "The listings do not specify an official Honeywell part code; the unit uses a 14×25×1 filter size."
+      },
+      {
+        "q": "Are Honeywell filters OEM for the Fpr 7 Air?",
+        "a": "Yes, Honeywell’s own 14×25×1 MERV 11 filter is an OEM replacement, while other brands offer third‑party options."
+      },
+      {
+        "q": "What filtration grades are available for this unit?",
+        "a": "Available filters include MERV 11 from Honeywell, Filtrete, and Aerostar, and MERV 8 from Simply, all sized 14×25×1."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 7 Air 14X25X1 accepts 14×25×1 air filters. MERV 11 filters are common, with Honeywell’s own 14x25x1 MERV 11 filter available. Third‑party brands also offer 14×25×1 MERV 11 or MERV 8 options in multi‑pack bundles. Both OEM and value packs fit the unit.",
+    "key_takeaways": [
+      "Compatible 14×25×1 filters fit the Honeywell Fpr 7 Air",
+      "MERV 11 and MERV 8 grades are available from Honeywell and third‑party brands",
+      "OEM Honeywell filters and multi‑pack third‑party options are both offered"
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVYNDV7",
+        "title": "Honeywell 14x25x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "OEM Honeywell filter",
+          "MERV 11 filtration"
+        ],
+        "cons": [
+          "4‑pack bundle",
+          "No MPR rating listed"
+        ]
+      },
+      {
+        "asin": "B004Q69LG8",
+        "title": "Filtrete 14x25x1 Air Filter, MERV 11, MPR 1000, 2 HVAC Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 592,
+        "pros": [
+          "MERV 11 filtration",
+          "2‑pack bundle"
+        ],
+        "cons": [
+          "Not OEM Honeywell",
+          "No MPR rating listed"
+        ]
+      },
+      {
+        "asin": "B092MQH317",
+        "title": "Simply 14x25x1 Air Filter, Merv 8, MPR 600, 6 Pack, Furnace Air Filter for HVAC (Actual Size: 13.75\"x24.75\"x0.75\") DUST, Pet, & Allergy Control",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 556,
+        "pros": [
+          "MERV 8 filtration",
+          "6‑pack bundle"
+        ],
+        "cons": [
+          "Not OEM Honeywell",
+          "Actual size slightly smaller (13.75×24.75×0.75)"
+        ]
+      },
+      {
+        "asin": "B01CR9JZXY",
+        "title": "Aerostar 14x25x1 Air Filter MERV 11, Home AC HVAC Furnace Filter, 6 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 112,
+        "pros": [
+          "MERV 11 filtration",
+          "6‑pack bundle"
+        ],
+        "cons": [
+          "Not OEM Honeywell",
+          "Brand not specified as Honeywell"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 799,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 20X20X1",
+    "slug": "honeywell-fpr-9-air-20x20x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 20,
+      "width_in": 20,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify the exact model sticker or part number on your Honeywell FPR9 Air unit before purchasing, as some listings use generic 20 × 20 × 1 dimensions that may not match variant-specific codes.",
+    "faqs": [
+      {
+        "q": "What part number should I look for when ordering a replacement filter for the Honeywell FPR9 Air?",
+        "a": "The listings do not provide a specific Honeywell part number; the filter is identified by its 20 × 20 × 1‑inch size, so check the model sticker for the official code before buying."
+      },
+      {
+        "q": "Is there a benefit to buying the OEM Honeywell filter versus third‑party options?",
+        "a": "OEM filters guarantee the exact Honeywell specifications and fit, while third‑party packs offer lower cost and larger quantities but may lack the official part code."
+      },
+      {
+        "q": "What filtration grades are available for this size filter?",
+        "a": "Available grades in the current listings range from MERV 8 (basic dust protection) to MERV 11 (enhanced allergen and pet dander capture)."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Honeywell FPR9 Air model are 20 × 20 × 1‑inch rectangular units. No specific Honeywell part number is listed in the available titles, and filtration grades range from MERV 8 to MERV 11. Both OEM Honeywell filters and multi‑pack widely available third‑party options are readily sold today.",
+    "key_takeaways": [
+      "All listed filters share the 20 × 20 × 1‑inch rectangular size required for the Honeywell FPR9 Air.",
+      "Filtration performance varies, with MERV 8 (Filterbuy) and MERV 11 (Honeywell, BNX, Amazon Basics) options.",
+      "Buyers can choose OEM Honeywell packs (4‑pack) or larger value multi‑packs from third‑party brands."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVWX5B4",
+        "title": "Honeywell 20x20x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "MERV 11 rating",
+          "OEM Honeywell brand ensures exact fit"
+        ],
+        "cons": [
+          "Higher price typical of OEM",
+          "Only a 4‑pack, less quantity per purchase"
+        ]
+      },
+      {
+        "asin": "B00CJZ8LAK",
+        "title": "Filterbuy 20x20x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "MERV 8 filtration rating",
+          "Comes in a 4‑pack for value"
+        ],
+        "cons": [
+          "Lower filtration efficiency than MERV 11",
+          "Third‑party brand, not OEM"
+        ]
+      },
+      {
+        "asin": "B088BWBD95",
+        "title": "Amazon Basics 20x20x1 Air Filter 6-Pack, MERV 11 AC Furnace Filters, Dust, Pet, Allergen Control , Electrostatic (Actual Size: 19.75 x 19.75 x .75)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 208,
+        "pros": [
+          "MERV 11 rating",
+          "Electrostatic design for dust capture"
+        ],
+        "cons": [
+          "Actual size slightly smaller (.75\" height) may affect seal",
+          "Third‑party brand, not OEM"
+        ]
+      },
+      {
+        "asin": "B0C2Y262YK",
+        "title": "BNX TruFilter 20x20x1 Air Filter MERV 11 Allergy, Dust & Pet Defense 6-Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 71,
+        "pros": [
+          "MERV 11 rating",
+          "6‑pack provides more replacements"
+        ],
+        "cons": [
+          "Non‑OEM brand may have fit variations",
+          "No official Honeywell part number listed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 800,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 20X30X1",
+    "slug": "honeywell-fpr-9-air-20x30x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 20,
+      "width_in": 30,
+      "height_in": 1
+    },
+    "compatibility_warning": "Before purchasing, verify your system's exact requirements as actual dimensions may vary slightly, such as 19.94\"x29.94\"x0.75\", from the nominal 20x30x1 size.",
+    "faqs": [
+      {
+        "q": "What is the official filter code for the Honeywell Fpr 9 20x30x1?",
+        "a": "The provided listings do not specify a unique alphanumeric part code, identifying the filter primarily by its 20x30x1 dimensions and MERV 11 rating."
+      },
+      {
+        "q": "Are there differences between OEM and third-party 20x30x1 filters?",
+        "a": "Yes, Honeywell OEM filters provide brand-specific performance, while third-party brands like BNX and Simply offer various MERV ratings and bulk pack quantities."
+      },
+      {
+        "q": "What filtration features are available for this size?",
+        "a": "Available options include MERV 8 for basic dust control and MERV 11 or MPR 1000 for enhanced allergen, pet dander, and smoke reduction."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 20X30X1 requires a 20x30x1 inch replacement filter. Options include official Honeywell MERV 11 allergen reducers and third-party alternatives from brands like BNX, Simply, and Filtrete. These filters vary by MERV ratings, such as MERV 8 or MERV 11, and are available in multi-packs for HVAC maintenance.",
+    "key_takeaways": [
+      "Compatible filters must match the 20x30x1 nominal dimensions for proper fit in Honeywell systems.",
+      "Filtration efficiency ranges from MERV 8 for basic dust to MERV 11 for pet and allergen defense.",
+      "Consumers can choose between genuine Honeywell OEM filters and cost-effective third-party multi-pack replacements."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVZNQ8V",
+        "title": "Honeywell 20x30x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Genuine Honeywell OEM brand",
+          "MERV 11 allergen reduction"
+        ],
+        "cons": [
+          "Higher cost per filter",
+          "Only available in 4-pack"
+        ]
+      },
+      {
+        "asin": "B004Q6FK5Y",
+        "title": "Filtrete 20x30x1 Air Filter, MERV 11, MPR 1000, 2 HVAC Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 592,
+        "pros": [
+          "MERV 11 MPR 1000 rating",
+          "Trusted Filtrete brand"
+        ],
+        "cons": [
+          "Limited 2-pack quantity",
+          "Not a Honeywell product"
+        ]
+      },
+      {
+        "asin": "B0GYV1GN9B",
+        "title": "BNX TruFilter 20x30x1 Air Filter MERV 11 Allergy, Dust & Pet Defense 6-Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 71,
+        "pros": [
+          "High-capacity 6-pack value",
+          "MERV 11 pet defense"
+        ],
+        "cons": [
+          "Non-OEM third-party brand",
+          "Generic compatibility"
+        ]
+      },
+      {
+        "asin": "B0CKTW6B4W",
+        "title": "Simply 20x30x1 Air Filter, Merv 8, 4 Pack, For Home AC Furnace & HVAC (Actual Size: 19.94\"x29.94\"x0.75\") DUST, Pet & Allergy Control,",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "Actual size dimensions specified",
+          "MERV 8 dust control"
+        ],
+        "cons": [
+          "Lower filtration efficiency",
+          "Third-party replacement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 801,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 16X25X1",
+    "slug": "honeywell-fpr-9-air-16x25x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 25,
+      "width_in": 16,
+      "height_in": 1
+    },
+    "compatibility_warning": "Always verify the exact dimensions on your Honeywell Fpr 9 unit's filter door or existing filter frame, as actual size measurements may vary from the nominal 16x25x1 size.",
+    "faqs": [
+      {
+        "q": "What is the official part number for the Honeywell Fpr 9 16x25x1 filter?",
+        "a": "The provided listings do not specify a unique alphanumeric part code, identifying the filter primarily by its 16x25x1 nominal dimensions and MERV ratings."
+      },
+      {
+        "q": "Can I use third-party filters instead of Honeywell OEM?",
+        "a": "Yes, third-party brands like Filterbuy and Simply offer 16x25x1 replacements, though users should check if the actual size matches their specific system requirements."
+      },
+      {
+        "q": "What filtration levels are available for this model?",
+        "a": "Available options include MERV 8 for basic dust defense, MERV 11 for allergen reduction, and MERV 13 for high-efficiency allergen and particle control."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 16X25X1 requires a 16x25x1 inch replacement filter. While no specific official part code is listed, compatible options include Honeywell OEM MERV 11 and MERV 13 allergen reducers. Third-party alternatives from brands like Filterbuy and Simply offer MERV 8 filtration in multi-pack configurations for cost-effective maintenance.",
+    "key_takeaways": [
+      "Compatible with standard 16x25x1 inch filters available in MERV 8, 11, and 13 ratings.",
+      "Genuine Honeywell OEM filters are available in 4-packs for allergen and dust control.",
+      "Third-party replacements provide value-oriented multi-pack options with slightly different actual dimensions."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDW9M1K8",
+        "title": "Honeywell 16x25x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Genuine Honeywell OEM brand",
+          "MERV 11 allergen reducer rating"
+        ],
+        "cons": [
+          "Higher price point than third-party",
+          "Limited to 4-pack quantity"
+        ]
+      },
+      {
+        "asin": "B0CQKL47VG",
+        "title": "Honeywell 16x25x1 Air Filter (4-Pack) MERV 13, Allergen Control 13000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 159,
+        "pros": [
+          "High-efficiency MERV 13 rating",
+          "Genuine Honeywell allergen control"
+        ],
+        "cons": [
+          "Most expensive filtration tier",
+          "Specific to 16x25x1 dimensions"
+        ]
+      },
+      {
+        "asin": "B01MSP50CY",
+        "title": "Filterbuy 16x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "Filterbuy brand 4-pack",
+          "MERV 8 dust and allergy defense"
+        ],
+        "cons": [
+          "Not a genuine Honeywell product",
+          "Basic MERV 8 filtration level"
+        ]
+      },
+      {
+        "asin": "B07G2HWJWC",
+        "title": "Simply 16x25x1 Air Filter, MERV 8, 6 Pack, For Home AC Furnace & HVAC (Actual Size: 15.75\"x24.75\"x0.75\") DUST, Pet, & Allergy Control",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 556,
+        "pros": [
+          "Economical 6-pack bulk option",
+          "MERV 8 dust and pet control"
+        ],
+        "cons": [
+          "Third-party brand (Simply)",
+          "Actual size is 15.75x24.75x0.75"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 802,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 16X20X1",
+    "slug": "honeywell-fpr-9-air-16x20x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 16,
+      "width_in": 20,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify the exact model sticker on your Honeywell Fpr 9 Air unit to confirm the 16x20x1 dimension requirement. Note that while dimensions match, filtration efficiency varies significantly between MERV 8, 11, and 13 options, so select the grade appropriate for your air quality needs.",
+    "faqs": [
+      {
+        "q": "What is the official filter part code for the Honeywell Fpr 9 Air 16X20X1?",
+        "a": "The scraped listings do not explicitly state a single official part code for the Fpr 9 Air model itself, but they list compatible Honeywell filters such as the Allergen Reducer 11000 and Allergen Control 13000 in 16x20x1 sizes."
+      },
+      {
+        "q": "What is the difference between the Honeywell OEM filters and third-party options like Filtrete?",
+        "a": "Honeywell OEM filters include the MERV 11 Allergen Reducer and MERV 13 Allergen Control, both sold in 4-packs. Filtrete offers a MERV 11 option in a 2-pack, while Amazon Basics provides a MERV 8 option in a 6-pack, offering different filtration levels and pack sizes."
+      },
+      {
+        "q": "What filtration features are available for this filter size?",
+        "a": "Listings show options for MERV 8 (removes dust, lint, pollen), MERV 11 (allergen reduction, MPR 1000), and MERV 13 (allergen control). The specific features depend on the MERV rating selected from the available products."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 16X20X1 utilizes 16x20x1 rectangular air filters. Available options include Honeywell Allergen Reducer MERV 11 and Allergen Control MERV 13 models. Third-party replacements like Filtrete MERV 11 and Amazon Basics MERV 8 are also compatible. Buyers can select between OEM single or multi-packs and value-oriented third-party 4-packs or 6-packs based on filtration needs.",
+    "key_takeaways": [
+      "Compatible filters are 16x20x1 rectangular units, with MERV 8, MERV 11, and MERV 13 filtration grades available in the listings.",
+      "Honeywell offers OEM options including the Allergen Reducer 11000 (MERV 11) and Allergen Control 13000 (MERV 13) in 4-packs.",
+      "Third-party alternatives include Filtrete MERV 11 (2-pack) and Amazon Basics MERV 8 (6-pack), providing varied cost and quantity options."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVSKGZN",
+        "title": "Honeywell 16x20x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Official Honeywell brand filter",
+          "MERV 11 rating for allergen reduction"
+        ],
+        "cons": [
+          "Sold in a 4-pack",
+          "Higher MERV rating may increase airflow resistance compared to MERV 8"
+        ]
+      },
+      {
+        "asin": "B0CQKMZ5YF",
+        "title": "Honeywell 16x20x1 Air Filter (4-Pack) MERV 13, Allergen Control 13000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 159,
+        "pros": [
+          "Official Honeywell brand filter",
+          "Higher MERV 13 rating for enhanced allergen control"
+        ],
+        "cons": [
+          "Sold in a 4-pack",
+          "MERV 13 may require more frequent replacement or higher energy usage"
+        ]
+      },
+      {
+        "asin": "B004QOPKVK",
+        "title": "Filtrete 16x20x1 Air Filter, MERV 11, MPR 1000, 2 HVAC Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 592,
+        "pros": [
+          "MERV 11 rating with MPR 1000",
+          "Filtrete brand compatibility"
+        ],
+        "cons": [
+          "Only a 2-pack included",
+          "Third-party brand, not Honeywell OEM"
+        ]
+      },
+      {
+        "asin": "B088BZTYFP",
+        "title": "Amazon Basics 16x20x1 Air Filter 6-Pack, MERV 8 AC Furnace Filters, Allergen Control , Removes Dust, Lint and Pollen, Electrostatic (Actual Size: 15.75\" x 19.75\" x 0.75\")",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 208,
+        "pros": [
+          "Large 6-pack value option",
+          "Electrostatic MERV 8 filter removes dust, lint, and pollen"
+        ],
+        "cons": [
+          "Lower MERV 8 rating offers less allergen reduction than MERV 11/13",
+          "Third-party brand, not Honeywell OEM"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 803,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 14X24X1",
+    "slug": "honeywell-fpr-9-air-14x24x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 14,
+      "width_in": 24,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify your specific Honeywell Fpr 9 Air 14X24X1 model sticker to confirm the 14x24x1 dimension requirement, as actual cut sizes may vary slightly (e.g., 13.75\"x23.75\") among third-party manufacturers.",
+    "faqs": [
+      {
+        "q": "What filter size and MERV rating fits the Honeywell Fpr 9 Air 14X24X1?",
+        "a": "The device requires a 14x24x1 rectangular filter. Available listings show compatibility with both MERV 8 and MERV 11 ratings, with MERV 11 providing enhanced allergen reduction."
+      },
+      {
+        "q": "Is there an official Honeywell OEM filter available for this model?",
+        "a": "Yes, the Honeywell 14x24x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000 is listed as a genuine OEM option, alongside third-party replacements from brands like Filterbuy and Simply."
+      },
+      {
+        "q": "What filtration features do the replacement filters offer?",
+        "a": "The listed filters provide dust and allergy defense, with specific mentions of pet dander control. MERV 11 filters are highlighted for allergen reduction, while MERV 8 options focus on general dust and pet control."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 14X24X1 utilizes a 14x24x1 rectangular air filter. While no specific official part code is listed in the provided data, compatible replacements include MERV 8 and MERV 11 grades. Both genuine Honeywell OEM filters and third-party multi-pack alternatives are available, offering options for dust, pet dander, and allergy defense.",
+    "key_takeaways": [
+      "Compatible filters are 14x24x1 rectangular units, with MERV 8 and MERV 11 filtration grades available in the listings.",
+      "Genuine Honeywell OEM filters (e.g., 11000 series) and third-party brands like Filterbuy and Simply offer 4-pack configurations.",
+      "Listed products provide defense against dust, pet dander, and allergens, with MERV 11 offering higher filtration efficiency than MERV 8."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVZMDG6",
+        "title": "Honeywell 14x24x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Genuine Honeywell OEM filter (11000 series).",
+          "Features MERV 11 rating for superior allergen reduction."
+        ],
+        "cons": [
+          "Higher MERV rating may require verification of airflow compatibility for specific units.",
+          "OEM pricing is typically higher than third-party alternatives."
+        ]
+      },
+      {
+        "asin": "B00CJZ7U0M",
+        "title": "Filterbuy 14x24x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "Provides MERV 8 filtration for dust and allergy defense.",
+          "Sold as a 4-pack, offering cost-effective bulk replacement."
+        ],
+        "cons": [
+          "Third-party brand (Filterbuy) rather than genuine Honeywell OEM.",
+          "Lower MERV rating (8) compared to available MERV 11 options."
+        ]
+      },
+      {
+        "asin": "B0GS551MNL",
+        "title": "14x24x1 Air Filter 4 Pack, MERV 11 Dust & Pet Dander Defense",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 166,
+        "pros": [
+          "Provides MERV 11 filtration for dust and pet dander defense.",
+          "Sold as a 4-pack for convenient bulk replacement."
+        ],
+        "cons": [
+          "Third-party brand rather than genuine Honeywell OEM.",
+          "Title does not specify exact actual dimensions, requiring user verification."
+        ]
+      },
+      {
+        "asin": "B07M6LG863",
+        "title": "Simply 14x24x1 Air Filter, Merv 8, 4 Pack, For Home AC Furnace & HVAC (Actual Size: 13.75\"x23.75\"x0.75\") DUST, Pet, & Allergy Control",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "Explicitly lists actual size (13.75\"x23.75\"x0.75\") for fit verification.",
+          "Offers MERV 8 filtration for dust, pet, and allergy control in a 4-pack."
+        ],
+        "cons": [
+          "Third-party brand (Simply) rather than genuine Honeywell OEM.",
+          "Lower MERV rating (8) compared to available MERV 11 options."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 804,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 14X25X1",
+    "slug": "honeywell-fpr-9-air-14x25x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 14,
+      "width_in": 25,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify the exact model sticker on your Honeywell Fpr 9 Air 14X25X1 unit to confirm the 14x25x1 dimension requirement. Note that some third-party listings indicate actual sizes may vary slightly (e.g., 13.75\"x24.75\"), so check specific product details before ordering.",
+    "faqs": [
+      {
+        "q": "What is the correct filter size for the Honeywell Fpr 9 Air 14X25X1?",
+        "a": "The correct filter size is 14x25x1 inches, as indicated by the model number and confirmed by multiple compatible product listings."
+      },
+      {
+        "q": "Are there OEM and third-party options for this filter?",
+        "a": "Yes, the Honeywell 11000 is an OEM option, while third-party brands like Filterbuy, Filtrete, and Simply offer compatible replacements in various pack sizes."
+      },
+      {
+        "q": "What filtration ratings are available for this model?",
+        "a": "Listings show options for MERV 8 (dust and allergy defense) and MERV 11 (allergen reducer) filtration grades."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 14X25X1 utilizes a 14x25x1 rectangular filter. While no specific official part code is listed in the provided data, compatible replacements include MERV 8 and MERV 11 grades. Both OEM Honeywell units and third-party multi-packs from brands like Filterbuy and Filtrete are available for this specific dimension and filtration standard.",
+    "key_takeaways": [
+      "Compatible filters for the Honeywell Fpr 9 Air 14X25X1 measure 14x25x1 inches.",
+      "Available filtration grades in the listings include MERV 8 and MERV 11 for dust and allergy control.",
+      "Buyers can choose between OEM Honeywell 4-packs and third-party value packs from brands like Filterbuy and Filtrete."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDVYNDV7",
+        "title": "Honeywell 14x25x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Official Honeywell brand filter",
+          "MERV 11 rating for allergen reduction"
+        ],
+        "cons": [
+          "Sold as a 4-pack",
+          "No specific HEPA grade mentioned"
+        ]
+      },
+      {
+        "asin": "B00CJZ7UEI",
+        "title": "Filterbuy 14x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "Third-party value option",
+          "MERV 8 rating for dust and allergy defense"
+        ],
+        "cons": [
+          "Not an OEM Honeywell product",
+          "Lower MERV rating than MERV 11 options"
+        ]
+      },
+      {
+        "asin": "B004Q69LG8",
+        "title": "Filtrete 14x25x1 Air Filter, MERV 11, MPR 1000, 2 HVAC Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 592,
+        "pros": [
+          "MERV 11 rating with MPR 1000",
+          "Recognized third-party brand (Filtrete)"
+        ],
+        "cons": [
+          "Sold as a 2-pack",
+          "Not an OEM Honeywell product"
+        ]
+      },
+      {
+        "asin": "B092MQH317",
+        "title": "Simply 14x25x1 Air Filter, Merv 8, MPR 600, 6 Pack, Furnace Air Filter for HVAC (Actual Size: 13.75\"x24.75\"x0.75\") DUST, Pet, & Allergy Control",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 556,
+        "pros": [
+          "Large 6-pack value option",
+          "MERV 8 rating for dust, pet, and allergy control"
+        ],
+        "cons": [
+          "Actual size listed as 13.75\"x24.75\"x0.75\"",
+          "Not an OEM Honeywell product"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 805,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Fpr 9 Air 20X25X1",
+    "slug": "honeywell-fpr-9-air-20x25x1-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FC100A1037",
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": {
+      "length_in": 20,
+      "width_in": 25,
+      "height_in": 1
+    },
+    "compatibility_warning": "Verify the exact depth on your device's filter sticker, as listings show both 1-inch and 4-inch variants for the 20x25 footprint. Ensure the MERV rating matches your specific air quality needs and device capacity.",
+    "faqs": [
+      {
+        "q": "What is the official Honeywell filter part number for the Fpr 9 Air 20X25X1?",
+        "a": "The official part number found in listings is FC100A1037, which is a 20\" x 25\" x 4\" MERV 11 pleated filter."
+      },
+      {
+        "q": "Are third-party filters compatible with the Honeywell Fpr 9 Air 20X25X1?",
+        "a": "Yes, third-party filters such as Filterbuy and Filtrete in 20x25x1 sizes with MERV 8 or MERV 11 ratings are listed as compatible replacements."
+      },
+      {
+        "q": "What filtration levels are available for this filter size?",
+        "a": "Listings show MERV 8 for dust and allergy defense and MERV 11 for allergen reduction, with MPR 1000 ratings available in some third-party options."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Fpr 9 Air 20X25X1 utilizes a 20x25x1 inch rectangular filter. The official Honeywell part number is FC100A1037, which is a MERV 11 pleated filter. While the device model suggests a 1-inch depth, listings also show 4-inch MERV 11 options. Both OEM Honeywell packs and third-party MERV 8/11 replacements are available for this size.",
+    "key_takeaways": [
+      "The primary compatible filter size is 20x25x1 inches, with the official Honeywell part number FC100A1037 identified in listings.",
+      "Filtration options range from MERV 8 for basic dust defense to MERV 11 for enhanced allergen reduction.",
+      "Buyers can choose between OEM Honeywell 2-packs and third-party 4-packs for cost-effective maintenance."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0DDW4G8FJ",
+        "title": "Honeywell 20x25x1 Air Filter (4-Pack) MERV 11, Allergen Reducer 11000",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 623,
+        "pros": [
+          "Official Honeywell brand with MERV 11 allergen reduction.",
+          "Sold as a 4-pack for better value."
+        ],
+        "cons": [
+          "1-inch depth may not fit if the device requires the 4-inch variant.",
+          "No specific part number listed in the title to confirm exact model match."
+        ]
+      },
+      {
+        "asin": "B0D5RFZCYB",
+        "title": "Honeywell FC100A1037 (2 Pack) - 20\" x 25\" x 4\" Pleated Air Filter, MERV 11 Bundle with Same Day Supply Filter Change Reminder",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 320,
+        "pros": [
+          "Official Honeywell part number FC100A1037.",
+          "Includes a filter change reminder feature."
+        ],
+        "cons": [
+          "4-inch depth may not fit if the device strictly requires 1-inch depth.",
+          "Sold as a 2-pack, which may be less cost-effective per unit than 4-packs."
+        ]
+      },
+      {
+        "asin": "B00CJZ8PGU",
+        "title": "Filterbuy 20x25x1 Air Filter MERV 8 Dust & Allergy Defense (4-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1631,
+        "pros": [
+          "Provides MERV 8 filtration for dust and allergy defense.",
+          "Sold as a 4-pack for extended maintenance intervals."
+        ],
+        "cons": [
+          "Lower MERV rating (8) compared to MERV 11 options.",
+          "Third-party brand (Filterbuy) rather than OEM Honeywell."
+        ]
+      },
+      {
+        "asin": "B004Q69HIU",
+        "title": "Filtrete 20x25x1 Air Filter, MERV 11, MPR 1000, 2 HVAC Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 592,
+        "pros": [
+          "MERV 11 rating with MPR 1000 for high efficiency.",
+          "20x25x1 size matches the model number suffix."
+        ],
+        "cons": [
+          "Third-party brand (Filtrete) rather than OEM Honeywell.",
+          "Sold as a 2-pack (HVAC Filters)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 977,
+    "brand_name": "Bissell",
+    "brand_slug": "bissell",
+    "model_name": "3 Way Bagless",
+    "slug": "bissell-3-way-bagless-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "3204E",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Bissell appliance model sticker and part number before ordering replacement filters, as compatibility varies across different series and model variants.",
+    "faqs": [
+      {
+        "q": "What replacement filter part number is associated with Bissell stick vacuums in the listings?",
+        "a": "Part number 3204E is explicitly referenced across multiple product listings as a replacement filter for Bissell vacuum series."
+      },
+      {
+        "q": "Are the listed replacement filters OEM or third-party options?",
+        "a": "The analyzed listings consist of third-party replacement filters compatible with Bissell vacuums rather than manufacturer-branded OEM parts."
+      },
+      {
+        "q": "In what quantities are these replacement filters typically sold?",
+        "a": "The reviewed replacement filters are commonly packaged and sold in multi-packs, specifically 4-packs."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Bissell vacuum series commonly correspond to part number 3204E, as indicated across multiple listings. Buyers can find various multi-pack third-party replacement filter options compatible with specific Bissell models. Consumers should verify exact compatibility numbers prior to purchasing any replacement filtration components.",
+    "key_takeaways": [
+      "Filter part number 3204E is frequently referenced for compatible Bissell vacuum series.",
+      "Replacement filters are commonly offered in convenient multi-pack configurations such as 4-packs.",
+      "Listings feature third-party compatible replacement options rather than direct OEM specifications."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B09XB6SDB9",
+        "title": "3204E Filter Replacement for Bissell 3106 Series Stick Vacuum 3106K, 3106P",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 294,
+        "pros": [
+          "High review count of 294 ratings",
+          "Directly fits Bissell 3106 series stick vacuums"
+        ],
+        "cons": [
+          "Third-party manufactured filter",
+          "Specific multi-pack quantity not detailed in title"
+        ]
+      },
+      {
+        "asin": "B0FJFHQFPS",
+        "title": "4 Pack 2033 Vacuum Filter Compatible with Bissell 2033 Vacuum Cleaner",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 121,
+        "pros": [
+          "Supplied as a 4-pack",
+          "Compatible with Bissell 2033 vacuum cleaners"
+        ],
+        "cons": [
+          "Third-party replacement product",
+          "Does not specify part 3204E"
+        ]
+      },
+      {
+        "asin": "B0BCQ4CGCL",
+        "title": "4 Pack Filters for Bissell Featherweight 3105 3106 32045 32019, Part# 3204E",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 61,
+        "pros": [
+          "Comes in a convenient 4-pack",
+          "Explicitly references part number 3204E"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Rating data not available"
+        ]
+      },
+      {
+        "asin": "B0FQTNF5FQ",
+        "title": "3204E Filter Replacement for Bissell Featherweight Lightweight 3105/3106/3045 Series Stick Vacuum 3106K,3106P,3106L,3106Q,3106V,3106A & 3105 Replacement Parts(4 Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 31,
+        "pros": [
+          "Includes four replacement filters",
+          "Lists compatibility for multiple 3106 series variants"
+        ],
+        "cons": [
+          "Not an official OEM part",
+          "Limited review engagement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 982,
+    "brand_name": "Bissell",
+    "brand_slug": "bissell",
+    "model_name": "3 In 1 Turbo",
+    "slug": "bissell-3-in-1-turbo-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "1620624",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Bissell 3 In 1 Turbo model and series number, such as 2610 or 2611, before ordering replacement filters, as part numbers and compatibility may vary across different stick vacuum variants.",
+    "faqs": [
+      {
+        "q": "What part number corresponds to the Bissell 3 In 1 Turbo replacement filter?",
+        "a": "Replacement filters are commonly compared to part number 1620624 for Bissell 3-in-1 Turbo lightweight stick vac series 2610 and 2611."
+      },
+      {
+        "q": "Are replacement filters for the Bissell 3 In 1 Turbo OEM or third-party?",
+        "a": "The available listings feature third-party compatible replacement filters and foam accessories designed to fit models like the Bissell 3-in-1 Turbo series 2610, 2611, 3313, 3533, 3333, 3675, and 2191."
+      },
+      {
+        "q": "What multi-pack quantities are available for Bissell 3 In 1 Turbo filters?",
+        "a": "Replacement filters for the Bissell 3 In 1 Turbo are available in convenient multi-pack options, including 2-packs and 4-packs containing vacuum foam accessories."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Bissell 3 In 1 Turbo lightweight stick vacuum correspond to part number 1620624 and are designed for Series 2610, 2611, and related models. Consumers can choose between individual and multi-pack third-party compatible filter replacements as well as foam accessories depending on specific vacuum series numbers.",
+    "key_takeaways": [
+      "Replacement filters for the Bissell 3 In 1 Turbo are compatible with series 2610 and 2611.",
+      "Part number 1620624 is referenced as the benchmark comparison for compatible replacements.",
+      "Buying options include multi-packs such as 2-packs and 4-packs offered by third-party manufacturers."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0BG7B65GF",
+        "title": "2 Pack 2610 2611 Filters Compatible with Bissell 3-in-1 Turbo Lightweight Stick Vac Series 2610, Compare to Part # 1620624",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 590,
+        "pros": [
+          "Includes a 2-pack of replacement filters",
+          "Compatible with Bissell 3-in-1 Turbo series 2610 and 2611"
+        ],
+        "cons": [
+          "Third-party compatible part rather than official OEM",
+          "Compares to part number 1620624 rather than being direct manufacturer-branded"
+        ]
+      },
+      {
+        "asin": "B0CM5T5872",
+        "title": "2610 2611 Filter for Bissell 3-in-1 Turbo Lightweight Corded Stick Vacuum",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 65,
+        "pros": [
+          "Designed specifically for the Bissell 3-in-1 Turbo lightweight corded stick vacuum",
+          "Fits filter models 2610 and 2611"
+        ],
+        "cons": [
+          "Manufactured as a compatible replacement part",
+          "Lacks explicit OEM brand designation"
+        ]
+      },
+      {
+        "asin": "B0CMT33JD9",
+        "title": "2610 2611 Filter Replacement for Bissell 3-in-1 Turbo",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Direct replacement filter for Bissell 3-in-1 Turbo",
+          "Targeted for series 2610 and 2611"
+        ],
+        "cons": [
+          "Third-party aftermarket accessory",
+          "No official brand warranty details specified in title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1178,
+    "brand_name": "Alen",
+    "brand_slug": "alen",
+    "model_name": "45I",
+    "slug": "alen-45i-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "B4",
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Alen air purifier model and former filter designation (such as B4 or B4-Pure/FL40) before ordering to ensure proper fit for the Alen 45I and BreathSmart Flex BH400.",
+    "faqs": [
+      {
+        "q": "What is the official filter code for the Alen 45I air purifier?",
+        "a": "The official replacement filter code for the Alen 45I is formerly known as B4, with specific variants including Ultimate, Essential, and Advanced."
+      },
+      {
+        "q": "Are there third-party replacement options available for the Alen 45I?",
+        "a": "Yes, third-party options such as 2-pack H13 Grade True HEPA Fresh filters (compatible with B4-Pure / FL40) are available alongside official Alen replacements."
+      },
+      {
+        "q": "What filtration grade do the replacement filters provide?",
+        "a": "Compatible third-party filters feature H13 Grade True HEPA filtration, while official Alen options are designated into Ultimate, Essential, and Advanced tiers."
+      }
+    ],
+    "direct_answer_capsule": "The Alen 45I air purifier utilizes replacement filters officially formerly known as B4, with variants including Ultimate, Essential, Advanced, and B4-Pure/FL40. Buyers can find both genuine Alen OEM filters and cost-effective multi-pack third-party alternatives featuring H13 True HEPA grade filtration designed specifically to fit the BreathSmart Flex BH400 and 45I models.",
+    "key_takeaways": [
+      "Alen 45I replacement filters correspond to the former B4 series, available in Ultimate, Essential, and Advanced variants.",
+      "Third-party compatible options offer H13 Grade True HEPA filtration in convenient 2-pack configurations.",
+      "Listings include both manufacturer-branded OEM replacements and third-party alternatives for the BreathSmart Flex BH400 and 45I."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0F79XPBQB",
+        "title": "Alen 45i Replacement HEPA Filter, Essential - Formerly B4",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 82,
+        "pros": [
+          "Official Alen brand replacement filter",
+          "Essential variant formerly known as B4"
+        ],
+        "cons": [
+          "Single pack option",
+          "Basic filtration tier"
+        ]
+      },
+      {
+        "asin": "B0F79LP6C1",
+        "title": "Alen 45i Replacement HEPA Filter, Ultimate - Formerly B4",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 64,
+        "pros": [
+          "Official Alen brand replacement filter",
+          "Ultimate variant formerly known as B4"
+        ],
+        "cons": [
+          "Single pack option",
+          "Higher cost typical of OEM parts"
+        ]
+      },
+      {
+        "asin": "B0F79HDNXN",
+        "title": "Alen 45i Replacement HEPA Filter, Advanced - Formerly B4",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Official Alen brand replacement filter",
+          "Advanced variant formerly known as B4"
+        ],
+        "cons": [
+          "Single pack option",
+          "Limited review count"
+        ]
+      },
+      {
+        "asin": "B0CVVMZ753",
+        "title": "2 Pack 45i Replacement Filter for Al-en Breathesmart Flex Bh400 45i Air Purifier H13 Grade True HEPA Fresh Filter B4-Pure / Fl40",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 508,
+        "pros": [
+          "Convenient 2-pack value bundle",
+          "Features H13 Grade True HEPA Fresh filter"
+        ],
+        "cons": [
+          "Third-party non-OEM manufacturer",
+          "May require manual verification of exact model fit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1246,
+    "brand_name": "Austin Air",
+    "brand_slug": "austin-air",
+    "model_name": "Healthmate HM400",
+    "slug": "austin-air-healthmate-hm400-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FR400",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your specific Austin Air unit's model number and variant (such as HM400, HM402, HM405, HM410, or HM450) against the replacement filter's compatibility list before purchasing to ensure proper fit.",
+    "faqs": [
+      {
+        "q": "What replacement filter part code is used for the Austin Air Healthmate HM400?",
+        "a": "The Austin Air Healthmate HM400 uses replacement filters associated with the official part code FR400, which also fits models HM402, HM405, HM410, and HM450."
+      },
+      {
+        "q": "Are there third-party replacement filter options available for the HM400?",
+        "a": "Yes, several third-party manufacturers offer compatible replacement filters for the Austin Air Healthmate HM400, often bundled with extra pre-filters and activated carbon alongside True HEPA filtration."
+      },
+      {
+        "q": "What filtration components are included in HM400 replacement filters?",
+        "a": "Replacement filters for the HM400 feature True HEPA filtration, activated carbon layers, and accompanying pre-filters depending on whether you purchase an OEM or compatible third-party package."
+      }
+    ],
+    "direct_answer_capsule": "The Austin Air Healthmate HM400 air purifier utilizes replacement filters commonly designated by the official filter code FR400. Available options include genuine OEM replacements from Austin Air as well as compatible third-party multi-pack alternatives that typically feature True HEPA filtration, activated carbon components, and included pre-filters designed for HM-series models.",
+    "key_takeaways": [
+      "Replacement filters for the Austin Air Healthmate HM400 are associated with part code FR400 and fit related models including HM402, HM405, HM410, and HM450.",
+      "Listings specify components such as True HEPA filters, activated carbon, and bundled pre-filters.",
+      "Buyers can choose between standard OEM Austin Air replacements and third-party compatible bundle packs."
+    ],
+    "published_at": "2026-12-05 10:29:03",
+    "updated_at": "2026-12-05 10:29:03",
+    "products": [
+      {
+        "asin": "B0009H7AHA",
+        "title": "Austin Air HealthMate Replacement Filter, Black, Model FR400",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 54,
+        "pros": [
+          "Official Austin Air HealthMate replacement filter",
+          "Standard FR400 model number in black"
+        ],
+        "cons": [
+          "Higher price point typical of OEM parts",
+          "Listing title lacks detailed breakdown of bundled pre-filters"
+        ]
+      },
+      {
+        "asin": "B0CH8RXXSW",
+        "title": "HM400 True HEPA Air Filter Replacement Compatible with Austin Healthmate FR400, HM400, HM402, HM405, HM410, HM450 Air Cleaner Purifier, 1 HEPA Filter + 2 Pre-Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 77,
+        "pros": [
+          "Includes 1 True HEPA filter and 2 pre-filters",
+          "Compatible with a wide range of Austin Healthmate models including HM400, HM402, and FR400"
+        ],
+        "cons": [
+          "Third-party replacement rather than official OEM",
+          "Exact dimensions not specified in the listing"
+        ]
+      },
+      {
+        "asin": "B0GWHB35LV",
+        "title": "FR400 Filter for Austin Healthmate Air Purifier HM400, HM402, HM405 & HM410",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 6,
+        "pros": [
+          "Directly targets Austin Healthmate HM400, HM402, HM405, and HM410 models",
+          "Uses standard FR400 filter designation"
+        ],
+        "cons": [
+          "Manufactured by a third-party brand",
+          "Low review volume and lacks explicit technical dimensions"
+        ]
+      },
+      {
+        "asin": "B0GWN7CHCG",
+        "title": "HM400 Air Filter Replacement, Compatible with Austin Healthmate FR400, HM400, HM402, HM405, HM410, HM450 Air Purifiers, 1 Particulate + Activ-ated Car-bon Filter + 4 Pre-Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 2,
+        "pros": [
+          "Includes 1 particulate filter, activated carbon filter, and 4 pre-filters",
+          "Compatible with multiple HM-series purifier variants"
+        ],
+        "cons": [
+          "Non-OEM third-party product",
+          "Specific micron ratings or physical dimensions are missing from the title"
+        ]
+      }
+    ]
+  },
+  {
     "id": 784,
     "brand_name": "Honeywell",
     "brand_slug": "honeywell",
