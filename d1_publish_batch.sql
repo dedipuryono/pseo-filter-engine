@@ -1,16 +1,16 @@
--- Drip-Feed Batch (15 pages) - 2026-12-07 11:19:47 UTC
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'alen-breathesmart-75i-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'bissell-3-1-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'blueair-411-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'coway-p-160l-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'dirt-devil-bd30100v-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'dyson-v10-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'electrolux-water-ehe6899ba-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'eureka-dcf-21-ef91b-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'germguardian-ac5250pt-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'holmes-aer1-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'honeywell-hft600-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'hoover-windtunnel-3-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'irobot-roomba-3-pack-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'kenmore-model-116-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-07 11:19:47', updated_at = '2026-12-07 11:19:47' WHERE slug = 'levoit-300s-replacement-replacement-filter';
+-- Drip-Feed Batch (15 pages) - 2026-12-08 13:03:11 UTC
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'alen-breathesmart-45i-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'bissell-2030-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'blueair-blue-pure-211-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'coway-1-year-pack-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'dirt-devil-f1-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'dyson-animal-2-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'electrolux-water-ehe6899sa-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'eureka-dcf-21-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'germguardian-ac5000e-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'honeywell-fc100a1037-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'hoover-power-6-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'kenmore-86889-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'levoit-with-core-300s-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'lg-lt1000p-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-08 13:03:11', updated_at = '2026-12-08 13:03:11' WHERE slug = 'medify-ma-40-replacement-filter';
