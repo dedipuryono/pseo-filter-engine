@@ -1,5 +1,1340 @@
 [
   {
+    "id": 233,
+    "brand_name": "Dyson",
+    "brand_slug": "dyson",
+    "model_name": "Cyclone V10",
+    "slug": "dyson-cyclone-v10-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "969082-01",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify the exact model and part number on your Dyson Cyclone V10 sticker before ordering, as listings reference various V10 variants (Absolute, Animal, Total Clean) that may require specific filter codes.",
+    "faqs": [
+      {
+        "q": "What part number should I look for when buying a replacement filter for the Dyson Cyclone V10?",
+        "a": "The official Dyson filter part number shown in the listings is 969082-01; ensure the replacement matches this code if you want an OEM‑equivalent filter."
+      },
+      {
+        "q": "Are third‑party multi‑pack filters equivalent to Dyson’s OEM filters?",
+        "a": "Third‑party packs list compatibility with the V10 series but do not claim OEM status; they may offer similar fit but lack the official Dyson branding and guaranteed specifications."
+      },
+      {
+        "q": "Do the listed filters specify any HEPA rating or size dimensions?",
+        "a": "None of the titles provide a HEPA grade or exact inch measurements, so those details are not confirmed from the available information."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters that fit the Dyson Cyclone V10 are identified by part number 969082-01 when listed, though filtration grade is not specified in the titles. Both OEM Dyson filters and third‑party multi‑pack replacements are available, offering options for genuine or value‑priced replacements for home cleaning.",
+    "key_takeaways": [
+      "Filters listed are compatible with all Dyson Cyclone V10 models, including Absolute, Animal, and Total Clean variants.",
+      "One listing provides the official part number 969082-01, but none disclose HEPA grade or exact dimensions.",
+      "Buyers can choose OEM Dyson filters or lower‑cost multi‑pack third‑party replacements."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B07TWKCM5P",
+        "title": "Vacuum Filter Replacement for Dyson V10 Cyclone Animal",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 85,
+        "pros": [
+          "Specifies use for Dyson V10 Cyclone Animal",
+          "Indicates filter replacement purpose"
+        ],
+        "cons": [
+          "No pack quantity indicated",
+          "No part number, HEPA grade, or dimensions"
+        ]
+      },
+      {
+        "asin": "B0GYCKMBDS",
+        "title": "2 Pack V10 Filter Replacement for Dyson V10 Cyclone Series",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "Two filters included",
+          "States compatibility with Dyson V10 Cyclone Series"
+        ],
+        "cons": [
+          "Lacks official part number",
+          "No filtration grade or size info"
+        ]
+      },
+      {
+        "asin": "B07PZT4Y68",
+        "title": "2 Pack V10 Filters Replacement for Dyson Cyclone Series",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 55,
+        "pros": [
+          "Includes two filters in one pack",
+          "Explicitly states compatibility with Dyson Cyclone V10 series"
+        ],
+        "cons": [
+          "No official part number provided",
+          "No HEPA grade or dimensions mentioned"
+        ]
+      },
+      {
+        "asin": "B085G3CDS2",
+        "title": "Replacement V10 Filters for Dyson V10 Cyclone Series, V10 Absolute, V10 Animal, V10 Total Clean, SV12, Replace Part No. 969082-01, 3 Pack Filters and 1 Clean Brush",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 48,
+        "pros": [
+          "Lists official part number 969082-01",
+          "Provides three filters plus a clean brush"
+        ],
+        "cons": [
+          "Not identified as Dyson OEM",
+          "No HEPA grade or size details"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "brand_name": "Shark",
+    "brand_slug": "shark",
+    "model_name": "HP302",
+    "slug": "shark-hp302-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HE3FKPET",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Before purchasing, confirm that your unit is the Shark HP302 model and matches the part number shown on the filter sticker, as listings also reference HP301, HP300 and other series. Selecting the wrong variant could result in an ill‑fitting filter.",
+    "faqs": [
+      {
+        "q": "What part number should I look for when buying a replacement filter for my Shark HP302?",
+        "a": "The official part number listed for the HP302 filter is HE3FKPET; third‑party listings may omit the code but should state compatibility with HP302."
+      },
+      {
+        "q": "Are OEM Shark filters the only option for the HP302?",
+        "a": "No; both Shark‑branded OEM filters and third‑party multi‑pack replacements (e.g., two‑pack sets) are sold for the HP302 model."
+      },
+      {
+        "q": "What filtration features or maintenance details are provided for HP302 filters?",
+        "a": "The titles do not specify a HEPA grade or dimensions, only that the filters are replacement units for the Air Purifier MAX series and should be swapped according to the manufacturer’s recommended schedule."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Shark HP302 air purifier are identified by part number HE3FKPET. Both Shark‑branded OEM filters and third‑party multi‑pack options, such as two‑pack replacements, are sold. Ensure the filter matches the HP302 model specifications for proper fit and performance in your home use.",
+    "key_takeaways": [
+      "Filters with part number HE3FKPET and generic HP302 replacements fit the Shark HP302 model.",
+      "Listings do not specify a HEPA grade; filters are marketed as replacements for the Air Purifier MAX series.",
+      "Both Shark OEM parts and value multi‑pack third‑party filters are available for purchase."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0DWK79VPZ",
+        "title": "HP302 Filter for Shark HP302,HP301 NeverChange Air Pur-ifier MAX, 2-Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 381,
+        "pros": [
+          "Includes two filters for HP302 (and HP301)",
+          "Compatible with Shark HP302"
+        ],
+        "cons": [
+          "Third‑party brand, not Shark OEM",
+          "No filter code or HEPA rating listed"
+        ]
+      },
+      {
+        "asin": "B0GHND7HPJ",
+        "title": "NeverChange Air Purifier Max Replacement Filter for Shark HP302",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 229,
+        "pros": [
+          "Designed for Shark HP302 models",
+          "Replacement filter from NeverChange brand"
+        ],
+        "cons": [
+          "Not an OEM Shark product",
+          "No HEPA grade or dimensions specified"
+        ]
+      },
+      {
+        "asin": "B0D2BYNMV2",
+        "title": "HP302 NeverChange Air Purifier Max Replacement Filter for Shark Air Purifier Filter HP301, HP300, HP201, HP202, HP232 Series, HC501 Series, AP1000, UA205 Series Air Purifiers, Part # HE3FKPET",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 229,
+        "pros": [
+          "Provides official part number HE3FKPET",
+          "Compatible with Shark HP302 and related models"
+        ],
+        "cons": [
+          "Brand appears third‑party (NeverChange)",
+          "No HEPA grade or size details in title"
+        ]
+      },
+      {
+        "asin": "B0HG1MXVS1",
+        "title": "2 Pack HP201 HP202 HP302 Replacement Filter Fit for Shark Air Purifier MAX",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Pack of two filters covering HP302",
+          "Fits Shark Air Purifier MAX series"
+        ],
+        "cons": [
+          "Third‑party replacement, not OEM",
+          "No specific part number or HEPA grade indicated"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 373,
+    "brand_name": "Roborock",
+    "brand_slug": "roborock",
+    "model_name": "Water S7 Maxv Ultra",
+    "slug": "roborock-water-s7-maxv-ultra-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Roborock model sticker, as listings indicate cross-compatibility between S7 Maxv Ultra and S7 Pro Ultra variants. Ensure the filter is intended for the mop washing dock rather than the main vacuum dustbin.",
+    "faqs": [
+      {
+        "q": "What is the official part number for the Roborock Water S7 Maxv Ultra water filter?",
+        "a": "The provided product listings do not explicitly state an official Roborock part number. They identify the components as water filters and high-speed cleaning brushes compatible with the S7 Maxv Ultra and S7 Pro Ultra models."
+      },
+      {
+        "q": "Are the listed filters OEM or third-party replacements?",
+        "a": "The listed products are third-party replacements. The titles describe them as 'Replacement Parts' or 'Compatible with' Roborock models, and none are identified as manufactured by Roborock."
+      },
+      {
+        "q": "What components are included in the replacement kits for the S7 Maxv Ultra dock?",
+        "a": "The kits include water filters and high-speed cleaning brushes. These components are used for the mop washing and dock self-cleaning functions, with options available as single items or multi-packs."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Roborock Water S7 Maxv Ultra include water filters and high-speed cleaning brushes for the mop washing dock. Listings indicate compatibility with both S7 Maxv Ultra and S7 Pro Ultra models. No official Roborock part code or specific HEPA grade is explicitly stated in the provided product titles. Both single-item and multi-pack third-party replacement kits are available for dock self-cleaning maintenance.",
+    "key_takeaways": [
+      "Listed filters are compatible with Roborock S7 Maxv Ultra and S7 Pro Ultra vacuum cleaners.",
+      "Available components include water filters and high-speed cleaning brushes specifically for the mop washing and dock self-cleaning system.",
+      "Third-party replacement kits are available in 2-pack and 3-pack configurations, but no official OEM Roborock part numbers are identified in the titles."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0DNPLVKBZ",
+        "title": "3 Pack S7 Pro Ultra Replacement Parts Compatible for Roborock S7 Pro Ultra, S7 Maxv Ultra Vacuum Cleaner, 2 Water Filter, 1 High-Speed Cleaning Brush, For Mop Washing and Dock Self-Cleaning",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 27,
+        "pros": [
+          "Includes 2 water filters and 1 high-speed cleaning brush in a 3-pack.",
+          "Explicitly lists compatibility with both S7 Pro Ultra and S7 Maxv Ultra."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Roborock.",
+          "No official part number or HEPA grade specified in the title."
+        ]
+      },
+      {
+        "asin": "B0F12K4ZDH",
+        "title": "2 Pack Replacement Cleaning Tank Filter Accessories Kit for Roborock S7 MaxV Ultra / S7 Pro Ultra Vacuum Cleaner, 1 Water Filter, 1 High-Speed Cleaning Brush for Mop Washing and Dock Self-Cleaning",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 10,
+        "pros": [
+          "Provides a 2-pack kit with 1 water filter and 1 high-speed cleaning brush.",
+          "Specifically mentions compatibility with S7 MaxV Ultra and S7 Pro Ultra."
+        ],
+        "cons": [
+          "Third-party replacement, not manufactured by Roborock.",
+          "Lacks explicit official part code or filtration grade details in the title."
+        ]
+      },
+      {
+        "asin": "B0DHG8B6X1",
+        "title": "Base station filter tank compatible with Roborock S7 Max Ultra Vacuum",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 9,
+        "pros": [
+          "Identified as a base station filter tank compatible with Roborock S7 Max Ultra.",
+          "Focuses specifically on the base station filtration component."
+        ],
+        "cons": [
+          "Title references 'S7 Max Ultra' rather than explicitly 'S7 Maxv Ultra', requiring verification.",
+          "Third-party replacement without stated OEM part numbers."
+        ]
+      },
+      {
+        "asin": "B0FY2MJ1J9",
+        "title": "Replacement Water Filter & Cleaning Brush Kit for Roborock S7 Max Ultra",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 6,
+        "pros": [
+          "Offers a replacement kit containing both a water filter and a cleaning brush.",
+          "Listed as compatible with Roborock S7 Max Ultra."
+        ],
+        "cons": [
+          "Title uses 'S7 Max Ultra' instead of 'S7 Maxv Ultra', necessitating model verification.",
+          "Third-party product with no explicit official part code or HEPA grade."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 481,
+    "brand_name": "Levoit",
+    "brand_slug": "levoit",
+    "model_name": "Core 3",
+    "slug": "levoit-core-3-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify the exact model number on your Levoit Core 3 unit, as filters for Core 300, Core 200S, or Core Mini are not interchangeable.",
+    "faqs": [
+      {
+        "q": "What filter part code fits the Levoit Core 3?",
+        "a": "The titles do not specify an official part code; the compatible filter is described as a 3‑in‑1 H13 True HEPA and activated carbon filter for the Core 300 series."
+      },
+      {
+        "q": "Are OEM filters required for the Core 3?",
+        "a": "OEM filters are available, but third‑party multi‑pack replacements, like the 2‑pack listed, also fit the device."
+      },
+      {
+        "q": "What filtration stages does the Core 3 replacement filter provide?",
+        "a": "It combines H13 True HEPA filtration with an activated carbon layer, offering three‑stage particle and odor removal."
+      }
+    ],
+    "direct_answer_capsule": "The Levoit Core 3 uses a 3‑in‑1 H13 True HEPA and activated carbon replacement filter; no explicit official part code is listed in the titles. Both OEM filters and third‑party multi‑pack options, such as the 2‑pack listed, are available for this model for home indoor air improvement.",
+    "key_takeaways": [
+      "The listed replacement filter is compatible with Levoit Core 300 series, which shares the same housing as the Core 3.",
+      "It provides a 3‑in‑1 design with H13 True HEPA and activated carbon filtration.",
+      "Buyers can choose OEM single units or value‑pack third‑party 2‑packs."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0BV6VY9LW",
+        "title": "Core 300 Replacement Filter for LEVOIT Core 300,Core 300S,Core P350,Core300-P, Core 300 Replacement Filter,3-in-1 H13 True HEPA & Activated Carbon Filter, Core 300-RF,2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 13,
+        "pros": [
+          "3‑in‑1 H13 True HEPA and activated carbon filtration",
+          "Sold as a convenient 2‑pack value set"
+        ],
+        "cons": [
+          "Not identified as an official OEM part",
+          "May only fit Core 300 series variants, not other Levoit models"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 540,
+    "brand_name": "Coway",
+    "brand_slug": "coway",
+    "model_name": "Icon 2 Replacement",
+    "slug": "coway-icon-2-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Ensure the filter matches the exact Coway Icon 2 model number on your unit’s label, as some listings refer to Icon, IconS or other Airmega variants that may not be interchangeable.",
+    "faqs": [
+      {
+        "q": "What part code is used for the Coway Icon 2 replacement filter?",
+        "a": "The scraped titles do not provide an official part code; customers should check the unit’s label or Coway’s website for the exact code."
+      },
+      {
+        "q": "Are OEM filters available versus third‑party options?",
+        "a": "Both appear in the listings—Coway‑branded filters and third‑party packs—but the OEM status is not explicitly stated in the titles."
+      },
+      {
+        "q": "What filtration performance do the listed filters offer?",
+        "a": "One third‑party pack mentions an H13 HEPA grade and includes both particulate and activated‑carbon media; other titles do not specify grade or performance details."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Coway Icon 2 air purifier are sold as compatible particulate and activated‑carbon sets; no specific OEM part number is listed in the titles, but an H13 HEPA grade appears in a third‑party pack. Both genuine Coway‑branded filters and multi‑pack aftermarket options are offered.",
+    "key_takeaways": [
+      "Compatible filters for the Icon series include particulate and activated‑carbon media, with some packs offering H13 HEPA grade.",
+      "Listings show both Coway‑branded (OEM) and third‑party multi‑pack options, though OEM status is not explicitly confirmed.",
+      "Buyers should verify the exact Icon 2 model number on their unit’s label, as some listings refer to Icon, IconS or other Airmega variants that may not be interchangeable."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0BQ7T2HSP",
+        "title": "Coway Airmega Icon/Icons Air Purifier Replacement Filter Set, Max 2 Particulate Filter and Active Carbon Filter",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 5,
+        "pros": [
+          "Includes both particulate and activated carbon filters",
+          "Designed for Coway Airmega Icon series"
+        ],
+        "cons": [
+          "No official filter part number listed",
+          "May be third‑party, not confirmed OEM"
+        ]
+      },
+      {
+        "asin": "B0C36NZ38B",
+        "title": "Replacement Filter Compatible with Coway Airmega Icon & IconS Air Purifier,2-Pack H13 Activated Carbon MAX2 Air Clean VOCS Odor",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 3,
+        "pros": [
+          "H13 HEPA grade filtration",
+          "Comes as a 2‑pack value set"
+        ],
+        "cons": [
+          "Only described as compatible, not OEM",
+          "Does not specify filter dimensions or shape"
+        ]
+      },
+      {
+        "asin": "B0FGXVTKKM",
+        "title": "Filter Compatible with Coway Airmega Icon & IconS Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 2,
+        "pros": [
+          "Compatible with Coway Airmega Icon & IconS",
+          "Simple filter replacement"
+        ],
+        "cons": [
+          "No details on filtration grade",
+          "Lacks information on filter type (particulate vs carbon)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 697,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "H 2 Pack",
+    "slug": "honeywell-h-2-pack-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "HRF-H2",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Ensure your device requires Filter H or part number HRF-H2 by checking the model sticker on your air purifier. Verify compatibility with specific series like HPA050 or HHT055 before ordering.",
+    "faqs": [
+      {
+        "q": "Which specific filter code is required for the Honeywell H 2 Pack?",
+        "a": "The required part number is HRF-H2, also known as Filter H, which is available in official 2-pack configurations for compatible air cleaners."
+      },
+      {
+        "q": "What is the difference between OEM and third-party replacement filters for this model?",
+        "a": "Official Honeywell filters are genuine OEM replacements, while third-party options often provide larger quantities and may include additional HRF-B1 activated carbon pre-filters."
+      },
+      {
+        "q": "What types of pollutants does the HRF-H2 True HEPA filter target?",
+        "a": "These filters are designed to capture airborne allergens such as wildfire smoke, pollen, pet dander, and household dust to improve indoor air quality."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell H 2 Pack air purifier utilizes the HRF-H2 (Filter H) True HEPA replacement filter. These filters target airborne allergens including smoke, pollen, pet dander, and dust. Consumers can choose between official Honeywell OEM 2-packs or third-party multi-packs that often include activated carbon pre-filters for enhanced odor reduction.",
+    "key_takeaways": [
+      "Compatible with HRF-H2 (Filter H) specifications for models like HPA050 and HHT055.",
+      "True HEPA filtration captures microscopic particles such as wildfire smoke and pet dander.",
+      "Available in official Honeywell 2-packs or high-volume third-party bundles with pre-filters."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B003DKDD08",
+        "title": "Honeywell HRF-H2 True HEPA Air Purifier Replacement Filter H, 2-Pack – Airborne Allergen Air Filter Targets Wildfire/Smoke, Pollen, Pet Dander, and Dust",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 810,
+        "pros": [
+          "Genuine Honeywell OEM replacement part",
+          "True HEPA filtration for smoke and pollen"
+        ],
+        "cons": [
+          "Only includes two filters per pack",
+          "Does not include activated carbon pre-filters"
+        ]
+      },
+      {
+        "asin": "B00JE36ESQ",
+        "title": "Honeywell True HEPA Air Purifier Replacement Filter 2 Pack, HRF-H2 / Filter (H)",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Official Honeywell HRF-H2 True HEPA filter",
+          "Standard 2-pack configuration"
+        ],
+        "cons": [
+          "Minimal product title details provided",
+          "No mention of additional pre-filtration"
+        ]
+      },
+      {
+        "asin": "B0DFC4S32P",
+        "title": "HRF-H1 Filter for Honeywell H Filter, HPA050, HPA150, HPA060, 4+8 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 253,
+        "pros": [
+          "High-volume 4+8 pack for extended use",
+          "Compatible with HPA050 and HPA150 models"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Title lists HRF-H1 compatibility specifically"
+        ]
+      },
+      {
+        "asin": "B0D2HDWP1Q",
+        "title": "4 Packs HRF-H1 HRF-H2 True HEPA Replacement Filter H Compatible with Honeywell HPA050 HPA150 HPA060 HPA160 HHT055 HHT155 Air Cleaner Purifier with 8 pcs HRF-B1 Activated Carbon Pre-filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 94,
+        "pros": [
+          "Includes 8 HRF-B1 activated carbon pre-filters",
+          "Broad compatibility with HHT055 and HHT155 series"
+        ],
+        "cons": [
+          "Non-OEM third-party manufacture",
+          "Higher initial cost for multi-pack bundle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 848,
+    "brand_name": "Blueair",
+    "brand_slug": "blueair",
+    "model_name": "Purifier 411",
+    "slug": "blueair-purifier-411-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific unit is a Blueair 411, 411+, or 411 Auto, as listings distinguish these variants from the 411i Max and 411a Max models. Do not assume cross-compatibility with Max series filters without checking the model sticker.",
+    "faqs": [
+      {
+        "q": "What filter part code fits the Blueair Purifier 411?",
+        "a": "The provided listings do not explicitly state a specific alphanumeric part code, but confirm compatibility with the 411, 411+, and 411 Auto series."
+      },
+      {
+        "q": "Is the Blue Pure filter an OEM replacement for the Blueair 411?",
+        "a": "No, the Blue Pure filter is a third-party replacement, whereas the 'BLUEAIR Genuine' filter is the OEM option."
+      },
+      {
+        "q": "What filtration features are specified for the Blueair 411 filter?",
+        "a": "The listings mention 'Everyday' filtration for the genuine filter but do not specify HEPA grades or other technical filtration metrics in the titles."
+      }
+    ],
+    "direct_answer_capsule": "The Blueair Purifier 411 utilizes replacement filters compatible with the 411, 411+, and 411 Auto models. Listings indicate availability of genuine Blueair filters and third-party replacements from Blue Pure. Specific filtration grades and official part codes are not explicitly detailed in the provided product titles. Buyers can select between single OEM units or multi-pack third-party options for maintenance.",
+    "key_takeaways": [
+      "Filters are explicitly compatible with Blueair 411, 411+, and 411 Auto air purifier models.",
+      "Both genuine Blueair OEM filters and third-party Blue Pure replacements are available in the market.",
+      "Specific HEPA grades and physical dimensions are not stated in the provided product titles."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B073SLDNJW",
+        "title": "BLUEAIR Genuine 411 Series Air Purifier Replacement Filter, Everyday",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 97,
+        "pros": [
+          "Genuine Blueair OEM filter",
+          "Labeled for 'Everyday' use"
+        ],
+        "cons": [
+          "Title does not specify exact model variants (411 vs 411+)",
+          "No specific filtration grade listed in title"
+        ]
+      },
+      {
+        "asin": "B07WK8KQHC",
+        "title": "Blue Pure Replacement Filter for Blueair 411, 411+, 411 Auto Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 21,
+        "pros": [
+          "Compatible with 411, 411+, and 411 Auto models",
+          "Third-party option from Blue Pure"
+        ],
+        "cons": [
+          "Not an OEM Blueair product",
+          "No specific filtration grade listed in title"
+        ]
+      },
+      {
+        "asin": "B0BHHS3YZW",
+        "title": "Blue Pure Filter Replacement for Blueair 411, 411+, 411 Auto Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 11,
+        "pros": [
+          "Compatible with 411, 411+, and 411 Auto models",
+          "Third-party option from Blue Pure"
+        ],
+        "cons": [
+          "Not an OEM Blueair product",
+          "No specific filtration grade listed in title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 908,
+    "brand_name": "GermGuardian",
+    "brand_slug": "germguardian",
+    "model_name": "With AC5900WCA White",
+    "slug": "germguardian-with-ac5900wca-white-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FLT5900",
+    "hepa_grade": "True HEPA H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Buyers should confirm the exact model number on their GermGuardian unit (AC5900WCA or AC5900WDLX) and the FLT5900 part code before purchasing, as listings include both OEM and third‑party versions that may differ in packaging.",
+    "faqs": [
+      {
+        "q": "What is the correct replacement filter part number for the GermGuardian With AC5900WCA White?",
+        "a": "The official part number is FLT5900, a Filter J designed for the AC5900WCA (and AC5900WDLX) model."
+      },
+      {
+        "q": "Are OEM filters different from third‑party replacements?",
+        "a": "OEM filters are manufactured by GermGuardian and labeled as genuine, while third‑party replacements are made by other brands but use the same FLT5900 code and claim True HEPA H13 performance."
+      },
+      {
+        "q": "What filtration features does the FLT5900 provide and how often should it be changed?",
+        "a": "The FLT5900 is marketed as a True HEPA H13 filter with an activated carbon layer, capturing particles down to 0.3 µm; manufacturers typically recommend replacement every 6–8 months depending on usage."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the GermGuardian With AC5900WCA White use the FLT5900 part, typically rated as a True HEPA H13 filter. Both OEM genuine GermGuardian filters and third‑party multi‑pack options are sold, offering compatible filtration performance for the AC5900WCA model, including the AC5900WDLX variant and are interchangeable across these units.",
+    "key_takeaways": [
+      "The FLT5900 Filter J fits GermGuardian AC5900WCA (and AC5900WDLX) air purifiers.",
+      "Listings describe the filter as True HEPA H13 with activated carbon for high‑efficiency particle capture.",
+      "Both OEM genuine filters and third‑party multi‑pack replacements (1‑pack and 3‑pack) are available."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B075JNC18N",
+        "title": "Germ Guardian FLT5900 True HEPA Genuine Air Purifier Replacement Filter J for GermGuardian AC5900WCA",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 11,
+        "pros": [
+          "Certified True HEPA filtration",
+          "Marketed as genuine GermGuardian OEM part"
+        ],
+        "cons": [
+          "Only single‑pack offering",
+          "Title does not mention additional accessories"
+        ]
+      },
+      {
+        "asin": "B0BLVL58SZ",
+        "title": "3-Pack FLT5900 Replacement J Filter & LB4000 Bulb for AC5900WCA and AC5900WDLX Air Puri fiers | True HEPA H13 + Activated Carbon Combo",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 204,
+        "pros": [
+          "Multi‑pack provides value for multiple replacements",
+          "Includes activated carbon layer for odor control"
+        ],
+        "cons": [
+          "Does not specify OEM",
+          "May include LB4000 bulb unrelated to filter"
+        ]
+      },
+      {
+        "asin": "B0DWMRHFS9",
+        "title": "FLT5900 Filter J For G-Guardian AC5900WCA & AC5900WDLX Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 86,
+        "pros": [
+          "Compatible with both AC5900WCA and AC5900WDLX models",
+          "Simple replacement filter J design"
+        ],
+        "cons": [
+          "No OEM branding indicated",
+          "HEPA grade not specified in title"
+        ]
+      },
+      {
+        "asin": "B0BXNWBZH2",
+        "title": "FLT5900 Replacement Filter J, Compatible with Germ Guardian GermGuardian Air Purifier AC5900WCA and AC5900WDLX, 1-Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 82,
+        "pros": [
+          "Clearly states compatibility with AC5900WCA and AC5900WDLX",
+          "Single‑pack convenient for one replacement"
+        ],
+        "cons": [
+          "No HEPA grade or OEM claim",
+          "No indication of additional features like carbon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1144,
+    "brand_name": "Kenmore",
+    "brand_slug": "kenmore",
+    "model_name": "Water Model 106",
+    "slug": "kenmore-water-model-106-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "9083",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your appliance's exact model sticker and existing filter part number (such as 9083, 9030, or EDR3RXD1) before ordering to ensure proper seating and compatibility with your specific Kenmore unit.",
+    "faqs": [
+      {
+        "q": "What filter part numbers are compatible with the Kenmore Water Model 106?",
+        "a": "Based on product listings, compatible replacement filter part numbers include 9083, 46-9083, 9030, EDR3RXD1, 4396841, and 4396710."
+      },
+      {
+        "q": "Are there multi-pack options available for Kenmore Water Model 106 replacement filters?",
+        "a": "Yes, available options include both single-pack filters (such as ASIN B0D1V2HR6P and B08DMGHJ7V) and multi-pack options like 3-pack replacements (such as ASIN B087PDLZL9 and B0CNPFYD3N)."
+      },
+      {
+        "q": "Do the listings specify OEM or third-party replacement options?",
+        "a": "The scraped listings feature compatible third-party replacement filters designed to interchange with standard Kenmore and Everydrop filter specifications."
+      }
+    ],
+    "direct_answer_capsule": "The Kenmore Water Model 106 utilizes compatible replacement water filters such as the 9083, 46-9083, and EDR3RXD1 variants. Based on scraped listings, consumers can purchase both single-pack and multi-pack options from third-party manufacturers that cross-reference these official Kenmore and Everydrop part numbers for proper refrigerator water filtration.",
+    "key_takeaways": [
+      "Compatible filter replacements for Kenmore Water Model 106 include part numbers 9083, 46-9083, 9030, and EDR3RXD1.",
+      "Listings offer flexible buying options ranging from single-pack filters to value-oriented 3-pack replacements.",
+      "Products referenced include both third-party compatible replacements and Everydrop-compatible options."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0D1V2HR6P",
+        "title": "9083 Water Filter Replacement For Kenmore Refrigerator, Compatible with Kenmore 460 9083, 9030, Edr3rxd1, 4396841, 4396710, Coldspot106.58943803 Water Filter Replacement 1 Pack, SETFEEL",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 512,
+        "pros": [
+          "Compatible with Kenmore 9083 and Coldspot 106 variants",
+          "Supplied as a convenient 1-pack option"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "No official brand certification stated in title"
+        ]
+      },
+      {
+        "asin": "B08DMGHJ7V",
+        "title": "Kenmore 9083 4396841 water filter Replacement Refrigerator Filter - 469083 (Pack of 1)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 176,
+        "pros": [
+          "Direct replacement for Kenmore 9083 and 4396841",
+          "Single pack suitable for direct swap"
+        ],
+        "cons": [
+          "Third-party aftermarket part",
+          "Rating data not available in scraped details"
+        ]
+      },
+      {
+        "asin": "B087PDLZL9",
+        "title": "Waterdrop EDR3RXD1 Replacement for Everydrop® Filter 3, 4396841, 4396710, Kenmore® 46-9083, 46-9030, WD-F08 Refrigerator Water Filter, 3 Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 54,
+        "pros": [
+          "Value 3-pack configuration",
+          "Compatible with Everydrop Filter 3 and Kenmore 46-9083"
+        ],
+        "cons": [
+          "Third-party Waterdrop brand",
+          "Requires checking specific model cross-references"
+        ]
+      },
+      {
+        "asin": "B0CNPFYD3N",
+        "title": "Replacement for EDR1RXD1, W10295370A, WHR1RXD1, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 25,
+        "pros": [
+          "Includes a 3-pack for extended maintenance",
+          "Cross-compatible with EDR1RXD1 and WHR1RXD1"
+        ],
+        "cons": [
+          "Third-party replacement listing",
+          "Does not specify individual filter dimensions"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1195,
+    "brand_name": "Vornado",
+    "brand_slug": "vornado",
+    "model_name": "AC350 Replacement",
+    "slug": "vornado-ac350-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "MD1-0022",
+    "hepa_grade": "HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Vornado air purifier model number and required filter part code (such as MD1-0022 or MD1-0023) against the product specifications before completing your purchase to ensure proper fit.",
+    "faqs": [
+      {
+        "q": "What replacement filter part numbers fit the Vornado AC350 air purifier?",
+        "a": "The Vornado AC350 replacement listings specify the MD1-0022 replacement HEPA filter and the MD1-0023 pre-filter."
+      },
+      {
+        "q": "Are the available replacement filters for the Vornado AC350 OEM or third-party?",
+        "a": "The scraped listings feature third-party compatible replacement filters and multi-packs designed to fit Vornado AC350 models rather than official Vornado OEM parts."
+      },
+      {
+        "q": "What items are typically included in these replacement filter packages?",
+        "a": "Replacement packages commonly include a combination of MD1-0022 HEPA filters and MD1-0023 pre-filters in bundle quantities ranging from 1 to 3 HEPA filters alongside multiple pre-filters."
+      }
+    ],
+    "direct_answer_capsule": "The Vornado AC350 Replacement air purifier primarily utilizes the MD1-0022 replacement filter and MD1-0023 pre-filters. Various third-party manufacturers offer compatible HEPA filter replacements and multi-packs for the AC350, AC300, AC500, AC550, and PCO series models. Buyers can select from single filters or bulk packs containing pre-filters.",
+    "key_takeaways": [
+      "Compatible replacement filters for the Vornado AC350 include the MD1-0022 HEPA filter and MD1-0023 pre-filter variants.",
+      "Listings indicate multi-pack buying options such as 1-pack, 2-pack, and 3-pack configurations bundled with pre-filters.",
+      "Replacement parts are widely available from aftermarket suppliers that fit multiple Vornado air purifier models."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B092S6LQMK",
+        "title": "MD1-0022 Replacement Filter, Compatible with Vornado Air Purifier Models AC300, AC350, AC500, AC550, PCO200, PCO300 and PCO500, 1 HEPA Filter MD1-002 + 4 Pre-Filter MD1-0023",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 172,
+        "pros": [
+          "Includes 1 HEPA filter and 4 pre-filters",
+          "Directly compatible with Vornado AC350"
+        ],
+        "cons": [
+          "Third-party replacement part",
+          "Rating data not specified"
+        ]
+      },
+      {
+        "asin": "B0BN7J1K21",
+        "title": "MD1-0022 Replacement Filter, Compatible with Vornado Air Purifier Models AC300, AC350, AC500, AC550, PCO200, PCO300 and PCO500, 2 HEPA Filter MD1-002 + 4 Pre-Filter MD1-0023",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 158,
+        "pros": [
+          "Includes 2 HEPA filters and 4 pre-filters",
+          "Compatible with multiple Vornado models including AC350"
+        ],
+        "cons": [
+          "Third-party replacement part",
+          "Rating data not specified"
+        ]
+      },
+      {
+        "asin": "B0DL5J92ML",
+        "title": "3 Pack MD1-0022 Replacement Filter Compatible with Vornado Air Puri-Fier Model AC300, AC350, AC500, AC550, PCO200, PCO300, PCO375DC, PCO500, PCO575DC",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 151,
+        "pros": [
+          "Value 3-pack of MD1-0022 replacement filters",
+          "Fits AC350 and various PCO series models"
+        ],
+        "cons": [
+          "Third-party replacement part",
+          "Rating data not specified"
+        ]
+      },
+      {
+        "asin": "B0HC71CY61",
+        "title": "MD1-0022 + MD1-0023 Filter Replacement for Vornado Air Purifier, 2+4 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 3,
+        "pros": [
+          "Convenient 2+4 pack bundle",
+          "Designed for Vornado air purifiers"
+        ],
+        "cons": [
+          "Third-party replacement part",
+          "Low review count"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1206,
+    "brand_name": "Philips",
+    "brand_slug": "philips",
+    "model_name": "900 Series",
+    "slug": "philips-900-series-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FY0910/30",
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Philips air purifier model and part number before purchasing replacement filters. Ensure your unit matches the specified 900 Series variants such as AC0950/10 or AC0951/13 to guarantee proper fit.",
+    "faqs": [
+      {
+        "q": "What replacement filter code fits the Philips 900 Series air purifier?",
+        "a": "The Philips 900 Series air purifier uses the FY0910/30 filter part number, designed for models like AC0950/10 and AC0951/13."
+      },
+      {
+        "q": "What filtration grade do the Philips 900 Series replacement filters use?",
+        "a": "Based on the product listings, compatible replacement parts feature a 3-in-1 H13 True HEPA filter design."
+      },
+      {
+        "q": "Are multiple packs available for Philips 900 Series replacement filters?",
+        "a": "Yes, third-party replacement options include multi-pack configurations such as 2-piece filter sets for the 900 Series."
+      }
+    ],
+    "direct_answer_capsule": "The Philips 900 Series air purifier utilizes the FY0910/30 replacement filter, featuring 3-in-1 H13 True HEPA filtration. Compatible spare parts are available for models such as AC0950/10 and AC0951/13. Buyers can find both single-unit replacement options and multi-pack third-party compatible filters designed specifically for these units.",
+    "key_takeaways": [
+      "The official filter part number for the Philips 900 Series is FY0910/30.",
+      "Listings specify 3-in-1 H13 True HEPA filter construction for specific 900 Series models.",
+      "Replacement options include multi-pack third-party alternatives as well as direct spare parts."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0H1PCHPZG",
+        "title": "FY0910/30 Replacement Filter Compatible With Philips 900 Series Air Purifier AC0950/10 AC0951/13, 3-in-1 H13 True HEPA Filter Spare Parts",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Explicitly compatible with Philips 900 Series AC0950/10 and AC0951/13.",
+          "Features 3-in-1 H13 True HEPA filter specifications."
+        ],
+        "cons": [
+          "Third-party replacement part rather than official OEM.",
+          "Zero customer reviews currently available on the listing."
+        ]
+      },
+      {
+        "asin": "B0HSBH5TLG",
+        "title": "Air Purifier Filter, Compatible with Philips, 900 Series AC0950/10",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Engineered to fit the Philips 900 Series AC0950/10.",
+          "Direct replacement spare part option."
+        ],
+        "cons": [
+          "Third-party brand compatibility.",
+          "Lacks detailed rating history with zero reviews."
+        ]
+      },
+      {
+        "asin": "B0FLVDGLT5",
+        "title": "FY0910/30 Filter，Compatible for Philips，AC0950/10 AC0951/13 900 Series Air Purifier，H13 Filter Replacement Spare Parts(2pcs)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Supplied as a 2-piece filter replacement set.",
+          "Compatible with Philips 900 Series AC0950/10 and AC0951/13 utilizing H13 grade."
+        ],
+        "cons": [
+          "Third-party manufacturer replacement.",
+          "No current ratings or reviews to verify longevity."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1249,
+    "brand_name": "TruSens",
+    "brand_slug": "trusens",
+    "model_name": "Z1000 Replacement",
+    "slug": "trusens-z1000-replacement-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "AFH-Z1000-01",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact TruSens air purifier model and part number (such as AFH-Z1000-01) against the replacement listing before purchasing. Confirm whether your unit requires a standard replacement or specific allergy and flu filter variants.",
+    "faqs": [
+      {
+        "q": "What replacement filter model is compatible with the TruSens Z-1000 air purifier?",
+        "a": "The TruSens Z-1000 air purifier is compatible with official replacement filters like model AFH-Z1000-01, as well as third-party standard and multi-pack replacement options designed specifically for the Z-1000 small room air cleaner."
+      },
+      {
+        "q": "What is the difference between OEM and third-party TruSens Z-1000 replacement filters?",
+        "a": "OEM options include the official TruSens DuPont Allergy & Flu Filter with True HEPA, whereas third-party listings often offer multi-packs that bundle replacement filters alongside extra activated carbon pre-filters."
+      },
+      {
+        "q": "Do replacement filters for the TruSens Z-1000 include pre-filters?",
+        "a": "Yes, certain third-party replacement options for the TruSens Z-1000 include extra activated carbon pre-filters bundled alongside the main replacement filters."
+      }
+    ],
+    "direct_answer_capsule": "The TruSens Z1000 Replacement air purifier requires compatible filtration units such as the official DuPont Allergy & Flu True HEPA filter (Model AFH-Z1000-01) or third-party multi-pack replacements. Buyers can choose between genuine OEM filters and economical multi-packs that frequently include extra activated carbon pre-filters for small room air cleaners.",
+    "key_takeaways": [
+      "Replacement filters are explicitly engineered for compatibility with the TruSens Z-1000 small room air purifier.",
+      "Available filtration features mentioned across listings include True HEPA and activated carbon pre-filters.",
+      "Purchasing options include official OEM TruSens DuPont filters as well as multi-pack third-party alternatives with extra pre-filters."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B086DJGMVP",
+        "title": "TruSens DuPont Allergy & Flu Filter with True HEPA for Z-1000 TruSens Air Purifier (Small)",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 52,
+        "pros": [
+          "Official TruSens DuPont Allergy & Flu Filter",
+          "Features genuine True HEPA filtration for small air purifiers"
+        ],
+        "cons": [
+          "Sold as a single unit rather than a multi-pack",
+          "Does not mention bundled extra pre-filters in the title"
+        ]
+      },
+      {
+        "asin": "B0DHFXCKDW",
+        "title": "2 Pack Z-1000 Filter Replacement + 4 Extra Activated Carbon Pre-Filters | Compatible with TruSens Z-1000 (Model AFH-Z1000-01)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 26,
+        "pros": [
+          "Includes 2 replacement filters for extended use",
+          "Comes with 4 extra activated carbon pre-filters"
+        ],
+        "cons": [
+          "Third-party brand rather than official TruSens OEM",
+          "Specific HEPA grade is not explicitly detailed in the title"
+        ]
+      },
+      {
+        "asin": "B0DDKRQYDK",
+        "title": "2 Packs Z-1000 Standard Premium Replacement Filters Compatible with TruSens Z-1000 Small Room Air Cleaner Purifier, 2 Premium Filters and 4 Extra Activated Carbon Pre-filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 25,
+        "pros": [
+          "Value 2-pack standard premium replacement filters",
+          "Includes 4 extra activated carbon pre-filters"
+        ],
+        "cons": [
+          "Third-party alternative brand",
+          "Exact official part code is not listed in the title"
+        ]
+      },
+      {
+        "asin": "B0FBW55W38",
+        "title": "Z-1000 Replacement Filter Compatible with TruSens Z-1000 Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 10,
+        "pros": [
+          "Designed directly as a compatible Z-1000 replacement filter",
+          "Straightforward third-party replacement option"
+        ],
+        "cons": [
+          "Third-party manufacturer",
+          "Lacks detailed sub-feature descriptions in the title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1262,
+    "brand_name": "Sharp",
+    "brand_slug": "sharp",
+    "model_name": "Fz D40HFE",
+    "slug": "sharp-fz-d40hfe-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FZ-D40HFE",
+    "hepa_grade": "H13",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Sharp air purifier model number and current filter part code against the listing specifications before purchasing, as variant compatibility spans multiple KC and FP series units.",
+    "faqs": [
+      {
+        "q": "What filter part numbers are compatible with the Sharp Fz D40HFE?",
+        "a": "Compatible replacement part numbers found in the listings include FZ-D40HFE, FZ-D40DFE, and associated humidifying filters such as the FZ-A61MFR."
+      },
+      {
+        "q": "Are the listed replacement filters OEM or third-party?",
+        "a": "The analyzed product listings consist of third-party compatible replacement filter sets and accessories rather than official Sharp manufacturer parts."
+      },
+      {
+        "q": "What types of filtration layers are included in these replacement sets?",
+        "a": "The replacement sets feature HEPA filters, activated carbon filters (including H13 grade options in select listings), and humidifying filters."
+      }
+    ],
+    "direct_answer_capsule": "The Sharp Fz D40HFE air purifier requires compatible replacement components such as the FZ-D40HFE and FZ-D40DFE filter sets, which feature H13 carbon filtration capabilities. Various third-party accessory sets are available on the market, designed to fit specific Sharp air purifier models like the KC-D51R-W and KC-D40 series.",
+    "key_takeaways": [
+      "Replacement options for the Sharp Fz D40HFE include compatible filter sets combining HEPA and activated carbon elements.",
+      "Certain third-party replacement filters incorporate H13 grade carbon filtration for enhanced particulate capture.",
+      "Multiple listings provide bundled accessory sets containing HEPA, activated carbon, and humidifying filters for compatible Sharp models."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B0FV95LQ5V",
+        "title": "FZ-D40HFE FZ-G40DHFE FZ-G60MFE for Sharp KC-G41R KC-G41R-W KC-G41R-H KC-G51R-W Air purifier Hepa Activated Carbon filter and Humidifying Filter",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Includes HEPA, activated carbon, and humidifying filters",
+          "Compatible with multiple Sharp purifier models"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Lacks user rating data"
+        ]
+      },
+      {
+        "asin": "B0HJ4LXBBN",
+        "title": "KC-D51R-W Air Purifier Replacement H13 Carbon Filter Compatible With Sharp FZ-D40HFE FZ-D40DFE Humidifying Filter FZ-A61MFR(Carbon Filter)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Features H13 carbon filter specification",
+          "Includes compatible humidifying filter"
+        ],
+        "cons": [
+          "Third-party aftermarket product",
+          "No verified customer reviews"
+        ]
+      },
+      {
+        "asin": "B0HKQDH8HC",
+        "title": "FZ-D40HFE Air Purifier Filter Replace Part，Compatible For Sharp，KC-D40EUW KC-D40EUB KC-D50EUW Accessories(1Set)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 0,
+        "pros": [
+          "Directly references FZ-D40HFE replacement compatibility",
+          "Convenient multi-model accessory set"
+        ],
+        "cons": [
+          "Third-party replacement part",
+          "Zero reviews available"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1336,
+    "brand_name": "LG",
+    "brand_slug": "lg",
+    "model_name": "Water LMXS28626S",
+    "slug": "lg-water-lmxs28626s-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "LT1000P",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact appliance model number and current filter part code against the manufacturer sticker before purchasing replacements, as model variations and specific part codes like LT1000P/PC/PCS or ADQ747935 must match precisely.",
+    "faqs": [
+      {
+        "q": "What replacement filter part numbers are compatible with the LG Water LMXS28626S?",
+        "a": "Compatible replacement filters identified for the LG LMXS28626S include LT1000P, LT1000PC, LT1000PCS, and ADQ747935 part numbers."
+      },
+      {
+        "q": "Are there third-party filter options available for the LG LMXS28626S?",
+        "a": "Yes, third-party brands such as Waterdrop and Aqua Crest offer replacement water and air filter options, including multi-combo packs."
+      },
+      {
+        "q": "What types of combination filters are offered for this model?",
+        "a": "Several listings provide 3-combo packs containing both refrigerator water filters and air filters designed for compatible LG models."
+      }
+    ],
+    "direct_answer_capsule": "The LG Water LMXS28626S refrigerator model requires compatible water and air filtration replacements, specifically referencing LT1000P, LT1000PC, LT1000PCS, and ADQ747935 part numbers. Listings indicate options for multi-pack third-party replacements like Waterdrop and Aqua Crest, as well as dedicated replacement filters designed to fit this specific appliance series.",
+    "key_takeaways": [
+      "Compatible replacement filters for the LG LMXS28626S include parts matching LT1000P/PC/PCS and ADQ747935 standards.",
+      "Listings include multi-combo options featuring both water and air filters from third-party brands like Waterdrop and Aqua Crest.",
+      "Buyers can choose between specialized aftermarket single filters and multi-pack combination filter sets."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B07H97631M",
+        "title": "AQUA CREST LT1000PC Refrigerator Water Filter and Air Filter, 3 Combo",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 169,
+        "pros": [
+          "Provides a 3 combo set of water and air filters",
+          "Supplied by Aqua Crest"
+        ],
+        "cons": [
+          "Non-OEM alternative part",
+          "Review ratings not explicitly provided in listing details"
+        ]
+      },
+      {
+        "asin": "B07H9LHMR2",
+        "title": "Waterdrop ADQ747935 Refrigerator Water Filter and Air Filter, 3 Combo",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 168,
+        "pros": [
+          "Includes both water and air filters in a 3 combo pack",
+          "Offered by Waterdrop brand"
+        ],
+        "cons": [
+          "Third-party replacement, not official LG OEM",
+          "Exact fitment details beyond general compatibility require verification"
+        ]
+      },
+      {
+        "asin": "B0FLDLL7D1",
+        "title": "For LG LRMXS2806S LFXS26973S LMWS27626S LHFS28XBS LFXS28596S LMXS28626S LRFLC2706S LFXS26596S LSFXC2496D LFXS26596D Water Filter Replacement for LG LT1000P/PC/PCS,ADQ747935 ADQ74793504 Filter",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 97,
+        "pros": [
+          "Directly references LT1000P/PC/PCS and ADQ747935 codes",
+          "Compatible with LMXS28626S and multiple series variants"
+        ],
+        "cons": [
+          "Non-OEM aftermarket part",
+          "Does not include original manufacturer branding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1357,
+    "brand_name": "Samsung",
+    "brand_slug": "samsung",
+    "model_name": "Water Fridge SRF7500BB",
+    "slug": "samsung-water-fridge-srf7500bb-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HAF-QIN",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Buyers should verify their exact refrigerator model number and existing water filter type against the manufacturer specifications before ordering. Samsung refrigerator variants may require specific filter codes like HAF-QIN or DA29-00020B.",
+    "faqs": [
+      {
+        "q": "What is the official replacement filter code for the Samsung Water Fridge?",
+        "a": "Based on the product listings, the official genuine refrigerator water filter is the Samsung HAF-QIN/EXP."
+      },
+      {
+        "q": "Are there third-party filter alternatives available?",
+        "a": "Yes, third-party brands such as Pureline, Waterspecialist (WS645A), and Maxblue (MB-F27) offer replacement filters, often sold in convenient 3-packs."
+      },
+      {
+        "q": "What filtration and maintenance features do these filters provide?",
+        "a": "Genuine Samsung filters such as the HAF-QIN/EXP reduce 99 percent of harmful contaminants for clean, clear drinking water and feature a 6-month filter life with easy installation."
+      }
+    ],
+    "direct_answer_capsule": "When searching for replacement filters for the Samsung Water Fridge SRF7500BB, the official genuine filter identified in listings is the Samsung HAF-QIN/EXP. Consumers can choose between genuine OEM single packs and third-party multi-pack replacements such as Pureline DA29-00020B, Waterspecialist WS645A, and Maxblue MB-F27, which offer various compatible alternatives.",
+    "key_takeaways": [
+      "The official OEM filter option found in the listings is the Samsung HAF-QIN/EXP water filter.",
+      "Third-party multi-pack replacement options like Pureline, Waterspecialist, and Maxblue are available for the Samsung Water Fridge.",
+      "Certified listings note features such as reducing harmful contaminants for clean drinking water with a 6-month filter life."
+    ],
+    "published_at": "2026-12-14 17:11:57",
+    "updated_at": "2026-12-14 17:11:57",
+    "products": [
+      {
+        "asin": "B071NFVVNG",
+        "title": "Samsung HAF-QIN/EXP Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 1",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Genuine Samsung HAF-QIN/EXP filter",
+          "Reduces 99% of harmful contaminants with a 6-month life"
+        ],
+        "cons": [
+          "Sold as a single pack (Pack of 1)",
+          "Typically higher cost per filter than multi-pack third-party options"
+        ]
+      },
+      {
+        "asin": "B06XR8WZX6",
+        "title": "Pureline Replacement for Samsung Fridge Water Filter DA29-00020B (3 Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 211,
+        "pros": [
+          "Comes in a convenient 3-pack",
+          "Serves as a replacement for Samsung DA29-00020B"
+        ],
+        "cons": [
+          "Third-party brand, not a genuine Samsung part",
+          "Exact micron rating not stated in the title"
+        ]
+      },
+      {
+        "asin": "B07KP6X4YK",
+        "title": "Waterspecialist WS645A Refrigerator Water Filter, Replacement for Samsung® DA97-17376B, HAF-QIN/EXP, HAF-QIN, RF28T5001SR, DA97-08006C, RS27T5200SR, RF28R7351SG, RF24R7201SR, RF27T5201SR, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 176,
+        "pros": [
+          "Supplied as a 3-pack for better value",
+          "Compatible with multiple Samsung filter codes including HAF-QIN"
+        ],
+        "cons": [
+          "Third-party replacement product",
+          "Long title indicates cross-compatibility which requires careful verification"
+        ]
+      },
+      {
+        "asin": "B07K1G1GD3",
+        "title": "Maxblue MB-F27 Replacement for Samsung DA29-00020B Water Filter, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 48,
+        "pros": [
+          "Pack of 3 replacement filters",
+          "Direct alternative for DA29-00020B"
+        ],
+        "cons": [
+          "Manufactured by Maxblue rather than Samsung",
+          "Limited technical details in the product title"
+        ]
+      }
+    ]
+  },
+  {
     "id": 232,
     "brand_name": "Dyson",
     "brand_slug": "dyson",
