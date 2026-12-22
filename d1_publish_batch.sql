@@ -1,16 +1,16 @@
--- Drip-Feed Batch (15 pages) - 2026-12-21 08:42:44 UTC
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'dyson-v11-outsize-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'honeywell-airgenius-3-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'kenmore-ef-1-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'lg-water-model-lmxs28626s-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'philips-water-filtration-shower-head-ash1516ch-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'samsung-water-model-rf29bb8600qlaa-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'shark-wv200uk-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'winix-5300-2-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'dyson-pc1-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'honeywell-move-pure-3-replacement-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'kenmore-water-model-253-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'lg-water-model-lrfs28xbs-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'philips-genuine-ac0650-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'samsung-water-model-rf22a4221sr-replacement-filter';
-UPDATE devices SET status = 'published', published_at = '2026-12-21 08:42:44', updated_at = '2026-12-21 08:42:44' WHERE slug = 'winix-6300-2-replacement-filter';
+-- Drip-Feed Batch (15 pages) - 2026-12-22 08:42:48 UTC
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'dyson-sv12-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'honeywell-air-genius-3-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'kenmore-water-refrigerator-model-253-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'lg-model-lrmxs2806s-water-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'philips-water-aquaclean-lattego-3200-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'samsung-water-model-rf27t5241sr-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'winix-5500-2-replacement-canada-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'dyson-sv28-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'honeywell-airgenius-4-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'kenmore-water-model-596-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'lg-water-model-lfds22520s-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'philips-original-600-series-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'samsung-rs27t5200sr-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'winix-5500-2-replacement-instructions-replacement-filter';
+UPDATE devices SET status = 'published', published_at = '2026-12-22 08:42:48', updated_at = '2026-12-22 08:42:48' WHERE slug = 'dyson-sv10-replacement-filter';
