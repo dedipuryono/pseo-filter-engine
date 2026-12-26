@@ -1,5 +1,1295 @@
 [
   {
+    "id": 284,
+    "brand_name": "Dyson",
+    "brand_slug": "dyson",
+    "model_name": "V12 Detect Slim",
+    "slug": "dyson-v12-detect-slim-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "971517-01",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your exact Dyson V12 Detect Slim model sticker and part number before ordering, as listings specify compatibility with SV30, SV34, and SV35 variants only. These filters are explicitly not for SV12 or V15 vacuums.",
+    "faqs": [
+      {
+        "q": "What is the part number for the Dyson V12 Detect Slim replacement filter?",
+        "a": "The replacement filter is compared to part number 971517-01. This code is used by third-party manufacturers to indicate compatibility with the Dyson V12 Detect Slim and related SV30, SV34, and SV35 models."
+      },
+      {
+        "q": "Are the available filters OEM or third-party replacements?",
+        "a": "The scraped listings feature third-party replacement filters, including 2-pack and 4-pack options. While they compare to the official part number 971517-01, they are not manufactured by Dyson."
+      },
+      {
+        "q": "Which Dyson models are compatible with the V12 Detect Slim filter?",
+        "a": "The filter is compatible with Dyson V12 Detect Slim, V12 Slim, SV30, SV34, and SV35 cordless vacuums. It is explicitly not compatible with SV12 or V15 models."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Dyson V12 Detect Slim are identified by the comparison part number 971517-01. These filters are compatible with SV30, SV34, and SV35 cordless vacuum variants. Both single-unit and multi-pack third-party replacements are available for purchase. Buyers should verify their specific model sticker to ensure compatibility, as these filters are not suitable for SV12 or V15 models.",
+    "key_takeaways": [
+      "The replacement filter is compared to official part number 971517-01 and fits Dyson V12 Detect Slim, V12 Slim, SV30, SV34, and SV35 models.",
+      "Listings explicitly state that these filters are NOT compatible with Dyson SV12 or V15 vacuums, requiring strict model verification.",
+      "Third-party options are available in 2-pack and 4-pack configurations, offering value alternatives to single-unit replacements."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0BMX7ZTK1",
+        "title": "2 Pack Filter Replacement for Dyson V12 Detect Slim, V12 Slim, SV30, SV34, SV35 Cordless Vacuum, Compare to Part 971517-01（NOT for SV12 & V15 Vacuum）",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 782,
+        "pros": [
+          "Includes a 2-pack of filters for better value.",
+          "Explicitly compares to official part 971517-01 and lists compatible models SV30, SV34, SV35."
+        ],
+        "cons": [
+          "Title explicitly warns it is NOT for SV12 & V15, requiring careful model check.",
+          "Third-party replacement, not OEM."
+        ]
+      },
+      {
+        "asin": "B0G25HP73X",
+        "title": "V12 Slim Vacuum Filters Replacement Parts for Dyson V12 Detect Slim",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 67,
+        "pros": [
+          "Explicitly titled for Dyson V12 Detect Slim compatibility.",
+          "Identified as a replacement filter part."
+        ],
+        "cons": [
+          "No specific part number comparison provided in the title.",
+          "Pack quantity is not specified in the title."
+        ]
+      },
+      {
+        "asin": "B0FPFRLB8K",
+        "title": "4 Pack Filter Replacement for Dyson V12 Detect Slim, Slim+ Cordless Vacuum and V12 Slim Absol ute Vacuums, SV30, SV34, SV35 Cordless Vacuum, Compare to Part 971517-01",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 24,
+        "pros": [
+          "Includes a 4-pack of filters for extended maintenance.",
+          "Explicitly compares to official part 971517-01 and lists compatible models SV30, SV34, SV35."
+        ],
+        "cons": [
+          "Third-party replacement, not OEM.",
+          "Title contains a typo ('Absol ute') which may affect search visibility."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 285,
+    "brand_name": "Dyson",
+    "brand_slug": "dyson",
+    "model_name": "V15 Detect Absolute",
+    "slug": "dyson-v15-detect-absolute-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "970013-02",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Buyers should confirm the exact model sticker or part number on their Dyson V15 Detect Absolute before purchasing, as listings include both OEM filters and third‑party packs that reference the V15 series and part 970013‑02.",
+    "faqs": [
+      {
+        "q": "What is the official part number for the Dyson V15 Detect Absolute replacement filter?",
+        "a": "The official Dyson part number is 970013‑02, as referenced in the listings."
+      },
+      {
+        "q": "Are OEM Dyson filters different from third‑party replacements?",
+        "a": "OEM filters are manufactured by Dyson and match the original specifications, while third‑party packs are compatible replacements that may vary in brand but are marketed as fitting the V15 series."
+      },
+      {
+        "q": "What filtration level do the V15 replacement filters provide?",
+        "a": "The listed filters are described as HEPA‑type, indicating high‑efficiency particulate air filtration suitable for capturing fine dust and allergens."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Dyson V15 Detect Absolute are available as OEM and third‑party packs. The official Dyson part number is 970013‑02, a HEPA‑type filter designed for the V15 series. Both single‑pack OEM filters and multi‑pack aftermarket replacements are sold, offering comparable fit and filtration performance.",
+    "key_takeaways": [
+      "Filters are listed as compatible with the Dyson V15 Detect Absolute and reference part 970013‑02.",
+      "All listed filters are described as HEPA‑type replacement filters.",
+      "Both OEM Dyson packs and third‑party multi‑pack options are offered for purchase."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0CBPR1QQK",
+        "title": "Dyson V15 Filter, 2-Pack Premium HEPA Replacement Filters for Dyson V15",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 459,
+        "pros": [
+          "Includes two premium HEPA filters",
+          "Specifically labeled for Dyson V15"
+        ],
+        "cons": [
+          "Pack size limited to two filters",
+          "No explicit part code provided"
+        ]
+      },
+      {
+        "asin": "B0CBPKBVLR",
+        "title": "Dyson V15 Filter, 3-Pack Premium HEPA Replacement Filters for Dyson V15",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 459,
+        "pros": [
+          "Three premium HEPA filters in one pack",
+          "Designed for Dyson V15"
+        ],
+        "cons": [
+          "No part number listed",
+          "Pack may be larger than needed for a single vacuum"
+        ]
+      },
+      {
+        "asin": "B0CBHHKJXG",
+        "title": "Dyson V15 Filter, 2-Pack Premium HEPA Replacement Filters for Dyson V15",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 241,
+        "pros": [
+          "Includes two premium HEPA filters",
+          "Specifically labeled for Dyson V15"
+        ],
+        "cons": [
+          "Pack size limited to two filters",
+          "No explicit part code provided"
+        ]
+      },
+      {
+        "asin": "B08DNCW4N8",
+        "title": "3 Pack Vacuum Filters Replacement Parts Compatible with Dyson V11 Origin V11 Torque Drive V11 Animal V11 Complete V11 Extra V15 Detect V15s Detect Submarine Vacuums, Compare to Part 970013-02",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 67,
+        "pros": [
+          "Compatible with multiple Dyson models including V15 Detect",
+          "References official part 970013‑02"
+        ],
+        "cons": [
+          "Not branded as Dyson OEM",
+          "Covers many models, may not be specific to V15 Detect Absolute"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 287,
+    "brand_name": "Dyson",
+    "brand_slug": "dyson",
+    "model_name": "15",
+    "slug": "dyson-15-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "970013-02",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify the exact Dyson V15 model and part number on your vacuum’s label before ordering, as variations like V15 Detect and V15s Detect may require specific filters.",
+    "faqs": [
+      {
+        "q": "What part number should I look for when buying a replacement filter for a Dyson V15?",
+        "a": "The listings reference the official Dyson filter code 970013-02, so searching for that part number ensures compatibility."
+      },
+      {
+        "q": "Are OEM filters the only option for Dyson V15 vacuums?",
+        "a": "No; both genuine‑style Dyson filters and third‑party multi‑pack replacements are sold, though only the OEM part number is explicitly listed."
+      },
+      {
+        "q": "Do the listed filters specify a HEPA grade or shape?",
+        "a": "The titles only state “HEPA” without a grade and do not describe the filter’s shape, so those details are not provided."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Dyson V15 series are compatible with models V15 Detect, V15s Detect and related V11 variants. The official Dyson part number identified is 970013-02, though listings do not specify a HEPA grade. Both OEM‑style and multi‑pack third‑party filters are available for purchase.",
+    "key_takeaways": [
+      "The identified official filter code for Dyson V15 is 970013-02, matching listings that reference this part.",
+      "Listings mention HEPA‑type filters but do not specify a concrete HEPA grade or shape.",
+      "Buyers can choose between OEM‑style single packs or value‑packed third‑party multi‑packs."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0CBHHKJXG",
+        "title": "Dyson V15 Filter, 2-Pack Premium HEPA Replacement Filters for Dyson V15",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 241,
+        "pros": [
+          "2‑pack offering",
+          "Specifies HEPA replacement filters"
+        ],
+        "cons": [
+          "No official part number indicated",
+          "Filter shape and dimensions not described"
+        ]
+      },
+      {
+        "asin": "B0GBWCCTT5",
+        "title": "Filter Replacement for Dyson V15 V11,3-Pack Cordless Vacuum Cleaner Filters",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 123,
+        "pros": [
+          "3‑pack for V15 and V11 models",
+          "Highlights cordless vacuum compatibility"
+        ],
+        "cons": [
+          "Lacks OEM designation",
+          "No HEPA grade or size details"
+        ]
+      },
+      {
+        "asin": "B08DNCW4N8",
+        "title": "3 Pack Vacuum Filters Replacement Parts Compatible with Dyson V11 Origin V11 Torque Drive V11 Animal V11 Complete V11 Extra V15 Detect V15s Detect Submarine Vacuums, Compare to Part 970013-02",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 67,
+        "pros": [
+          "Includes 3 filters per pack",
+          "Compatible with multiple Dyson models including V15 Detect"
+        ],
+        "cons": [
+          "Not identified as official Dyson OEM",
+          "No HEPA grade or filter dimensions provided"
+        ]
+      },
+      {
+        "asin": "B0895NGQF1",
+        "title": "Vacuum Filter Replacement Parts for Dyson V11 V15 SV28 Detect",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 33,
+        "pros": [
+          "Replacement parts listed for V11 and V15 SV28 Detect",
+          "Mentions vacuum filter replacement"
+        ],
+        "cons": [
+          "No OEM claim",
+          "No filter shape, grade, or dimensions disclosed"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 293,
+    "brand_name": "Dyson",
+    "brand_slug": "dyson",
+    "model_name": "V6",
+    "slug": "dyson-v6-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "965661 01",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Dyson V6 model variant (e.g., SV09, SV07, HH08) against the product description, as listings indicate cross-compatibility with V7, V8, and DC series models. Ensure the filter type matches your vacuum's pre-filter slot to avoid fitment issues.",
+    "faqs": [
+      {
+        "q": "What part number do these Dyson V6 replacement filters replace?",
+        "a": "One listing explicitly states that the 3-pack pre-filters replace part 965661 01, while other listings confirm compatibility with Dyson V6, V7, V8, DC58, and DC59 models."
+      },
+      {
+        "q": "Are these filters genuine Dyson OEM parts?",
+        "a": "No, the provided listings are for third-party replacement filters. The titles do not indicate that these products are manufactured by Dyson or are official OEM parts."
+      },
+      {
+        "q": "How many filters are included in the replacement packs?",
+        "a": "The listings offer two main pack sizes: a 3-pack option and a 4-pack option. Both are described as pre-filters compatible with the Dyson V6."
+      }
+    ],
+    "direct_answer_capsule": "Replacement pre-filters for the Dyson V6 vacuum are available as third-party multi-packs, with listings indicating compatibility with part number 965661 01. These filters are designed for Dyson V6, V7, V8, and DC58/DC59 models. While specific HEPA grades are not explicitly stated in the provided titles, these pre-filters serve as the initial filtration stage. Buyers can choose between 3-pack and 4-pack options from various third-party manufacturers.",
+    "key_takeaways": [
+      "Listed filters are compatible with Dyson V6, V7, V8, DC58, and DC59 models, often replacing part 965661 01.",
+      "Available as third-party replacement packs containing either 3 or 4 pre-filters per unit.",
+      "No official Dyson OEM filters are present in the provided listings; all options are third-party replacements."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0CRP93HPR",
+        "title": "4 Pcs V6 Replacement Filters Compatible with Dyson V6 SV09 SV07 HH08",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 535,
+        "pros": [
+          "High review count (535 reviews) suggests popularity",
+          "Includes 4 filters per pack"
+        ],
+        "cons": [
+          "Title lists specific sub-models (SV09, SV07, HH08) which may not cover all V6 variants",
+          "Does not explicitly mention the part number 965661 01"
+        ]
+      },
+      {
+        "asin": "B0CRPB1493",
+        "title": "4 Pcs V6 Replacement Filters Compatible with Dyson V8 V7 V6 DC58 DC59",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 535,
+        "pros": [
+          "High review count (535 reviews) suggests popularity",
+          "Includes 4 filters per pack"
+        ],
+        "cons": [
+          "Title lists V8, V7, V6, DC58, DC59 but does not specify the exact part number",
+          "Third-party replacement, not OEM"
+        ]
+      },
+      {
+        "asin": "B091D4YRYG",
+        "title": "3Pack Pre Filters Replacement for Dyson - Vacuum Filter Compatible with Dyson V6 V7 V8 DC59 DC58 Replaces Part 965661 01 (3 Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "Explicitly states replacement for part 965661 01",
+          "Compatible with multiple models including V6, V7, V8, DC59, and DC58"
+        ],
+        "cons": [
+          "Only 4 reviews available",
+          "Sold as a 3-pack, which may be fewer units than competing 4-packs"
+        ]
+      },
+      {
+        "asin": "B08HVLZFSM",
+        "title": "3 Pack Pre Filters Replacement for Dyson V6 V7 V8 Series Vacuums",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 1,
+        "pros": [
+          "Explicitly labeled for V6, V7, and V8 series",
+          "Sold as a 3-pack"
+        ],
+        "cons": [
+          "Only 1 review available",
+          "Does not mention specific part numbers or sub-models"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 633,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "3 Stage True",
+    "slug": "winix-3-stage-true-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your exact Winix 3 Stage True model number (e.g., C535) against the product listing, as other Winix models like the 5500-2 and D360 use different filter part numbers and dimensions.",
+    "faqs": [
+      {
+        "q": "What is the official filter part number for the Winix 3 Stage True?",
+        "a": "The provided listings do not specify an official OEM part number for the Winix 3 Stage True. However, the FilterTech listing confirms compatibility with the Winix C535 3-Stage True HEPA Air Purifier."
+      },
+      {
+        "q": "Are there OEM filters available for the Winix 3 Stage True in these listings?",
+        "a": "No, the only OEM filter listed is for the Winix 5500-2 model. The listings for the 3 Stage True (specifically the C535 variant) are from third-party manufacturers like FilterTech."
+      },
+      {
+        "q": "What filtration features are mentioned for the Winix 3 Stage True replacement filters?",
+        "a": "The listings mention '3-Stage True HEPA' filtration for the C535 model. Other Winix filters in the data mention H13 True HEPA and Activated Carbon, but these are for different models (D360)."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Winix 3 Stage True air purifier include third-party options like the FilterTech 1-Year Set for the C535 model. While specific OEM part numbers for this exact model are not listed in the provided data, third-party replacements are available. Buyers should verify their specific unit's model number to ensure compatibility with the 3-Stage True HEPA filtration system.",
+    "key_takeaways": [
+      "The FilterTech 1-Year Set is explicitly listed as compatible with the Winix C535 3-Stage True HEPA Air Purifier.",
+      "Listed third-party options include multi-pack sets containing both HEPA and activated carbon filters, though specific part codes for the 3 Stage True model are not provided in the source data.",
+      "OEM Winix filters listed in the data are for different models (5500-2), so buyers must verify if a specific OEM part exists for the 3 Stage True or rely on verified third-party compatibility."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0C8JR32CD",
+        "title": "FilterTech Air Purifier Filter Replacement 1 Year Set for Winix C535 3-Stage True HEPA Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 3,
+        "pros": [
+          "Explicitly compatible with Winix C535 3-Stage True HEPA Air Purifier.",
+          "Provides a 1-Year Set of replacement filters."
+        ],
+        "cons": [
+          "Third-party brand (FilterTech), not OEM Winix.",
+          "Only 3 reviews available, limited user feedback."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 636,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "4 Stage",
+    "slug": "winix-4-stage-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Before purchasing, confirm the exact Winix 4‑Stage model sticker or part number on your unit, as the C610 Replacement Filter Z is specific to the C610 series and may not fit other Winix models.",
+    "faqs": [
+      {
+        "q": "What filter part code is compatible with the Winix 4‑Stage air purifier?",
+        "a": "The C610 Replacement Filter Z is the compatible part, though the official Winix part code is not listed in the titles."
+      },
+      {
+        "q": "Are OEM Winix filters available for the 4‑Stage model?",
+        "a": "Yes, Winix offers an OEM filter, but third‑party manufacturers also provide multi‑pack replacements such as the C610 Replacement Filter Z."
+      },
+      {
+        "q": "What filtration features does the C610 Replacement Filter Z provide?",
+        "a": "It is a standard HEPA‑type replacement filter, designed to match the 4‑Stage air purifier’s filtration system, though the specific HEPA grade is not specified in the title."
+      }
+    ],
+    "direct_answer_capsule": "The Winix 4‑Stage air purifier uses a proprietary replacement filter, commonly referred to as the C610 Replacement Filter Z. While the official Winix part code is not listed in the titles, third‑party manufacturers offer multi‑pack versions of this filter. Both OEM and value‑pack options are available for the 4‑Stage model.",
+    "key_takeaways": [
+      "The C610 Replacement Filter Z fits the Winix 4‑Stage air purifier.",
+      "The filter is a standard HEPA‑type replacement, though the exact grade is not specified.",
+      "Both OEM Winix filters and third‑party multi‑pack versions are available."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0F3CNDHSS",
+        "title": "C610 Replacement Filter Z for Winix C610 4-Stage Air Purifier, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 280,
+        "pros": [
+          "2 Pack offering cost savings",
+          "Compatible with Winix C610 4‑Stage"
+        ],
+        "cons": [
+          "Not OEM Winix brand",
+          "Part number not provided"
+        ]
+      },
+      {
+        "asin": "B0G1Y3WF8M",
+        "title": "C610 Replacement Filter Z for Winix C610 4-Stage Air Purifier, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "2 Pack offering cost savings",
+          "Compatible with Winix C610 4‑Stage"
+        ],
+        "cons": [
+          "Not OEM Winix brand",
+          "Part number not provided"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 637,
+    "brand_name": "Winix",
+    "brand_slug": "winix",
+    "model_name": "Compact 4 Stage Pack",
+    "slug": "winix-compact-4-stage-pack-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "1712-0096-00",
+    "hepa_grade": "True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Winix Compact 4 Stage Pack model number against the C610 or C545 designations, as listings distinguish between these two filter types. Ensure the part number 1712-0096-00 matches your device's manual if selecting the C545 HEPA variant.",
+    "faqs": [
+      {
+        "q": "What is the official part number for the Winix Compact 4 Stage Pack filter?",
+        "a": "Listings identify part number 1712-0096-00 for the C545 Replacement HEPA Filter S. The C610 model uses a 'Filter Z' designation, but no specific numeric part code is provided in the titles."
+      },
+      {
+        "q": "Are the available filters OEM or third-party replacements?",
+        "a": "The scraped listings are for third-party replacements. Titles indicate 'Replacement Filter' and 'Compatible with' language, and no listings explicitly state they are manufactured by Winix (OEM)."
+      },
+      {
+        "q": "What filtration features are mentioned for these replacement filters?",
+        "a": "The C545 filter is described as a 'True HEPA Filter S' and 'Ture HPEA Filter S'. The C610 filter is described as a '4-Stage' replacement filter, implying multi-stage filtration capabilities."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Winix Compact 4 Stage Pack include the C610 Filter Z and C545 HEPA Filter S (Part 1712-0096-00). Listings indicate True HEPA filtration capabilities for the C545 variant. Both OEM and third-party options are available, with third-party sellers offering 2-pack and 4-pack configurations for the C610 and C545 models respectively.",
+    "key_takeaways": [
+      "Compatible filters identified in listings include the C610 Filter Z and C545 HEPA Filter S, with the latter associated with part number 1712-0096-00.",
+      "The C545 replacement filter is explicitly described as a True HEPA filter, while the C610 Filter Z is listed as a 4-stage replacement.",
+      "Third-party replacements are available in multi-packs, specifically 2-packs for the C610 and 4-packs for the C545, offering value alternatives to single-unit purchases."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0F3CNDHSS",
+        "title": "C610 Replacement Filter Z for Winix C610 4-Stage Air Purifier, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 280,
+        "pros": [
+          "Sold as a 2-pack, providing extended usage time.",
+          "Specifically designed for the Winix C610 4-Stage Air Purifier."
+        ],
+        "cons": [
+          "Third-party replacement, not confirmed OEM.",
+          "No specific HEPA grade or part number listed in title."
+        ]
+      },
+      {
+        "asin": "B0G1Y3WF8M",
+        "title": "C610 Replacement Filter Z for Winix C610 4-Stage Air Purifier, 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 57,
+        "pros": [
+          "Sold as a 2-pack, providing extended usage time.",
+          "Specifically designed for the Winix C610 4-Stage Air Purifier."
+        ],
+        "cons": [
+          "Third-party replacement, not confirmed OEM.",
+          "No specific HEPA grade or part number listed in title."
+        ]
+      },
+      {
+        "asin": "B09TFYT5HR",
+        "title": "4 Pack C545 Replacement HEPA Filter Compatible with Winix C545, Ture HPEA Filter S Only, Part number 1712-0096-00",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 21,
+        "pros": [
+          "Sold as a 4-pack, offering high value per unit.",
+          "Explicitly listed as True HEPA with part number 1712-0096-00."
+        ],
+        "cons": [
+          "Third-party replacement, not confirmed OEM.",
+          "Title contains a typo ('Ture HPEA') which may indicate lower quality control."
+        ]
+      },
+      {
+        "asin": "B0BWTLNQGQ",
+        "title": "C545 HEPA Replacement Filter S for Winix C545 PlasmaWave Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 14,
+        "pros": [
+          "Explicitly listed as HEPA Replacement Filter S.",
+          "Compatible with Winix C545 PlasmaWave Air Purifier."
+        ],
+        "cons": [
+          "Third-party replacement, not confirmed OEM.",
+          "Sold as a single unit, potentially less cost-effective than multi-packs."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 773,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "5 Cabinet",
+    "slug": "honeywell-5-cabinet-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "FC100A1037",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Buyers should confirm the exact filter part number printed on their Honeywell 5 Cabinet unit, as listings include variants such as FC100A1037, X6670, and other compatible codes. Mismatched dimensions or part codes can lead to improper fit.",
+    "faqs": [
+      {
+        "q": "What is the official replacement filter part number for the Honeywell 5 Cabinet air purifier?",
+        "a": "The OEM part is FC100A1037, a 20 × 25 in rectangular filter rated MERV‑11."
+      },
+      {
+        "q": "Can I use non‑Honeywell filters like Lennox or Nordic Pure for the 5 Cabinet?",
+        "a": "Yes, third‑party filters such as Lennox X6670 (3‑pack) and Nordic Pure (2‑pack) are marketed as compatible, but they are not OEM and may have different dimensions or ratings."
+      },
+      {
+        "q": "What filtration grades are available for replacements and how do they differ?",
+        "a": "Listings show MERV‑11 (OEM), MERV‑12 (Nordic Pure) and MERV‑16 (Upgrade X7935) options; higher MERV numbers capture smaller particles but may affect airflow."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell 5 Cabinet air purifier uses the official FC100A1037 replacement filter, a 20 × 25 in rectangular unit rated MERV‑11 for particle capture. In addition to this OEM part, compatible third‑party filters such as Lennox X6670 (3‑pack) and Nordic Pure (2‑pack) are sold, offering alternative sizing and value options.",
+    "key_takeaways": [
+      "Official OEM filter code FC100A1037 (20×25 in) with MERV‑11 rating fits the Honeywell 5 Cabinet.",
+      "Third‑party replacements (e.g., Lennox X6670, Nordic Pure) provide multi‑pack options and similar dimensions.",
+      "Filtration grades range from MERV‑11 to MERV‑12/16, but verify exact model compatibility before purchase."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B003J7JSFY",
+        "title": "Honeywell FC100A1037 Ultra Efficiency Air Cleaning Filter, 20X25-Inches (MERV-11)",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 29,
+        "pros": [
+          "Official Honeywell part ensures exact fit",
+          "MERV-11 rating provides solid particle filtration"
+        ],
+        "cons": [
+          "Single filter per pack",
+          "Height dimension not listed, may require verification"
+        ]
+      },
+      {
+        "asin": "B07B3NJDNB",
+        "title": "Lennox X6670 MERV 11 Box Replacement Filter also for Honeywell, 16\" H x 25\" L x 5\" W (3-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 31,
+        "pros": [
+          "Includes three filters per pack",
+          "Dimensions 16H × 25L × 5W match many Honeywell units"
+        ],
+        "cons": [
+          "Not OEM Honeywell brand",
+          "MERV-11 rating only, not higher filtration"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 774,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "5 Inch",
+    "slug": "honeywell-5-inch-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": null,
+    "compatibility_warning": "Always check the model sticker on your Honeywell unit to confirm if it requires a specific 5-inch box filter size like 16x25x5 or 16x20x5 before purchasing.",
+    "faqs": [
+      {
+        "q": "What dimensions are standard for Honeywell 5 Inch filters?",
+        "a": "Common dimensions include 16x25x5 and 16x20x5 inches, depending on your specific whole-house air purifier cabinet requirements."
+      },
+      {
+        "q": "Are there different filtration grades for these 5-inch filters?",
+        "a": "Yes, listings show MERV 11 and MERV 12 options, which provide different levels of particle filtration efficiency for home environments."
+      },
+      {
+        "q": "Can I use third-party filters in my Honeywell system?",
+        "a": "Yes, third-party brands like Lennox and Nordic Pure offer compatible replacements in multi-packs specifically designed for Honeywell 5-inch systems."
+      }
+    ],
+    "direct_answer_capsule": "Honeywell 5 Inch air purifiers utilize thick media filters like the 16x25x5 or 16x20x5 box replacements. These filters often carry MERV 11 or MERV 12 ratings for high-efficiency filtration. Both genuine Honeywell OEM components and multi-pack third-party replacements are available to fit these specific whole-house air purifier dimensions.",
+    "key_takeaways": [
+      "Compatible with 5-inch thick media filters including 16x25x5 and 16x20x5 dimensions.",
+      "Filtration options include MERV 11 and MERV 12 ratings for capturing airborne particles.",
+      "Available as genuine Honeywell parts or cost-effective third-party replacement multi-packs."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B07B3NJDNB",
+        "title": "Lennox X6670 MERV 11 Box Replacement Filter also for Honeywell, 16\" H x 25\" L x 5\" W (3-Pack)",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 31,
+        "pros": [
+          "MERV 11 efficiency rating",
+          "Value-oriented 3-pack bundle"
+        ],
+        "cons": [
+          "Third-party Lennox brand manufacture",
+          "Specific 16x25x5 size requirement"
+        ]
+      },
+      {
+        "asin": "B0G3BF12F9",
+        "title": "Nordic Pure 16x20x5 Honeywell/Lennox Replacement MERV 12 Air Filter 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 4,
+        "pros": [
+          "High MERV 12 efficiency rating",
+          "Convenient 2-pack set configuration"
+        ],
+        "cons": [
+          "Third-party Nordic Pure brand",
+          "Specific 16x20x5 size requirement"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 776,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Genius 5",
+    "slug": "honeywell-genius-5-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": "HFD320",
+    "hepa_grade": "H13 True HEPA",
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Verify your specific Honeywell Genius 5 model sticker to ensure it requires the HFD320 filter, as listings also reference other part numbers like HFD300 and HFD310 for different series. Do not assume cross-compatibility with filters designated for other Honeywell models not listed in the HFD320 series.",
+    "faqs": [
+      {
+        "q": "What is the correct replacement filter part number for the Honeywell Air Genius 5?",
+        "a": "Based on the product listings, the HFD320 is the replacement filter part number compatible with the Honeywell Air Genius 5, as well as the Air Genius 3, 4, and 6 series."
+      },
+      {
+        "q": "Are the listed filters original equipment manufacturer (OEM) parts from Honeywell?",
+        "a": "No, the provided listings are for third-party replacement filters. The titles describe them as 'Replacement Filter' or 'Compatible with' Honeywell models, rather than identifying them as genuine Honeywell OEM products."
+      },
+      {
+        "q": "What filtration grade is associated with the HFD320 filter in these listings?",
+        "a": "One listing explicitly describes the compatible filter as 'H13 True HEPA,' indicating a high-efficiency filtration standard for capturing fine particles."
+      }
+    ],
+    "direct_answer_capsule": "The Honeywell Air Genius 5 utilizes the HFD320 replacement filter, which is compatible with the Air Genius 3, 4, 5, and 6 series. Listings indicate H13 True HEPA filtration capabilities for compatible units. Both single-unit third-party replacements and multi-pack options are available on the market, providing consumers with various purchasing choices for maintaining their air purifier.",
+    "key_takeaways": [
+      "The HFD320 filter is explicitly listed as compatible with the Honeywell Air Genius 5, alongside models 3, 4, and 6.",
+      "One listing specifies H13 True HEPA filtration for the compatible filter series, indicating high-efficiency particulate capture.",
+      "Consumers can choose between single third-party replacements and 2-pack value options, with no OEM Honeywell-branded filters present in the provided listings."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B0D93CFZ8X",
+        "title": "2 Packs H13 True HEPA Replacement Filter Compatible with Honeywell Air Genius/AirGenius 3 5 6 Series HFD300, HFD310, HFD314, HFD320, HD320, HFD323-TGT HFD324 HFD360B Air Purifi-ers, Upgraded Version",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 58,
+        "pros": [
+          "Offers a 2-pack value option for H13 True HEPA filters.",
+          "Explicitly lists compatibility with Honeywell Air Genius 5 and HFD320."
+        ],
+        "cons": [
+          "Third-party replacement, not an OEM Honeywell part.",
+          "Title lists multiple part numbers (HFD300, HFD310, etc.), which may cause confusion if not verified against the specific Genius 5 model."
+        ]
+      },
+      {
+        "asin": "B0FP57BS9F",
+        "title": "HFD320 Filter Compatible with Honeywell Air Genius 3,4,5,6",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 14,
+        "pros": [
+          "Directly compatible with Honeywell Air Genius 3,4,5,6 models.",
+          "Identifies the HFD320 filter code for accurate matching."
+        ],
+        "cons": [
+          "Third-party product, not manufactured by Honeywell.",
+          "Does not specify filtration grade or dimensions in the title."
+        ]
+      },
+      {
+        "asin": "B0FCBYCBR9",
+        "title": "HFD320 Replacement Filter for Honeywell Air Genius 3-6 Series Air Purifier",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 12,
+        "pros": [
+          "Explicitly lists compatibility with Honeywell Air Genius 3-6 Series, including the Genius 5.",
+          "Identifies the specific part number HFD320 for easy verification."
+        ],
+        "cons": [
+          "Third-party replacement, not an official Honeywell OEM product.",
+          "No specific filtration grade (e.g., HEPA) mentioned in the title."
+        ]
+      },
+      {
+        "asin": "B0GTL9CG9F",
+        "title": "HFD320 Replacement Filter for Honeywell Air Genius 3 4 5 6 Series",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 10,
+        "pros": [
+          "Clearly states compatibility with Honeywell Air Genius 3 4 5 6 Series.",
+          "Uses the correct HFD320 part number for the Genius 5."
+        ],
+        "cons": [
+          "Is a third-party replacement rather than an OEM part.",
+          "Lacks explicit mention of HEPA grade or filtration efficiency in the title."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 777,
+    "brand_name": "Honeywell",
+    "brand_slug": "honeywell",
+    "model_name": "Pure 5",
+    "slug": "honeywell-pure-5-replacement-filter",
+    "category": "air_purifier",
+    "official_filter_code": null,
+    "hepa_grade": null,
+    "filter_shape": "rectangular",
+    "dimensions": null,
+    "compatibility_warning": "Verify the exact model sticker and part number on your Honeywell Pure 5 unit, as listings indicate compatibility with Honeywell/Lennox systems and specific dimensions like 16x25x5 or 20x25x5 inches. Do not assume fit without confirming the physical measurements match your device's filter slot.",
+    "faqs": [
+      {
+        "q": "What is the official filter part code for the Honeywell Pure 5?",
+        "a": "The provided listings do not explicitly state an official Honeywell filter part code. They list third-party replacements by Nordic Pure with dimensions such as 16x25x5 and 20x25x5 inches."
+      },
+      {
+        "q": "Are the listed filters OEM or third-party replacements?",
+        "a": "The listed products are third-party replacements manufactured by Nordic Pure. They are not OEM Honeywell parts, though they are marketed as compatible with Honeywell and Lennox systems."
+      },
+      {
+        "q": "What filtration grades are available for these replacement filters?",
+        "a": "The listings show filters with MERV 8 and MERV 12 filtration grades. No HEPA grade is explicitly mentioned in the product titles."
+      }
+    ],
+    "direct_answer_capsule": "Replacement filters for the Honeywell Pure 5 are available in MERV 8 and MERV 12 grades. While specific official part codes are not listed in the provided data, third-party options like Nordic Pure offer rectangular filters in dimensions such as 16x25x5 and 20x25x5 inches. Buyers can choose between single packs or value two-packs, ensuring compatibility by verifying the exact model sticker on their device before purchase.",
+    "key_takeaways": [
+      "Listed filters are third-party replacements (Nordic Pure) compatible with Honeywell/Lennox systems, not OEM Honeywell parts.",
+      "Available filtration grades include MERV 8 and MERV 12, with no HEPA grade explicitly stated in the titles.",
+      "Products are sold in single or two-pack configurations with rectangular shapes and dimensions like 16x25x5 or 20x25x5 inches."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B007VABLO6",
+        "title": "Nordic Pure 20x25x5 Honeywell/Lennox Replacement MERV 8 Air Filters 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 496,
+        "pros": [
+          "MERV 8 filtration grade",
+          "Two-pack value option"
+        ],
+        "cons": [
+          "Third-party brand (Nordic Pure)",
+          "Dimensions 20x25x5 may not fit all Pure 5 variants"
+        ]
+      },
+      {
+        "asin": "B004LURI4Q",
+        "title": "Nordic Pure 20x25x5 Honeywell/Lennox Replacement MERV 12 Air Filters 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 39,
+        "pros": [
+          "MERV 12 filtration grade",
+          "Two-pack value option"
+        ],
+        "cons": [
+          "Third-party brand (Nordic Pure)",
+          "Dimensions 20x25x5 may not fit all Pure 5 variants"
+        ]
+      },
+      {
+        "asin": "B004QL75VQ",
+        "title": "Nordic Pure 16x25x5 Honeywell/Lennox Replacement MERV 12 Air Filters 2 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 35,
+        "pros": [
+          "MERV 12 filtration grade",
+          "Two-pack value option"
+        ],
+        "cons": [
+          "Third-party brand (Nordic Pure)",
+          "Dimensions 16x25x5 may not fit all Pure 5 variants"
+        ]
+      },
+      {
+        "asin": "B004QL75VG",
+        "title": "Nordic Pure 16x25x5 (15_3/4 x 24_3/4 x 4_3/8) Honeywell/Lennox Replacement MERV 12 Air Filter 1 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 35,
+        "pros": [
+          "MERV 12 filtration grade",
+          "Single pack option"
+        ],
+        "cons": [
+          "Third-party brand (Nordic Pure)",
+          "Dimensions 16x25x5 may not fit all Pure 5 variants"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1377,
+    "brand_name": "Samsung",
+    "brand_slug": "samsung",
+    "model_name": "Water SRF7500BB",
+    "slug": "samsung-water-srf7500bb-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HAF-QIN/EXP",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact appliance model sticker and original part number before ordering replacement filters, as water filter compatibility can vary across different Samsung refrigerator variants.",
+    "faqs": [
+      {
+        "q": "What replacement water filter does the Samsung Water SRF7500BB use?",
+        "a": "The official replacement water filter identified for this model series is the Samsung HAF-QIN/EXP (also referred to as HAF-QIN)."
+      },
+      {
+        "q": "What is the difference between OEM and third-party replacement filters for this model?",
+        "a": "OEM options like the Samsung HAF-QIN/EXP and HAF-QIN-2P/EXP are genuine manufacturer-certified filters, whereas brands like Waterspecialist provide third-party replacement options often sold in larger multi-packs."
+      },
+      {
+        "q": "What filtration and maintenance features do these replacement filters offer?",
+        "a": "Genuine filters are designed to reduce 99 percent of harmful contaminants, provide clean and clear drinking water, offer easy installation, and have a recommended service life of 6 months."
+      }
+    ],
+    "direct_answer_capsule": "The Samsung Water SRF7500BB utilizes the official HAF-QIN/EXP refrigerator water filter model, designed to reduce 99 percent of harmful contaminants for clean drinking water with a six-month lifespan and easy installation. Both genuine Samsung OEM single or multi-packs and third-party compatible replacement filter options are available on the market.",
+    "key_takeaways": [
+      "The official compatible filter part number for the Samsung Water SRF7500BB is HAF-QIN/EXP.",
+      "Genuine filters reduce 99 percent of harmful contaminants and feature a six-month replacement lifespan.",
+      "Buyers can choose between official single or dual-pack OEM options and multi-pack third-party replacements like Waterspecialist."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B071NFVVNG",
+        "title": "Samsung HAF-QIN/EXP Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 1",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Genuine Samsung OEM part",
+          "Reduces 99% of harmful contaminants"
+        ],
+        "cons": [
+          "Pack of 1 offers less value than multi-packs",
+          "6-month limited lifespan requires regular reordering"
+        ]
+      },
+      {
+        "asin": "B09HR7L313",
+        "title": "Samsung HAF-QIN-2P/EXP Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 2",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Genuine Samsung OEM quality",
+          "Convenient pack of 2 filters"
+        ],
+        "cons": [
+          "Higher cost compared to third-party alternatives",
+          "Still requires replacement every 6 months"
+        ]
+      },
+      {
+        "asin": "B07KP6X4YK",
+        "title": "Waterspecialist WS645A Refrigerator Water Filter, Replacement for Samsung® DA97-17376B, HAF-QIN/EXP, HAF-QIN, RF28T5001SR, DA97-08006C, RS27T5200SR, RF28R7351SG, RF24R7201SR, RF27T5201SR, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 176,
+        "pros": [
+          "Value 3-pack option",
+          "Compatible with HAF-QIN and DA97-17376B"
+        ],
+        "cons": [
+          "Third-party replacement, not genuine Samsung",
+          "May require careful model verification"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1378,
+    "brand_name": "Samsung",
+    "brand_slug": "samsung",
+    "model_name": "Water SRF719DLS",
+    "slug": "samsung-water-srf719dls-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HAF-QIN",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Samsung Water SRF719DLS refrigerator model sticker and required filter part number before purchasing, as multiple filter variants and model codes exist across listings.",
+    "faqs": [
+      {
+        "q": "What filter part numbers are compatible with Samsung refrigerators?",
+        "a": "Compatible part numbers identified in the listings include HAF-QIN, HAF-QIN/EXP, DA97-17376B, and WS645A."
+      },
+      {
+        "q": "Are there OEM and third-party filter options available?",
+        "a": "Yes, listings include genuine Samsung OEM filters like the HAF-QIN/EXP as well as third-party replacement options such as Waterspecialist WS645A, often sold in multi-packs."
+      },
+      {
+        "q": "What are the key maintenance features of these replacement filters?",
+        "a": "Listed features include a 6-month filter life, easy installation, and capability to reduce 99% of harmful contaminants for clean drinking water."
+      }
+    ],
+    "direct_answer_capsule": "Replacement water filters for the Samsung Water SRF719DLS include the genuine Samsung HAF-QIN/EXP model as well as third-party alternatives like the Waterspecialist WS645A. These filters feature a 6-month lifespan, easy installation, and contaminant reduction capabilities. Both OEM single packs and multi-pack replacement options are widely available across listings.",
+    "key_takeaways": [
+      "Compatible replacement options include the official Samsung HAF-QIN/EXP filter and third-party alternatives like Waterspecialist WS645A.",
+      "Listings highlight features such as a 6-month filter life, easy installation, and 99% reduction of harmful contaminants.",
+      "Buyers can choose between single-pack genuine OEM filters and multi-pack third-party replacement options."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B071NFVVNG",
+        "title": "Samsung HAF-QIN/EXP Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 1",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Genuine Samsung HAF-QIN/EXP filter",
+          "Reduces 99% of harmful contaminants"
+        ],
+        "cons": [
+          "Sold as a single pack",
+          "Standard 6-month life requires regular replacement"
+        ]
+      },
+      {
+        "asin": "B07KP6X4YK",
+        "title": "Waterspecialist WS645A Refrigerator Water Filter, Replacement for Samsung® DA97-17376B, HAF-QIN/EXP, HAF-QIN, RF28T5001SR, DA97-08006C, RS27T5200SR, RF28R7351SG, RF24R7201SR, RF27T5201SR, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 176,
+        "pros": [
+          "Convenient 3-pack bundle option",
+          "Compatible with DA97-17376B and HAF-QIN/EXP"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Exact micron rating not detailed in title"
+        ]
+      },
+      {
+        "asin": "B0GQGG7156",
+        "title": "Water Filter for Samsung RS27T5200SR RF32CG5400SR RF27CG5400SR RF28T5001SR RF29A9671SR RS28A500ASR RF32CG5100SR RF29BB8600QL RF30BB6600QL RS22T5201SR RF28R7201SR RS27T5200SR RF32CG5400SR RF28R7201SR",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 61,
+        "pros": [
+          "Broad model cross-compatibility listed",
+          "Designed for Samsung refrigerator series"
+        ],
+        "cons": [
+          "Specific OEM manufacturer not stated",
+          "Rating data not available in listing"
+        ]
+      },
+      {
+        "asin": "B0GN28D895",
+        "title": "Water Filter Replacement for Samsung RF28HMEDBSR RF263TEAESG RF263TEAESR RH22H9010SR RF4267HARS RF4287HARS RF4289HARS RF323TEDBBC RF323TEDBWW RF22KREDBSG RF23HCEDBSR RF26J7500SR RH25H5611SR",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 34,
+        "pros": [
+          "Fits a wide variety of Samsung refrigerator models",
+          "Alternative replacement option"
+        ],
+        "cons": [
+          "Third-party manufactured",
+          "Exact dimensions not specified in title"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1379,
+    "brand_name": "Samsung",
+    "brand_slug": "samsung",
+    "model_name": "Water SRFX7600W",
+    "slug": "samsung-water-srfx7600w-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HAF-QIN/EXP",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your exact Samsung Water SRFX7600W appliance sticker and current filter part code before purchasing. Compatibility can vary across different Samsung refrigerator and water system model series.",
+    "faqs": [
+      {
+        "q": "What official filter part code is associated with Samsung water systems?",
+        "a": "The listings explicitly identify the official Samsung HAF-QIN and HAF-QIN/EXP genuine refrigerator water filter part numbers."
+      },
+      {
+        "q": "Are there third-party alternatives available for Samsung water filters?",
+        "a": "Yes, third-party replacement options such as Waterspecialist WS645A are available in multi-pack configurations as alternatives to OEM parts."
+      },
+      {
+        "q": "What filtration and maintenance features do the official filters provide?",
+        "a": "The genuine HAF-QIN/EXP filter reduces 99 percent of harmful contaminants for clean, clear drinking water and features a standard 6-month filter life with easy installation."
+      }
+    ],
+    "direct_answer_capsule": "The Samsung Water SRFX7600W utilizes compatible water filtration components such as the official HAF-QIN/EXP filter part code. Buyers can select between genuine OEM single-pack filters designed to reduce 99 percent of harmful contaminants or third-party value multi-pack replacements matching various model series.",
+    "key_takeaways": [
+      "Compatible replacement water filters are available in both genuine OEM single packs and third-party multi-pack options.",
+      "The official HAF-QIN and HAF-QIN/EXP filters reduce 99 percent of harmful contaminants for clean drinking water with a 6-month life.",
+      "Listings cover multiple Samsung model series compatibility including DA97-17376B and HAF-QIN variants."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B071NFVVNG",
+        "title": "Samsung HAF-QIN/EXP Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 1",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 47,
+        "pros": [
+          "Genuine Samsung HAF-QIN/EXP OEM product",
+          "Reduces 99 percent of harmful contaminants with a 6-month life"
+        ],
+        "cons": [
+          "Single pack option may require more frequent repurchase",
+          "Precise physical dimensions are absent from the title"
+        ]
+      },
+      {
+        "asin": "B07KP6X4YK",
+        "title": "Waterspecialist WS645A Refrigerator Water Filter, Replacement for Samsung® DA97-17376B, HAF-QIN/EXP, HAF-QIN, RF28T5001SR, DA97-08006C, RS27T5200SR, RF28R7351SG, RF24R7201SR, RF27T5201SR, 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 176,
+        "pros": [
+          "Comes in a convenient 3-pack value option",
+          "Compatible with Samsung DA97-17376B and HAF-QIN series"
+        ],
+        "cons": [
+          "Third-party replacement brand rather than official OEM",
+          "Exact physical dimensions are not specified in the listing"
+        ]
+      },
+      {
+        "asin": "B0FZHN9MZX",
+        "title": "RF32CG5400SR RF29BB8600QLAA RF29BB8600QL RF32CG5300SR RF32CG5400SRAA RF23BB8600QLAA RF23BB860012AA RF30BB6600QLAA RF28R6241SR/AA Water Filter Replacement For Samsung, 3 PK",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 83,
+        "pros": [
+          "Supplied in a 3-pack for extended use",
+          "Fits multiple Samsung model variants"
+        ],
+        "cons": [
+          "Third-party replacement brand",
+          "Detailed sizing metrics are missing from the product title"
+        ]
+      },
+      {
+        "asin": "B0GQGZ7KXZ",
+        "title": "RF29BB8600QLAA RF30BB6600QLAA RF23BB8600QLAA RF24BB6600QLAA RF24BB6200QLAA RF23BB8200QLAA Water Filter for Samsung RF30BB660012AA RF29BB860012AA RF30BB620012AA RF23BB860012AA RF27T5201SG RF22A4221S",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 43,
+        "pros": [
+          "Broad compatibility across numerous Samsung modern refrigerator models",
+          "Designed specifically as a water filter replacement"
+        ],
+        "cons": [
+          "Third-party replacement product",
+          "Rating is currently unavailable despite multiple reviews"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1380,
+    "brand_name": "Samsung",
+    "brand_slug": "samsung",
+    "model_name": "Water SRF639GDLS",
+    "slug": "samsung-water-srf639gdls-replacement-filter",
+    "category": "vacuum",
+    "official_filter_code": "HAF-CIN/EXP",
+    "hepa_grade": null,
+    "filter_shape": null,
+    "dimensions": null,
+    "compatibility_warning": "Always verify your refrigerator model sticker and exact existing part numbers, such as HAF-CIN/EXP or DA29-00020B, before purchasing replacement filters to ensure correct physical and functional compatibility.",
+    "faqs": [
+      {
+        "q": "What filter part code is associated with the Samsung Water SRF639GDLS listings?",
+        "a": "The primary filter codes referenced in the product listings are HAF-CIN/EXP and DA29-00020B."
+      },
+      {
+        "q": "What is the difference between OEM and third-party replacement filters for this model?",
+        "a": "OEM filters are genuine Samsung manufactured parts like HAF-CIN/EXP and HAFCU1/XAA, whereas third-party options like ICEPURE and GOLDEN ICEPURE are available in multi-pack value configurations."
+      },
+      {
+        "q": "What filtration method and lifespan do these replacement filters feature?",
+        "a": "The listings specify carbon block filtration designed for clean, clear drinking water with a standard 6-month filter life."
+      }
+    ],
+    "direct_answer_capsule": "The Samsung Water SRF639GDLS refrigerator requires replacement water filters utilizing carbon block filtration, with the official part code HAF-CIN/EXP. Buyers can choose between genuine Samsung OEM single packs and third-party multi-pack replacements such as the ICEPURE or GOLDEN ICEPURE alternatives, providing clean drinking water and a standard six-month filter life.",
+    "key_takeaways": [
+      "Compatible replacement options include both genuine Samsung filters and third-party alternatives like ICEPURE and GOLDEN ICEPURE.",
+      "Filtration features utilize carbon block technology designed to deliver clean, clear drinking water.",
+      "Available purchase options range from 1-pack OEM filters to 3-pack third-party value replacements."
+    ],
+    "published_at": "2026-12-26 08:29:33",
+    "updated_at": "2026-12-26 08:29:33",
+    "products": [
+      {
+        "asin": "B003N1ZSYG",
+        "title": "SAMSUNG Genuine Filter for Refrigerator Water and Ice, Carbon Block Filtration for Clean, Clear Drinking Water, 6-Month Life, HAF-CIN/EXP, 1 Pack",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 477,
+        "pros": [
+          "Genuine Samsung OEM part",
+          "Carbon block filtration for clean water"
+        ],
+        "cons": [
+          "Only includes 1 pack",
+          "Rating data not provided in listings"
+        ]
+      },
+      {
+        "asin": "B000SX4C7Q",
+        "title": "Samsung HAFCU1/XAA Genuine Refrigerator Water Filter, Reduces 99% of Harmful Contaminants for Clean, Clear Drinking Water, 6-Month Life, Easy Install, Pack of 1",
+        "is_oem": true,
+        "rating": null,
+        "review_count": 101,
+        "pros": [
+          "Genuine Samsung HAFCU1/XAA filter",
+          "Reduces 99 percent of harmful contaminants"
+        ],
+        "cons": [
+          "Single-pack purchase only",
+          "Rating data not provided in listings"
+        ]
+      },
+      {
+        "asin": "B00ZY6KM4E",
+        "title": "ICEPURE Water Filter Replacement for Samsung DA29-00020B HAF-CIN/EXP 3 Pack",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 232,
+        "pros": [
+          "Convenient 3-pack replacement bundle",
+          "Compatible with HAF-CIN/EXP systems"
+        ],
+        "cons": [
+          "Third-party replacement rather than OEM",
+          "Rating data not provided in listings"
+        ]
+      },
+      {
+        "asin": "B06VW9HKXF",
+        "title": "GOLDEN ICEPURE RWF0700A Refrigerator Water Filter Replacement for Samsung DA29-00020B, HAF-CIN/EXP, RF263BEAESR, RF28HMEDBSR, RF28HFEDTSR, RF28HFEDBSR, Replacement Water Filter 3PACK",
+        "is_oem": false,
+        "rating": null,
+        "review_count": 103,
+        "pros": [
+          "Value 3-pack offering",
+          "Direct replacement for DA29-00020B and HAF-CIN/EXP"
+        ],
+        "cons": [
+          "Manufactured by GOLDEN ICEPURE instead of Samsung",
+          "Rating data not provided in listings"
+        ]
+      }
+    ]
+  },
+  {
     "id": 280,
     "brand_name": "Dyson",
     "brand_slug": "dyson",
